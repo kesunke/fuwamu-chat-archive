@@ -584,15 +584,16 @@
     });
   }
 
-  function renderStats(rows){
+  function renderStats(rows, meta){
     var kinds = {};
     rows.forEach(function(r){ kinds[r.k] = (kinds[r.k]||0) + 1; });
     var chatCount = kinds["チャット"] || 0;
     var first = rows[0];
+    var archiveStat = meta ? (meta.analyzed + " / " + meta.total) : "—";
     statsEl.innerHTML =
       stat(rows.length.toLocaleString('ja-JP'), "記録されたユーザー数") +
       stat(chatCount.toLocaleString('ja-JP'), "うち通常チャット") +
-      stat("320 / 321", "解析できたアーカイブ本数") +
+      stat(archiveStat, "解析できたアーカイブ本数") +
       stat(first ? first.d.slice(0,10) : "—", "初配信（最古の初コメ日）");
   }
   function stat(v,l){
@@ -793,7 +794,7 @@
     filteredStreams = allStreams.map(function(s){
       return { vid: s.vid, t: s.t, d: s.d, items: s.idx.map(function(r){ return allRows[r-1]; }) };
     });
-    renderStats(allRows);
+    renderStats(allRows, data.meta);
     buildChips(allRows);
     renderPage();
   }).catch(function(err){

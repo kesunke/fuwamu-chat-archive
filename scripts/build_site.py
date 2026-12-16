@@ -18,6 +18,8 @@ BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(BASE, "data")
 AGG_PATH = os.path.join(DATA, "aggregate.json")
 PARTS_PATH = os.path.join(DATA, "emoji_parts.json")
+KNOWN_PATH = os.path.join(DATA, "known_videos.json")
+VIDEOS_PATH = os.path.join(DATA, "videos.json")
 TEMPLATE_PATH = os.path.join(BASE, "template.html")
 OUT_PATH = os.path.join(BASE, "docs", "index.html")
 JST = datetime.timezone(datetime.timedelta(hours=9))
@@ -30,6 +32,8 @@ def resolve_url(url):
 def main():
     aggregate = load_json(AGG_PATH, {})
     parts_result = load_json(PARTS_PATH, {})
+    known = load_json(KNOWN_PATH, [])
+    videos_meta = load_json(VIDEOS_PATH, [])
 
     rows = sorted(aggregate.values(), key=lambda r: r["ts_usec"])
     users = []
@@ -70,7 +74,8 @@ def main():
         s["idx"].sort(key=lambda r: users[r - 1]["d"])
         s["n"] = len(s["idx"])
 
-    site_data = {"users": users, "streams": streams}
+    meta = {"analyzed": len(known), "total": len(videos_meta)}
+    site_data = {"users": users, "streams": streams, "meta": meta}
 
     with open(TEMPLATE_PATH, encoding="utf-8") as f:
         html = f.read()

@@ -20,3 +20,6 @@
 [youtube] ewuOqsDauI0: Downloading tv downgraded player API JSON
 [info] ewuOqsDauI0: Downloading subtitles: live_chat
 [2026-12-16 16:57:52] === done: 1 candidates, 323 known, 1 pending ===
+[2026-12-17 02:01:14] === checking channel for new archives ===
+[2026-12-17 02:01:29] ewuOqsDauI0 ok msgs=446 new_authors=0 total_users=5455 title=【メン限】メンバー参加型グースグース　#宵夢ふわむ #Vtuber
+[2026-12-17 02:01:29] === done: 1 candidates, 324 known, 0 pending ===
