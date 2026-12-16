@@ -19,6 +19,7 @@ DATA = os.path.join(BASE, "data")
 VIDEOS_PATH = os.path.join(DATA, "videos.json")
 KNOWN_PATH = os.path.join(DATA, "known_videos.json")
 PENDING_PATH = os.path.join(DATA, "pending_member.json")
+MEMBER_PATH = os.path.join(DATA, "member_videos.json")
 AGG_PATH = os.path.join(DATA, "aggregate.json")
 PARTS_PATH = os.path.join(DATA, "emoji_parts.json")
 LOG_PATH = os.path.join(DATA, "update_log.txt")
@@ -147,6 +148,7 @@ def main():
     videos_meta = load_json(VIDEOS_PATH, [])
     known = set(load_json(KNOWN_PATH, []))
     pending = load_json(PENDING_PATH, {})
+    member_videos = set(load_json(MEMBER_PATH, []))
     aggregate = load_json(AGG_PATH, {})
     parts_result = load_json(PARTS_PATH, {})
 
@@ -205,6 +207,9 @@ def main():
 
         known.add(vid)
         pending.pop(vid, None)
+        if used_cookies:
+            member_videos.add(vid)
+            save_json(MEMBER_PATH, sorted(member_videos))
         save_json(KNOWN_PATH, sorted(known))
         save_json(PENDING_PATH, pending)
         save_json(AGG_PATH, aggregate)

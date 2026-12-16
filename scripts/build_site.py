@@ -20,6 +20,7 @@ AGG_PATH = os.path.join(DATA, "aggregate.json")
 PARTS_PATH = os.path.join(DATA, "emoji_parts.json")
 KNOWN_PATH = os.path.join(DATA, "known_videos.json")
 VIDEOS_PATH = os.path.join(DATA, "videos.json")
+MEMBER_PATH = os.path.join(DATA, "member_videos.json")
 TEMPLATE_PATH = os.path.join(BASE, "template.html")
 OUT_PATH = os.path.join(BASE, "docs", "index.html")
 JST = datetime.timezone(datetime.timedelta(hours=9))
@@ -34,6 +35,7 @@ def main():
     parts_result = load_json(PARTS_PATH, {})
     known = load_json(KNOWN_PATH, [])
     videos_meta = load_json(VIDEOS_PATH, [])
+    member_videos = set(load_json(MEMBER_PATH, []))
 
     rows = sorted(aggregate.values(), key=lambda r: r["ts_usec"])
     users = []
@@ -50,6 +52,8 @@ def main():
             "l": link,
             "k": KIND_LABEL.get(r.get("kind"), "チャット"),
         }
+        if r["video_id"] in member_videos:
+            entry["mem"] = True
         key = f"{r['author_id']}|{r['ts_usec']}"
         if key in parts_result:
             parts = []

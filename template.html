@@ -550,6 +550,7 @@
 (function(){
   var allRows = [];
   var allStreams = [];
+  var visibleRows = [];
   var filtered = [];
   var filteredStreams = [];
   var page = 1;
@@ -558,6 +559,7 @@
   var activeKind = "all";
   var searchTerm = "";
   var mode = "users";
+  var showMember = /[?&]member=true(&|$)/.test(location.search);
 
   var KIND_CLASS = {
     "チャット": "k-chat",
@@ -631,7 +633,7 @@
 
   function applyFilter(){
     var term = searchTerm.trim().toLowerCase();
-    filtered = allRows.filter(function(r){
+    filtered = visibleRows.filter(function(r){
       if(activeKind !== "all" && r.k !== activeKind) return false;
       if(term && !rowMatches(r, term)) return false;
       return true;
@@ -640,6 +642,7 @@
     filteredStreams = allStreams.map(function(s){
       var titleMatches = term && s.t.toLowerCase().indexOf(term) !== -1;
       var items = s.idx.map(function(r){ return allRows[r-1]; }).filter(function(r){
+        if(!showMember && r.mem) return false;
         if(activeKind !== "all" && r.k !== activeKind) return false;
         if(term && !titleMatches && !rowMatches(r, term)) return false;
         return true;
@@ -790,12 +793,14 @@
   Promise.resolve(JSON.parse(document.getElementById('siteData').textContent)).then(function(data){
     allRows = data.users || [];
     allStreams = data.streams || [];
-    filtered = allRows;
+    visibleRows = showMember ? allRows : allRows.filter(function(r){ return !r.mem; });
+    filtered = visibleRows;
     filteredStreams = allStreams.map(function(s){
-      return { vid: s.vid, t: s.t, d: s.d, items: s.idx.map(function(r){ return allRows[r-1]; }) };
-    });
-    renderStats(allRows, data.meta);
-    buildChips(allRows);
+      var items = s.idx.map(function(r){ return allRows[r-1]; }).filter(function(r){ return showMember || !r.mem; });
+      return { vid: s.vid, t: s.t, d: s.d, items: items };
+    }).filter(function(s){ return s.items.length > 0; });
+    renderStats(visibleRows, data.meta);
+    buildChips(visibleRows);
     renderPage();
   }).catch(function(err){
     tbody.innerHTML = '<tr><td colspan="5" class="empty">データの読み込みに失敗しました: '+esc(err.message)+'</td></tr>';
