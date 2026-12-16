@@ -648,11 +648,10 @@
     });
 
     filteredStreams = allStreams.map(function(s){
-      var titleMatches = term && s.t.toLowerCase().indexOf(term) !== -1;
       var items = s.idx.map(function(r){ return allRows[r-1]; }).filter(function(r){
         if(!showMember && r.mem) return false;
         if(activeKind !== "all" && r.k !== activeKind) return false;
-        if(term && !titleMatches && !rowMatches(r, term)) return false;
+        if(term && !rowMatches(r, term)) return false;
         return true;
       });
       return { vid: s.vid, t: s.t, d: s.d, items: items };
@@ -791,7 +790,7 @@
     if(!btn) return;
     mode = btn.dataset.mode;
     searchInput.placeholder = mode === 'streams'
-      ? 'ユーザー名・コメント内容・配信タイトルで検索'
+      ? 'ユーザー名・コメント内容で検索'
       : 'ユーザー名・コメント内容で検索（例: 頭痛が痛い）';
     document.querySelectorAll('.modeswitch button').forEach(function(b){ b.classList.remove('active'); });
     btn.classList.add('active');
