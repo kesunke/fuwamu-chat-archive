@@ -1,53 +1,35 @@
 """Rebuild data/site_data.json (flat per-user + per-stream grouping) and docs/index.html
-from data/aggregate.json + data/emoji_parts.json, downloading/caching any emoji or sticker
-images that are not yet in data/image_cache.json."""
-import base64
+from data/aggregate.json + data/emoji_parts.json.
+
+Unlike the Claude-artifact build, GitHub Pages has no CSP restriction on image sources,
+so emoji/sticker images are linked directly to their original YouTube CDN URL instead of
+being inlined as base64 data URIs -- that one change removes the vast majority of the
+file's weight (the same handful of emoji images were being duplicated, fully base64-encoded,
+into every single occurrence)."""
 import datetime
 import json
 import os
 import sys
-import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import load_json, save_json, KIND_LABEL
+from common import load_json, KIND_LABEL
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(BASE, "data")
 AGG_PATH = os.path.join(DATA, "aggregate.json")
 PARTS_PATH = os.path.join(DATA, "emoji_parts.json")
-IMAGE_CACHE_PATH = os.path.join(DATA, "image_cache.json")
 TEMPLATE_PATH = os.path.join(BASE, "template.html")
 OUT_PATH = os.path.join(BASE, "docs", "index.html")
 JST = datetime.timezone(datetime.timedelta(hours=9))
 
 
-def ensure_image_cache(parts_result, image_cache):
-    changed = False
-    for parts in parts_result.values():
-        for p in parts:
-            url = p.get("url")
-            if not url or url in image_cache:
-                continue
-            fetch_url = url if url.startswith("http") else "https:" + url
-            try:
-                with urllib.request.urlopen(fetch_url, timeout=15) as resp:
-                    content_type = resp.headers.get("Content-Type", "image/png")
-                    body = resp.read()
-                b64 = base64.b64encode(body).decode("ascii")
-                image_cache[url] = f"data:{content_type};base64,{b64}"
-                changed = True
-            except Exception as e:
-                print(f"image fetch failed: {url} {e!r}")
-    if changed:
-        save_json(IMAGE_CACHE_PATH, image_cache)
-    return image_cache
+def resolve_url(url):
+    return url if url.startswith("http") else "https:" + url
 
 
 def main():
     aggregate = load_json(AGG_PATH, {})
     parts_result = load_json(PARTS_PATH, {})
-    image_cache = load_json(IMAGE_CACHE_PATH, {})
-    image_cache = ensure_image_cache(parts_result, image_cache)
 
     rows = sorted(aggregate.values(), key=lambda r: r["ts_usec"])
     users = []
@@ -71,11 +53,7 @@ def main():
                 if p["type"] == "text":
                     parts.append(p)
                 else:
-                    data_uri = image_cache.get(p["url"])
-                    if data_uri:
-                        parts.append({"type": p["type"], "url": data_uri, "alt": p.get("alt", "")})
-                    else:
-                        parts.append({"type": "text", "text": p.get("alt", "")})
+                    parts.append({"type": p["type"], "url": resolve_url(p["url"]), "alt": p.get("alt", "")})
             entry["p"] = parts
         users.append(entry)
 
