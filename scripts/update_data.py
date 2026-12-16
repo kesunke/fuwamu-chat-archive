@@ -1,0 +1,192 @@
+"""Incremental update: find archives not yet processed, download their live chat
+replay, and fold new "first ever comment per user" records into data/aggregate.json.
+
+Only touches videos that are not already in data/known_videos.json (and retries any
+video previously parked in data/pending_member.json because member-only auth failed).
+Never re-scans the whole channel history.
+"""
+import json
+import os
+import shutil
+import subprocess
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import log, load_json, save_json, extract_messages, build_parts, SHORTCODE_RE
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(BASE, "data")
+VIDEOS_PATH = os.path.join(DATA, "videos.json")
+KNOWN_PATH = os.path.join(DATA, "known_videos.json")
+PENDING_PATH = os.path.join(DATA, "pending_member.json")
+AGG_PATH = os.path.join(DATA, "aggregate.json")
+PARTS_PATH = os.path.join(DATA, "emoji_parts.json")
+LOG_PATH = os.path.join(BASE, "update_log.txt")
+CHAT_TMP_DIR = os.path.join(BASE, "t")
+COOKIES_SECRET = os.path.join(BASE, "cookies_secret.txt")
+COOKIES_WORKING = os.path.join(BASE, "cookies_working.txt")
+CHANNEL_URL = "https://www.youtube.com/@yoiyume_fuwamu/streams"
+MAX_NEW_PER_RUN = 15  # safety cap so a single run can't balloon
+
+os.makedirs(CHAT_TMP_DIR, exist_ok=True)
+
+
+def fetch_channel_videos():
+    cmd = [sys.executable, "-m", "yt_dlp", "--flat-playlist", "--dump-single-json", CHANNEL_URL]
+    result = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
+    data = json.loads(result.stdout)
+    out = []
+    for e in data.get("entries") or []:
+        if e.get("live_status") == "was_live":
+            out.append({"id": e["id"], "title": e.get("title") or "", "duration": e.get("duration")})
+    return out
+
+
+def try_download(vid, use_cookies):
+    out_template = os.path.join(CHAT_TMP_DIR, vid)
+    chat_file = out_template + ".live_chat.json"
+    url = f"https://www.youtube.com/watch?v={vid}"
+    if use_cookies:
+        cmd = [
+            sys.executable, "-m", "yt_dlp",
+            "--remote-components", "ejs:github", "--js-runtimes", "node",
+            "--cookies", COOKIES_WORKING,
+            "--skip-download", "--write-subs", "--sub-langs", "live_chat",
+            "--no-warnings", "--retries", "3", "--fragment-retries", "5",
+            "-o", out_template, url,
+        ]
+    else:
+        cmd = [
+            sys.executable, "-m", "yt_dlp",
+            "--skip-download", "--write-subs", "--sub-langs", "live_chat",
+            "--no-warnings", "--retries", "2",
+            "-o", out_template, url,
+        ]
+    try:
+        subprocess.run(cmd, capture_output=True, text=True, timeout=900)
+    except subprocess.TimeoutExpired:
+        return None
+    return chat_file if os.path.exists(chat_file) else None
+
+
+def process_video(vid, title, chat_file, aggregate, parts_result):
+    msg_count = 0
+    new_authors = 0
+    with open(chat_file, encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                obj = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            rca = obj.get("replayChatItemAction")
+            if not rca:
+                continue
+            offset_msec = rca.get("videoOffsetTimeMsec")
+            try:
+                offset_sec = int(offset_msec) // 1000 if offset_msec is not None else None
+            except (TypeError, ValueError):
+                offset_sec = None
+            for act in (rca.get("actions") or []):
+                add = act.get("addChatItemAction")
+                if not add:
+                    continue
+                item = add.get("item")
+                if not item:
+                    continue
+                for author_id, author_name, ts_usec, text, kind, renderer in extract_messages(item):
+                    if author_id is None or ts_usec is None:
+                        continue
+                    msg_count += 1
+                    try:
+                        ts_int = int(ts_usec)
+                    except (TypeError, ValueError):
+                        continue
+                    existing = aggregate.get(author_id)
+                    if existing is None or ts_int < existing["ts_usec"]:
+                        if existing is None:
+                            new_authors += 1
+                        aggregate[author_id] = {
+                            "author_id": author_id,
+                            "author_name": author_name,
+                            "ts_usec": ts_int,
+                            "text": text,
+                            "kind": kind,
+                            "video_id": vid,
+                            "video_title": title,
+                            "offset_sec": offset_sec,
+                        }
+                        if SHORTCODE_RE.search(text) or kind == "liveChatPaidStickerRenderer":
+                            parts = build_parts(renderer)
+                            if parts:
+                                parts_result[f"{author_id}|{ts_int}"] = parts
+    return msg_count, new_authors
+
+
+def main():
+    videos_meta = load_json(VIDEOS_PATH, [])
+    known = set(load_json(KNOWN_PATH, []))
+    pending = load_json(PENDING_PATH, {})
+    aggregate = load_json(AGG_PATH, {})
+    parts_result = load_json(PARTS_PATH, {})
+
+    log("=== checking channel for new archives ===", LOG_PATH)
+    try:
+        current = fetch_channel_videos()
+    except Exception as e:
+        log(f"FAILED to list channel videos: {e!r}", LOG_PATH)
+        return
+
+    title_by_id = {v["id"]: v["title"] for v in current}
+    meta_ids = {v["id"] for v in videos_meta}
+    for v in current:
+        if v["id"] not in meta_ids:
+            videos_meta.append(v)
+    save_json(VIDEOS_PATH, videos_meta)
+
+    new_ids = [v["id"] for v in current if v["id"] not in known and v["id"] not in pending]
+    retry_ids = list(pending.keys())
+    to_process = (new_ids + retry_ids)[:MAX_NEW_PER_RUN]
+
+    if not to_process:
+        log("no new or pending videos", LOG_PATH)
+        return
+
+    have_cookies = os.path.exists(COOKIES_SECRET)
+
+    for vid in to_process:
+        title = title_by_id.get(vid, pending.get(vid, ""))
+        chat_file = try_download(vid, use_cookies=False)
+        used_cookies = False
+        if chat_file is None and have_cookies:
+            shutil.copyfile(COOKIES_SECRET, COOKIES_WORKING)
+            chat_file = try_download(vid, use_cookies=True)
+            used_cookies = True
+
+        if chat_file is None:
+            log(f"{vid} FAILED (cookies_tried={used_cookies}, likely member-only) -> pending", LOG_PATH)
+            pending[vid] = title
+            save_json(PENDING_PATH, pending)
+            continue
+
+        msg_count, new_authors = process_video(vid, title, chat_file, aggregate, parts_result)
+        try:
+            os.remove(chat_file)
+        except OSError:
+            pass
+
+        known.add(vid)
+        pending.pop(vid, None)
+        save_json(KNOWN_PATH, sorted(known))
+        save_json(PENDING_PATH, pending)
+        save_json(AGG_PATH, aggregate)
+        save_json(PARTS_PATH, parts_result)
+        log(f"{vid} ok msgs={msg_count} new_authors={new_authors} total_users={len(aggregate)} title={title[:40]}", LOG_PATH)
+
+    log(f"=== done: {len(to_process)} candidates, {len(known)} known, {len(pending)} pending ===", LOG_PATH)
+
+
+if __name__ == "__main__":
+    main()

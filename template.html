@@ -1,0 +1,802 @@
+<title>初コメ記録帳</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+  :root{
+    --bg:#f6f4fc;
+    --surface:#ffffff;
+    --surface-alt:#efebfa;
+    --surface-raised:#ffffff;
+    --border:#e1dbf1;
+    --text:#211f36;
+    --text-dim:#6b6690;
+    --text-faint:#8d88ab;
+    --accent:#7c5cdb;
+    --accent-soft:#efe9fb;
+    --accent2:#d6618b;
+    --accent2-soft:#fbeaf0;
+    --good:#2f8f72;
+    --good-soft:#e5f5ef;
+    --shadow: 0 1px 2px rgba(40,30,80,.06), 0 8px 24px -12px rgba(40,30,80,.18);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#14172a;
+      --surface:#1b1e38;
+      --surface-alt:#232749;
+      --surface-raised:#272b52;
+      --border:#343a63;
+      --text:#ecebf7;
+      --text-dim:#a9a9d4;
+      --text-faint:#7d7cab;
+      --accent:#b2a0ff;
+      --accent-soft:#2a2659;
+      --accent2:#f3a0c2;
+      --accent2-soft:#3a2238;
+      --good:#79d9b8;
+      --good-soft:#1c3a37;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 12px 32px -16px rgba(0,0,0,.6);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#14172a;
+    --surface:#1b1e38;
+    --surface-alt:#232749;
+    --surface-raised:#272b52;
+    --border:#343a63;
+    --text:#ecebf7;
+    --text-dim:#a9a9d4;
+    --text-faint:#7d7cab;
+    --accent:#b2a0ff;
+    --accent-soft:#2a2659;
+    --accent2:#f3a0c2;
+    --accent2-soft:#3a2238;
+    --good:#79d9b8;
+    --good-soft:#1c3a37;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 12px 32px -16px rgba(0,0,0,.6);
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter',"Hiragino Sans","Yu Gothic",sans-serif;
+    font-feature-settings:'tnum' 1;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:1040px;
+    margin:0 auto;
+    padding:28px 20px 80px;
+  }
+
+  /* ---------- header ---------- */
+  .top{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:16px;
+    margin-bottom:22px;
+  }
+  .eyebrow{
+    font-size:12.5px;
+    letter-spacing:.09em;
+    color:var(--accent2);
+    font-weight:600;
+    text-transform:uppercase;
+    display:flex;
+    align-items:center;
+    gap:7px;
+    margin-bottom:6px;
+  }
+  .eyebrow::before{ content:"🐑"; font-size:13px; }
+  h1{
+    font-family:'Zen Maru Gothic',sans-serif;
+    font-weight:700;
+    font-size:clamp(26px,4vw,34px);
+    margin:0 0 6px;
+    text-wrap:balance;
+    letter-spacing:.01em;
+  }
+  .sub{
+    color:var(--text-dim);
+    font-size:14.5px;
+    margin:0;
+    max-width:60ch;
+  }
+  .sub a{ color:var(--accent); text-decoration:none; border-bottom:1px solid transparent; }
+  .sub a:hover{ border-color:var(--accent); }
+
+  /* ---------- stat tiles ---------- */
+  .stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin-bottom:22px;
+  }
+  .stat{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:14px 16px;
+    box-shadow:var(--shadow);
+  }
+  .stat .v{
+    font-family:'Zen Maru Gothic',sans-serif;
+    font-size:22px;
+    font-weight:700;
+    color:var(--accent);
+    line-height:1.15;
+  }
+  .stat .l{
+    font-size:12px;
+    color:var(--text-dim);
+    margin-top:3px;
+  }
+  @media (max-width:680px){ .stats{ grid-template-columns:repeat(2,1fr); } }
+
+  /* ---------- controls ---------- */
+  .controls{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    align-items:center;
+    margin-bottom:14px;
+    position:sticky;
+    top:0;
+    background:var(--bg);
+    padding:10px 0;
+    z-index:5;
+  }
+  .search{
+    flex:1 1 220px;
+    position:relative;
+  }
+  .search input{
+    width:100%;
+    padding:10px 14px 10px 36px;
+    border-radius:10px;
+    border:1px solid var(--border);
+    background:var(--surface);
+    color:var(--text);
+    font-size:14px;
+    font-family:inherit;
+    outline:none;
+    transition:border-color .15s;
+  }
+  .search input:focus{ border-color:var(--accent); }
+  .search::before{
+    content:"🔍";
+    position:absolute;
+    left:11px; top:50%;
+    transform:translateY(-50%);
+    font-size:13px;
+    opacity:.6;
+  }
+  .chips{ display:flex; gap:6px; flex-wrap:wrap; }
+  .chip{
+    border:1px solid var(--border);
+    background:var(--surface);
+    color:var(--text-dim);
+    font-size:12.5px;
+    font-weight:500;
+    padding:7px 13px;
+    border-radius:999px;
+    cursor:pointer;
+    font-family:inherit;
+    white-space:nowrap;
+    transition:background .15s,color .15s,border-color .15s;
+  }
+  .chip:hover{ border-color:var(--accent); color:var(--text); }
+  .chip.active{
+    background:var(--accent);
+    border-color:var(--accent);
+    color:#fff;
+  }
+  .count-line{
+    font-size:12.5px;
+    color:var(--text-faint);
+    margin:0 0 10px 2px;
+  }
+
+  .modeswitch{
+    display:inline-flex;
+    border:1px solid var(--border);
+    border-radius:999px;
+    padding:3px;
+    background:var(--surface);
+    gap:2px;
+  }
+  .modeswitch button{
+    border:none;
+    background:transparent;
+    color:var(--text-dim);
+    font-family:inherit;
+    font-size:12.5px;
+    font-weight:600;
+    padding:6px 14px;
+    border-radius:999px;
+    cursor:pointer;
+    white-space:nowrap;
+  }
+  .modeswitch button.active{
+    background:var(--accent);
+    color:#fff;
+  }
+
+  /* ---------- stream cards (per-stream view) ---------- */
+  .streamlist{ display:flex; flex-direction:column; gap:14px; }
+  .streamcard{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+  }
+  .streamhead{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    flex-wrap:wrap;
+    padding:13px 16px;
+    background:var(--surface-alt);
+    border-bottom:1px solid var(--border);
+  }
+  .streamhead .sdate{
+    font-variant-numeric:tabular-nums;
+    color:var(--text-faint);
+    font-size:12px;
+    white-space:nowrap;
+  }
+  .streamhead a.stitle{
+    flex:1 1 auto;
+    min-width:0;
+    color:var(--text);
+    font-weight:600;
+    font-size:14px;
+    text-decoration:none;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+  }
+  .streamhead a.stitle:hover{ color:var(--accent); text-decoration:underline; }
+  .streamhead .scount{
+    flex-shrink:0;
+    font-size:11px;
+    font-weight:700;
+    color:var(--accent);
+    background:var(--accent-soft);
+    padding:3px 10px;
+    border-radius:999px;
+    white-space:nowrap;
+  }
+  table.susers{ width:100%; border-collapse:collapse; font-size:13px; }
+  table.susers td{
+    padding:9px 16px;
+    border-bottom:1px solid var(--border);
+    vertical-align:top;
+  }
+  table.susers tr:last-child td{ border-bottom:none; }
+  table.susers tr:hover{ background:var(--surface-alt); }
+  table.susers td.stime{
+    white-space:nowrap;
+    font-variant-numeric:tabular-nums;
+    color:var(--text-faint);
+    width:1%;
+  }
+  table.susers td.stime a{ color:var(--text-faint); text-decoration:none; }
+  table.susers td.stime a:hover{ color:var(--accent); }
+  table.susers td.suname{ font-weight:600; white-space:nowrap; width:1%; }
+  table.susers td.smsg{ color:var(--text); }
+
+  /* ---------- table ---------- */
+  .tablewrap{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+  }
+  table{ width:100%; border-collapse:collapse; font-size:13.5px; }
+  thead th{
+    text-align:left;
+    font-size:11.5px;
+    text-transform:uppercase;
+    letter-spacing:.06em;
+    color:var(--text-faint);
+    font-weight:600;
+    padding:12px 14px;
+    border-bottom:1px solid var(--border);
+    background:var(--surface-alt);
+  }
+  th.num, td.num{ text-align:right; }
+  tbody td{
+    padding:12px 14px;
+    border-bottom:1px solid var(--border);
+    vertical-align:top;
+  }
+  tbody tr:last-child td{ border-bottom:none; }
+  tbody tr:hover{ background:var(--surface-alt); }
+  .rank{
+    font-family:'Zen Maru Gothic',sans-serif;
+    font-weight:700;
+    color:var(--text-faint);
+    font-size:13px;
+  }
+  .uname{
+    font-weight:600;
+    word-break:break-word;
+  }
+  .when{
+    color:var(--text-dim);
+    white-space:nowrap;
+    font-variant-numeric:tabular-nums;
+  }
+  .msg{
+    color:var(--text);
+    max-width:280px;
+  }
+  .msg q, .smsg q{ quotes:"\201C" "\201D"; color:var(--text-dim); }
+  .msg .stamp-row, .smsg .stamp-row{
+    display:inline-flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:2px;
+    line-height:1.5;
+  }
+  .msg img.emoji, .smsg img.emoji{
+    width:20px;
+    height:20px;
+    vertical-align:-5px;
+    object-fit:contain;
+  }
+  .msg img.sticker, .smsg img.sticker{
+    width:56px;
+    height:56px;
+    object-fit:contain;
+    border-radius:8px;
+    background:var(--surface-alt);
+    padding:4px;
+    display:block;
+    margin-top:2px;
+  }
+  .smsg img.sticker{ width:40px; height:40px; }
+  .video{
+    color:var(--text-dim);
+    max-width:230px;
+  }
+  .video a{
+    color:var(--accent);
+    text-decoration:none;
+    font-weight:600;
+    display:inline-flex;
+    align-items:center;
+    gap:4px;
+  }
+  .video a:hover{ text-decoration:underline; }
+  .video .title{
+    display:block;
+    font-size:12px;
+    color:var(--text-faint);
+    margin-bottom:3px;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    display:-webkit-box;
+    -webkit-line-clamp:2;
+    -webkit-box-orient:vertical;
+  }
+  .badge{
+    display:inline-block;
+    font-size:11px;
+    font-weight:600;
+    padding:3px 9px;
+    border-radius:999px;
+    white-space:nowrap;
+  }
+  .badge.k-chat{ background:var(--accent-soft); color:var(--accent); }
+  .badge.k-super{ background:var(--accent2-soft); color:var(--accent2); }
+  .badge.k-member,.badge.k-gift{ background:var(--good-soft); color:var(--good); }
+
+  .empty{
+    padding:60px 20px;
+    text-align:center;
+    color:var(--text-faint);
+    font-size:14px;
+  }
+
+  /* ---------- pagination ---------- */
+  .pager{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:6px;
+    margin-top:18px;
+    flex-wrap:wrap;
+  }
+  .pager button{
+    border:1px solid var(--border);
+    background:var(--surface);
+    color:var(--text-dim);
+    font-family:inherit;
+    font-size:13px;
+    font-weight:600;
+    padding:7px 12px;
+    border-radius:8px;
+    cursor:pointer;
+  }
+  .pager button:hover:not(:disabled){ border-color:var(--accent); color:var(--text); }
+  .pager button:disabled{ opacity:.35; cursor:default; }
+  .pager .page-info{ font-size:12.5px; color:var(--text-faint); padding:0 6px; }
+
+  footer{
+    margin-top:36px;
+    padding-top:18px;
+    border-top:1px solid var(--border);
+    font-size:12px;
+    line-height:1.7;
+    color:var(--text-faint);
+  }
+  footer b{ color:var(--text-dim); }
+
+  :focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
+
+  @media (prefers-reduced-motion: reduce){ *{ transition:none !important; } }
+
+  /* ---------- mobile: card-stacked tables ---------- */
+  @media (max-width:640px){
+    .wrap{ padding:18px 14px 60px; }
+    .controls{ padding:8px 0; }
+    .search{ flex:1 1 100%; order:3; }
+    .modeswitch{ order:1; }
+    .chips{ order:4; }
+    .count-line{ margin-top:2px; }
+
+    .tablewrap table, .tablewrap tbody, .tablewrap tr, .tablewrap td{
+      display:block; width:auto;
+    }
+    .tablewrap thead{ display:none; }
+    .tablewrap tbody tr{
+      display:flex;
+      flex-wrap:wrap;
+      align-items:baseline;
+      column-gap:8px;
+      row-gap:4px;
+      padding:13px 14px;
+      border-bottom:1px solid var(--border);
+    }
+    .tablewrap tbody tr:last-child{ border-bottom:none; }
+    .tablewrap td{ padding:0; border:none; max-width:none; }
+    .tablewrap td.num{ order:1; }
+    .tablewrap td.uname{ order:2; }
+    .tablewrap td.when{ order:3; margin-left:auto; text-align:right; }
+    .tablewrap td.msg{ order:4; flex:1 1 100%; }
+    .tablewrap td.video{ order:5; flex:1 1 100%; margin-top:2px; }
+    .video .title{ -webkit-line-clamp:3; }
+
+    table.susers, table.susers tbody, table.susers tr, table.susers td{
+      display:block; width:auto;
+    }
+    table.susers tr{
+      display:flex;
+      flex-wrap:wrap;
+      align-items:baseline;
+      column-gap:8px;
+      row-gap:4px;
+      padding:10px 14px;
+    }
+    table.susers td{ padding:0; border:none; }
+    table.susers td.stime{ order:1; width:auto; flex:0 0 auto; }
+    table.susers td.suname{ order:2; width:auto; flex:0 1 auto; }
+    table.susers td.smsg{ order:3; flex:1 1 100%; }
+    .streamhead{ padding:11px 14px; }
+  }
+</style>
+
+<div class="wrap">
+  <div class="top">
+    <div>
+      <div class="eyebrow">宵夢ふわむ Ch. ・ 配信チャット分析</div>
+      <h1>初コメ記録帳</h1>
+      <p class="sub">全アーカイブ配信(メンバー限定含む)のチャット欄を遡って、リスナーさん一人ひとりの「一番古いコメント」を集めました。絵文字やスタンプもそのまま再現し、見つけたら配信の該当タイムスタンプへジャンプできます。</p>
+    </div>
+  </div>
+
+  <div class="stats" id="stats">
+    <div class="stat"><div class="v">—</div><div class="l">読み込み中…</div></div>
+  </div>
+
+  <div class="controls">
+    <div class="modeswitch" id="modeSwitch">
+      <button data-mode="users" class="active">ユーザーごと</button>
+      <button data-mode="streams">配信ごと</button>
+    </div>
+    <div class="search">
+      <input id="searchInput" type="text" placeholder="ユーザー名・コメント内容で検索（例: 頭痛が痛い）" autocomplete="off">
+    </div>
+    <div class="chips" id="chips"></div>
+  </div>
+
+  <p class="count-line" id="countLine"></p>
+
+  <div class="tablewrap" id="usersView">
+    <table>
+      <thead>
+        <tr>
+          <th class="num">#</th>
+          <th>ユーザー</th>
+          <th>初コメ日時 (JST)</th>
+          <th>内容</th>
+          <th>配信</th>
+        </tr>
+      </thead>
+      <tbody id="tbody">
+        <tr><td colspan="5" class="empty">読み込み中…</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="streamlist" id="streamsView" hidden></div>
+
+  <div class="pager" id="pager"></div>
+
+  <footer>
+    <p><b>集計方法：</b> yt-dlpでチャンネルの過去配信アーカイブ（メンバー限定配信を含む全321本中320本）のライブチャットリプレイを取得し、投稿者ID単位でタイムスタンプが最も古いコメントを採用しています（字幕データが存在しない配信1本のみ集計対象外）。「初コメ」には通常のチャット発言のほか、スーパーチャット・メンバー加入・ギフトメンバーシップ受領の表示イベントも含みます（種別バッジ参照）。絵文字・有料スタンプを含むコメントは元配信から画像を再取得して表示しています。日時は配信内の経過時間ではなく、コメントが実際に投稿された実時刻（JST）です。配信開始直後（待機画面中）のコメントはリンクのt=0sとして表示されます。「配信ごと」表示では、各配信でその回が初コメとなったリスナーさんだけをまとめています。</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var allRows = [];
+  var allStreams = [];
+  var filtered = [];
+  var filteredStreams = [];
+  var page = 1;
+  var pageSize = 50;
+  var streamPageSize = 8;
+  var activeKind = "all";
+  var searchTerm = "";
+  var mode = "users";
+
+  var KIND_CLASS = {
+    "チャット": "k-chat",
+    "スパチャ": "k-super",
+    "スパチャ(スタンプ)": "k-super",
+    "新規メンバー": "k-member",
+    "ギフト購入": "k-gift",
+    "ギフト受領": "k-gift"
+  };
+
+  var tbody = document.getElementById('tbody');
+  var pager = document.getElementById('pager');
+  var countLine = document.getElementById('countLine');
+  var chipsEl = document.getElementById('chips');
+  var searchInput = document.getElementById('searchInput');
+  var statsEl = document.getElementById('stats');
+  var usersView = document.getElementById('usersView');
+  var streamsView = document.getElementById('streamsView');
+  var modeSwitch = document.getElementById('modeSwitch');
+
+  function esc(s){
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+    });
+  }
+
+  function renderStats(rows){
+    var kinds = {};
+    rows.forEach(function(r){ kinds[r.k] = (kinds[r.k]||0) + 1; });
+    var chatCount = kinds["チャット"] || 0;
+    var first = rows[0];
+    statsEl.innerHTML =
+      stat(rows.length.toLocaleString('ja-JP'), "記録されたユーザー数") +
+      stat(chatCount.toLocaleString('ja-JP'), "うち通常チャット") +
+      stat("320 / 321", "解析できたアーカイブ本数") +
+      stat(first ? first.d.slice(0,10) : "—", "初配信（最古の初コメ日）");
+  }
+  function stat(v,l){
+    return '<div class="stat"><div class="v">'+esc(v)+'</div><div class="l">'+esc(l)+'</div></div>';
+  }
+
+  function buildChips(rows){
+    var order = ["all","チャット","スパチャ","スパチャ(スタンプ)","新規メンバー","ギフト受領","ギフト購入"];
+    var present = {};
+    rows.forEach(function(r){ present[r.k] = true; });
+    var labels = { all: "すべて" };
+    chipsEl.innerHTML = "";
+    order.forEach(function(key){
+      if(key !== "all" && !present[key]) return;
+      var btn = document.createElement('button');
+      btn.className = 'chip' + (key === activeKind ? ' active' : '');
+      btn.textContent = labels[key] || key;
+      btn.dataset.kind = key;
+      btn.addEventListener('click', function(){
+        activeKind = key;
+        page = 1;
+        document.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+        btn.classList.add('active');
+        applyFilter();
+      });
+      chipsEl.appendChild(btn);
+    });
+  }
+
+  function rowMatches(r, term){
+    if(r.n.toLowerCase().indexOf(term) !== -1) return true;
+    if(r.m && r.m.toLowerCase().indexOf(term) !== -1) return true;
+    return false;
+  }
+
+  function applyFilter(){
+    var term = searchTerm.trim().toLowerCase();
+    filtered = allRows.filter(function(r){
+      if(activeKind !== "all" && r.k !== activeKind) return false;
+      if(term && !rowMatches(r, term)) return false;
+      return true;
+    });
+
+    filteredStreams = allStreams.map(function(s){
+      var titleMatches = term && s.t.toLowerCase().indexOf(term) !== -1;
+      var items = s.idx.map(function(r){ return allRows[r-1]; }).filter(function(r){
+        if(activeKind !== "all" && r.k !== activeKind) return false;
+        if(term && !titleMatches && !rowMatches(r, term)) return false;
+        return true;
+      });
+      return { vid: s.vid, t: s.t, d: s.d, items: items };
+    }).filter(function(s){ return s.items.length > 0; });
+
+    page = 1;
+    renderPage();
+  }
+
+  function renderMessage(r){
+    if(Array.isArray(r.p) && r.p.length){
+      var html = '<span class="stamp-row">';
+      r.p.forEach(function(part){
+        if(part.type === 'text'){
+          html += '<q>' + esc(part.text) + '</q>';
+        } else if(part.type === 'emoji'){
+          html += '<img class="emoji" src="'+ esc(part.url) +'" alt="'+ esc(part.alt||'') +'" title="'+ esc(part.alt||'') +'" loading="lazy">';
+        } else if(part.type === 'sticker'){
+          html += '<img class="sticker" src="'+ esc(part.url) +'" alt="'+ esc(part.alt||'') +'" title="'+ esc(part.alt||'') +'" loading="lazy">';
+        }
+      });
+      html += '</span>';
+      return html;
+    }
+    if(r.m){
+      return '<q>'+esc(r.m)+'</q>';
+    }
+    return '<span style="color:var(--text-faint)">（本文なし）</span>';
+  }
+
+  function renderPager(pages){
+    pager.innerHTML =
+      '<button '+(page<=1?'disabled':'')+' id="pFirst">« 最初</button>' +
+      '<button '+(page<=1?'disabled':'')+' id="pPrev">‹ 前へ</button>' +
+      '<span class="page-info">'+ page +' / '+ pages +' ページ</span>' +
+      '<button '+(page>=pages?'disabled':'')+' id="pNext">次へ ›</button>' +
+      '<button '+(page>=pages?'disabled':'')+' id="pLast">最後 »</button>';
+
+    var set = function(id, p){
+      var el = document.getElementById(id);
+      if(el) el.addEventListener('click', function(){ page = p; renderPage(); window.scrollTo({top:0,behavior:'smooth'}); });
+    };
+    set('pFirst', 1);
+    set('pPrev', Math.max(1, page-1));
+    set('pNext', Math.min(pages, page+1));
+    set('pLast', pages);
+  }
+
+  function renderUsersPage(){
+    var total = filtered.length;
+    var pages = Math.max(1, Math.ceil(total / pageSize));
+    if(page > pages) page = pages;
+    var start = (page-1) * pageSize;
+    var slice = filtered.slice(start, start + pageSize);
+
+    countLine.textContent = total.toLocaleString('ja-JP') + " 人中 " +
+      (total === 0 ? 0 : start+1) + "–" + Math.min(start+pageSize, total) + " 人を表示";
+
+    if(slice.length === 0){
+      tbody.innerHTML = '<tr><td colspan="5" class="empty">該当するユーザーが見つかりませんでした</td></tr>';
+    } else {
+      tbody.innerHTML = slice.map(function(r){
+        var kc = KIND_CLASS[r.k] || 'k-chat';
+        return '<tr>' +
+          '<td class="num rank">'+ r.r +'</td>' +
+          '<td class="uname">'+ esc(r.n) +'</td>' +
+          '<td class="when">'+ esc(r.d) +'<br><span class="badge '+kc+'">'+ esc(r.k) +'</span></td>' +
+          '<td class="msg">'+ renderMessage(r) +'</td>' +
+          '<td class="video"><span class="title">'+ esc(r.t) +'</span>' +
+            '<a href="'+ esc(r.l) +'" target="_blank" rel="noopener">▶ この瞬間を見る</a></td>' +
+          '</tr>';
+      }).join('');
+    }
+    renderPager(pages);
+  }
+
+  function renderStreamsPage(){
+    var total = filteredStreams.length;
+    var pages = Math.max(1, Math.ceil(total / streamPageSize));
+    if(page > pages) page = pages;
+    var start = (page-1) * streamPageSize;
+    var slice = filteredStreams.slice(start, start + streamPageSize);
+
+    var totalNew = filteredStreams.reduce(function(sum,s){ return sum + s.items.length; }, 0);
+    countLine.textContent = total.toLocaleString('ja-JP') + " 配信・初コメ合計 " + totalNew.toLocaleString('ja-JP') + " 件中 " +
+      (total === 0 ? 0 : start+1) + "–" + Math.min(start+streamPageSize, total) + " 配信を表示";
+
+    if(slice.length === 0){
+      streamsView.innerHTML = '<div class="empty">該当する配信が見つかりませんでした</div>';
+    } else {
+      streamsView.innerHTML = slice.map(function(s){
+        var rows = s.items.map(function(r){
+          var kc = KIND_CLASS[r.k] || 'k-chat';
+          var time = r.d.slice(11);
+          return '<tr>' +
+            '<td class="stime"><a href="'+ esc(r.l) +'" target="_blank" rel="noopener">'+ esc(time) +'</a></td>' +
+            '<td class="suname">'+ esc(r.n) +' <span class="badge '+kc+'" style="margin-left:4px;">'+ esc(r.k) +'</span></td>' +
+            '<td class="smsg">'+ renderMessage(r) +'</td>' +
+            '</tr>';
+        }).join('');
+        return '<div class="streamcard">' +
+          '<div class="streamhead">' +
+            '<span class="sdate">'+ esc(s.d.slice(0,10)) +'</span>' +
+            '<a class="stitle" href="https://youtu.be/'+ esc(s.vid) +'" target="_blank" rel="noopener">'+ esc(s.t) +'</a>' +
+            '<span class="scount">初コメ '+ s.items.length +' 人</span>' +
+          '</div>' +
+          '<table class="susers"><tbody>'+ rows +'</tbody></table>' +
+        '</div>';
+      }).join('');
+    }
+    renderPager(pages);
+  }
+
+  function renderPage(){
+    if(mode === 'streams'){
+      usersView.hidden = true;
+      streamsView.hidden = false;
+      renderStreamsPage();
+    } else {
+      usersView.hidden = false;
+      streamsView.hidden = true;
+      renderUsersPage();
+    }
+  }
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(e){
+    clearTimeout(searchTimer);
+    var val = e.target.value;
+    searchTimer = setTimeout(function(){ searchTerm = val; applyFilter(); }, 120);
+  });
+
+  modeSwitch.addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-mode]');
+    if(!btn) return;
+    mode = btn.dataset.mode;
+    searchInput.placeholder = mode === 'streams'
+      ? 'ユーザー名・コメント内容・配信タイトルで検索'
+      : 'ユーザー名・コメント内容で検索（例: 頭痛が痛い）';
+    document.querySelectorAll('.modeswitch button').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    page = 1;
+    renderPage();
+  });
+
+  Promise.resolve(JSON.parse(document.getElementById('siteData').textContent)).then(function(data){
+    allRows = data.users || [];
+    allStreams = data.streams || [];
+    filtered = allRows;
+    filteredStreams = allStreams.map(function(s){
+      return { vid: s.vid, t: s.t, d: s.d, items: s.idx.map(function(r){ return allRows[r-1]; }) };
+    });
+    renderStats(allRows);
+    buildChips(allRows);
+    renderPage();
+  }).catch(function(err){
+    tbody.innerHTML = '<tr><td colspan="5" class="empty">データの読み込みに失敗しました: '+esc(err.message)+'</td></tr>';
+  });
+})();
+</script>

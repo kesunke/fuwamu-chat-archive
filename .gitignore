@@ -1,0 +1,5 @@
+t/
+cookies_secret.txt
+cookies_working.txt
+*.part
+*.part-Frag*
