@@ -436,6 +436,8 @@
   .pager button:hover:not(:disabled){ border-color:var(--accent); color:var(--text); }
   .pager button:disabled{ opacity:.35; cursor:default; }
   .pager .page-info{ font-size:12.5px; color:var(--text-faint); padding:0 6px; }
+  #pagerTop{ margin-top:0; margin-bottom:14px; }
+  #pagerTop:empty{ display:none; }
 
   footer{
     margin-top:36px;
@@ -526,6 +528,7 @@
   </div>
 
   <p class="count-line" id="countLine"></p>
+  <div class="pager" id="pagerTop"></div>
 
   <div class="tablewrap" id="usersView">
     <table>
@@ -579,6 +582,7 @@
 
   var tbody = document.getElementById('tbody');
   var pager = document.getElementById('pager');
+  var pagerTop = document.getElementById('pagerTop');
   var countLine = document.getElementById('countLine');
   var chipsEl = document.getElementById('chips');
   var searchInput = document.getElementById('searchInput');
@@ -682,21 +686,23 @@
   }
 
   function renderPager(pages){
-    pager.innerHTML =
-      '<button '+(page<=1?'disabled':'')+' id="pFirst">« 最初</button>' +
-      '<button '+(page<=1?'disabled':'')+' id="pPrev">‹ 前へ</button>' +
+    var html =
+      '<button '+(page<=1?'disabled':'')+' data-p="1">« 最初</button>' +
+      '<button '+(page<=1?'disabled':'')+' data-p="'+ Math.max(1, page-1) +'">‹ 前へ</button>' +
       '<span class="page-info">'+ page +' / '+ pages +' ページ</span>' +
-      '<button '+(page>=pages?'disabled':'')+' id="pNext">次へ ›</button>' +
-      '<button '+(page>=pages?'disabled':'')+' id="pLast">最後 »</button>';
+      '<button '+(page>=pages?'disabled':'')+' data-p="'+ Math.min(pages, page+1) +'">次へ ›</button>' +
+      '<button '+(page>=pages?'disabled':'')+' data-p="'+ pages +'">最後 »</button>';
 
-    var set = function(id, p){
-      var el = document.getElementById(id);
-      if(el) el.addEventListener('click', function(){ page = p; renderPage(); window.scrollTo({top:0,behavior:'smooth'}); });
-    };
-    set('pFirst', 1);
-    set('pPrev', Math.max(1, page-1));
-    set('pNext', Math.min(pages, page+1));
-    set('pLast', pages);
+    [pagerTop, pager].forEach(function(el){
+      el.innerHTML = html;
+      el.querySelectorAll('button[data-p]').forEach(function(btn){
+        btn.addEventListener('click', function(){
+          page = parseInt(btn.dataset.p, 10);
+          renderPage();
+          window.scrollTo({top:0, behavior:'smooth'});
+        });
+      });
+    });
   }
 
   function renderUsersPage(){
