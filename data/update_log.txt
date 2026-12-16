@@ -1,0 +1,13 @@
+[2026-12-16 21:57:20] === checking channel for new archives ===
+[2026-12-16 21:57:27] ewuOqsDauI0 FAILED (cookies_tried=False) -> pending: [youtube] Extracting URL: https://www.youtube.com/watch?v=ewuOqsDauI0
+[youtube] ewuOqsDauI0: Downloading webpage
+[youtube] ewuOqsDauI0: Downloading visionos player API JSON
+[2026-12-16 21:57:49] GiDUi0L4JME ok msgs=3492 new_authors=104 total_users=5452 title=🥃 初見さん来たら○○飲む？！🥃 たまにはやんちゃな企画、ってね♡ 飲酒雑談┆#
+[2026-12-16 21:58:02] lAdzo6WozyU ok msgs=1593 new_authors=3 total_users=5455 title=꒰悪魔と乾杯♡ ꒱ PUKEY GODDESS SHOT TRICK  ※ネタバ
+[2026-12-16 21:58:02] === done: 3 candidates, 323 known, 1 pending ===
+[2026-12-16 21:58:52] === checking channel for new archives ===
+[2026-12-16 21:58:59] ewuOqsDauI0 FAILED (cookies_tried=False) -> pending: ERROR: [youtube] ewuOqsDauI0: This video is available to this channel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=ewuOqsDauI0
+[youtube] ewuOqsDauI0: Downloading webpage
+[youtube] ewuOqsDauI0: Downloading visionos player API JSON
+[2026-12-16 21:58:59] === done: 1 candidates, 323 known, 1 pending ===

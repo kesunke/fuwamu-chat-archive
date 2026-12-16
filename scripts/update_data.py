@@ -21,7 +21,8 @@ KNOWN_PATH = os.path.join(DATA, "known_videos.json")
 PENDING_PATH = os.path.join(DATA, "pending_member.json")
 AGG_PATH = os.path.join(DATA, "aggregate.json")
 PARTS_PATH = os.path.join(DATA, "emoji_parts.json")
-LOG_PATH = os.path.join(BASE, "update_log.txt")
+LOG_PATH = os.path.join(DATA, "update_log.txt")
+LOG_MAX_LINES = 500
 CHAT_TMP_DIR = os.path.join(BASE, "t")
 COOKIES_SECRET = os.path.join(BASE, "cookies_secret.txt")
 COOKIES_WORKING = os.path.join(BASE, "cookies_working.txt")
@@ -33,7 +34,9 @@ os.makedirs(CHAT_TMP_DIR, exist_ok=True)
 
 def fetch_channel_videos():
     cmd = [sys.executable, "-m", "yt_dlp", "--flat-playlist", "--dump-single-json", CHANNEL_URL]
-    result = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
+    result = subprocess.run(
+        cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=300
+    )
     data = json.loads(result.stdout)
     out = []
     for e in data.get("entries") or []:
@@ -63,10 +66,15 @@ def try_download(vid, use_cookies):
             "-o", out_template, url,
         ]
     try:
-        subprocess.run(cmd, capture_output=True, text=True, timeout=900)
+        result = subprocess.run(
+            cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=900
+        )
     except subprocess.TimeoutExpired:
-        return None
-    return chat_file if os.path.exists(chat_file) else None
+        return None, "timeout after 900s"
+    if os.path.exists(chat_file):
+        return chat_file, None
+    reason = ((result.stderr or "") + (result.stdout or "")).strip()
+    return None, reason[-500:] if reason else "no chat file produced (no error output)"
 
 
 def process_video(vid, title, chat_file, aggregate, parts_result):
@@ -125,6 +133,16 @@ def process_video(vid, title, chat_file, aggregate, parts_result):
     return msg_count, new_authors
 
 
+def trim_log():
+    if not os.path.exists(LOG_PATH):
+        return
+    with open(LOG_PATH, encoding="utf-8") as f:
+        lines = f.readlines()
+    if len(lines) > LOG_MAX_LINES:
+        with open(LOG_PATH, "w", encoding="utf-8") as f:
+            f.writelines(lines[-LOG_MAX_LINES:])
+
+
 def main():
     videos_meta = load_json(VIDEOS_PATH, [])
     known = set(load_json(KNOWN_PATH, []))
@@ -137,6 +155,7 @@ def main():
         current = fetch_channel_videos()
     except Exception as e:
         log(f"FAILED to list channel videos: {e!r}", LOG_PATH)
+        trim_log()
         return
 
     title_by_id = {v["id"]: v["title"] for v in current}
@@ -152,22 +171,29 @@ def main():
 
     if not to_process:
         log("no new or pending videos", LOG_PATH)
+        trim_log()
         return
 
     have_cookies = os.path.exists(COOKIES_SECRET)
 
     for vid in to_process:
-        title = title_by_id.get(vid, pending.get(vid, ""))
-        chat_file = try_download(vid, use_cookies=False)
+        title = title_by_id.get(vid) or pending.get(vid, {}).get("title", "")
+        chat_file, reason = try_download(vid, use_cookies=False)
         used_cookies = False
         if chat_file is None and have_cookies:
             shutil.copyfile(COOKIES_SECRET, COOKIES_WORKING)
-            chat_file = try_download(vid, use_cookies=True)
+            chat_file, reason = try_download(vid, use_cookies=True)
             used_cookies = True
 
         if chat_file is None:
-            log(f"{vid} FAILED (cookies_tried={used_cookies}, likely member-only) -> pending", LOG_PATH)
-            pending[vid] = title
+            log(f"{vid} FAILED (cookies_tried={used_cookies}) -> pending: {reason}", LOG_PATH)
+            prev = pending.get(vid, {})
+            pending[vid] = {
+                "title": title,
+                "attempts": prev.get("attempts", 0) + 1,
+                "cookies_tried": used_cookies,
+                "last_error": reason,
+            }
             save_json(PENDING_PATH, pending)
             continue
 
@@ -186,6 +212,7 @@ def main():
         log(f"{vid} ok msgs={msg_count} new_authors={new_authors} total_users={len(aggregate)} title={title[:40]}", LOG_PATH)
 
     log(f"=== done: {len(to_process)} candidates, {len(known)} known, {len(pending)} pending ===", LOG_PATH)
+    trim_log()
 
 
 if __name__ == "__main__":
