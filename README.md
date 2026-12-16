@@ -1,27 +1,27 @@
 # fuwamu-chat-archive
 
-宵夢ふわむ Ch. のアーカイブ配信チャットから、リスナー一人ひとりの「一番古いコメント」を集計し、公開ページ（GitHub Pages / `docs/index.html`）として公開するリポジトリです。
+Aggregates each viewer's earliest-ever chat comment across the archived live streams of Yoiyume Fuwamu Ch., and publishes the result as a static page (GitHub Pages / `docs/index.html`).
 
-## 仕組み
+## How it works
 
-- `data/` — 集計済みデータ（投稿者ごとの最古コメント、絵文字・スタンプ画像キャッシュなど）
-- `scripts/update_data.py` — チャンネルの配信一覧を確認し、**まだ処理していない新しい配信だけ**チャットを取得して `data/aggregate.json` に反映する
-- `scripts/build_site.py` — `data/aggregate.json` と `template.html` から `docs/index.html` を再生成する
-- `.github/workflows/update.yml` — GitHub Actions で毎日 JST 0:00 に上記2つを自動実行し、変更があればコミット・push する
+- `data/` — aggregated data (each author's earliest comment, plus a cache of emoji/sticker images)
+- `scripts/update_data.py` — checks the channel's stream list and fetches chat **only for archives not yet processed**, folding any new authors into `data/aggregate.json`
+- `scripts/build_site.py` — regenerates `docs/index.html` from `data/aggregate.json` and `template.html`
+- `.github/workflows/update.yml` — runs both scripts daily at 00:00 JST via GitHub Actions, committing and pushing any changes
 
-## GitHub Pages の有効化（初回のみ・手動）
+## Enabling GitHub Pages (one-time, manual)
 
-1. リポジトリの Settings → Pages
-2. Source を `Deploy from a branch` にし、Branch を `main` / フォルダを `/docs` に設定して Save
+1. Repo Settings → Pages
+2. Set Source to `Deploy from a branch`, Branch to `main`, folder to `/docs`, then Save
 
-数分後に `https://kesunke.github.io/fuwamu-chat-archive/` で公開されます。以降は Actions が `docs/index.html` を更新するたびに自動反映されます。
+The site will be live at `https://kesunke.github.io/fuwamu-chat-archive/` within a few minutes, and will keep updating automatically whenever Actions pushes a new `docs/index.html`.
 
-## メンバー限定配信について（任意設定）
+## Member-only streams (optional)
 
-新しい配信がメンバー限定の場合、通常のチャット取得では失敗し `data/pending_member.json` に保留されます。認証して取得したい場合は、リポジトリの Settings → Secrets and variables → Actions で `YT_COOKIES` という名前のシークレットを作成し、ブラウザ拡張機能（例: "Get cookies.txt LOCALLY"）でエクスポートした `cookies.txt` の中身をそのまま貼り付けてください。
+If a new archive is members-only, the plain (unauthenticated) chat fetch fails and the video is parked in `data/pending_member.json`. To fetch those too, add a repository secret named `YT_COOKIES` (Settings → Secrets and variables → Actions) containing the full contents of a `cookies.txt` file exported with a browser extension (e.g. "Get cookies.txt LOCALLY").
 
-Cookieは時間が経つと無効化されるため、メンバー限定の新配信が出るたびに失敗する場合は再エクスポートしてシークレットを更新してください（失敗しても他の配信の処理やサイト更新は止まりません。該当配信は `pending_member.json` に残り続け、次回以降有効なCookieがあれば自動的にリトライされます）。
+These cookies expire over time. If new members-only streams keep failing, re-export `cookies.txt` and update the secret. A failure never blocks other archives or the site rebuild — the video just stays in `pending_member.json` and is retried automatically next time a valid cookie is available.
 
-## 手動実行
+## Running manually
 
-Actions タブ → `Update chat archive` → `Run workflow` でいつでも手動実行できます。
+Actions tab → `Update chat archive` → `Run workflow` to trigger an update at any time.
