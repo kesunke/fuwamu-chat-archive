@@ -11,3 +11,12 @@
 [youtube] ewuOqsDauI0: Downloading webpage
 [youtube] ewuOqsDauI0: Downloading visionos player API JSON
 [2026-12-16 21:58:59] === done: 1 candidates, 323 known, 1 pending ===
+[2026-12-16 16:57:45] === checking channel for new archives ===
+[2026-12-16 16:57:52] ewuOqsDauI0 FAILED (cookies_tried=True) -> pending: ERROR: [youtube] ewuOqsDauI0: Requested format is not available. Use --list-formats for a list of available formats
+[youtube] Extracting URL: https://www.youtube.com/watch?v=ewuOqsDauI0
+[youtube] ewuOqsDauI0: Downloading webpage
+[youtube] ewuOqsDauI0: Downloading tv downgraded client config
+[youtube] ewuOqsDauI0: Downloading player fa0822aa-tcl
+[youtube] ewuOqsDauI0: Downloading tv downgraded player API JSON
+[info] ewuOqsDauI0: Downloading subtitles: live_chat
+[2026-12-16 16:57:52] === done: 1 candidates, 323 known, 1 pending ===

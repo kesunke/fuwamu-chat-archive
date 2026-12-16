@@ -1,8 +1,8 @@
 {
   "ewuOqsDauI0": {
     "title": "【メン限】メンバー参加型グースグース　#宵夢ふわむ #Vtuber",
-    "attempts": 2,
-    "cookies_tried": false,
-    "last_error": "ERROR: [youtube] ewuOqsDauI0: This video is available to this channel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.\n[youtube] Extracting URL: https://www.youtube.com/watch?v=ewuOqsDauI0\n[youtube] ewuOqsDauI0: Downloading webpage\n[youtube] ewuOqsDauI0: Downloading visionos player API JSON"
+    "attempts": 3,
+    "cookies_tried": true,
+    "last_error": "ERROR: [youtube] ewuOqsDauI0: Requested format is not available. Use --list-formats for a list of available formats\n[youtube] Extracting URL: https://www.youtube.com/watch?v=ewuOqsDauI0\n[youtube] ewuOqsDauI0: Downloading webpage\n[youtube] ewuOqsDauI0: Downloading tv downgraded client config\n[youtube] ewuOqsDauI0: Downloading player fa0822aa-tcl\n[youtube] ewuOqsDauI0: Downloading tv downgraded player API JSON\n[info] ewuOqsDauI0: Downloading subtitles: live_chat"
   }
 }
