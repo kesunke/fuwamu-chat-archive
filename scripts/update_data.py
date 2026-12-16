@@ -12,7 +12,7 @@ import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import log, load_json, save_json, extract_messages, build_parts, SHORTCODE_RE
+from common import log, load_json, save_json, extract_messages, build_parts, SHORTCODE_RE, KIND_LABEL
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(BASE, "data")
@@ -25,6 +25,7 @@ PARTS_PATH = os.path.join(DATA, "emoji_parts.json")
 LOG_PATH = os.path.join(DATA, "update_log.txt")
 LOG_MAX_LINES = 500
 CHAT_TMP_DIR = os.path.join(BASE, "t")
+COMMENTS_DIR = os.path.join(DATA, "comments")
 COOKIES_SECRET = os.path.join(BASE, "cookies_secret.txt")
 COOKIES_WORKING = os.path.join(BASE, "cookies_working.txt")
 CHANNEL_URL = "https://www.youtube.com/@yoiyume_fuwamu/streams"
@@ -81,6 +82,7 @@ def try_download(vid, use_cookies):
 def process_video(vid, title, chat_file, aggregate, parts_result):
     msg_count = 0
     new_authors = 0
+    all_messages = []
     with open(chat_file, encoding="utf-8") as f:
         for line in f:
             line = line.strip()
@@ -113,6 +115,13 @@ def process_video(vid, title, chat_file, aggregate, parts_result):
                         ts_int = int(ts_usec)
                     except (TypeError, ValueError):
                         continue
+                    all_messages.append({
+                        "a": author_name or "(不明)",
+                        "t": ts_int // 1_000_000,
+                        "m": text,
+                        "k": KIND_LABEL.get(kind, "チャット"),
+                        "o": offset_sec,
+                    })
                     existing = aggregate.get(author_id)
                     if existing is None or ts_int < existing["ts_usec"]:
                         if existing is None:
@@ -131,7 +140,7 @@ def process_video(vid, title, chat_file, aggregate, parts_result):
                             parts = build_parts(renderer)
                             if parts:
                                 parts_result[f"{author_id}|{ts_int}"] = parts
-    return msg_count, new_authors
+    return msg_count, new_authors, all_messages
 
 
 def trim_log():
@@ -199,11 +208,14 @@ def main():
             save_json(PENDING_PATH, pending)
             continue
 
-        msg_count, new_authors = process_video(vid, title, chat_file, aggregate, parts_result)
+        msg_count, new_authors, all_messages = process_video(vid, title, chat_file, aggregate, parts_result)
         try:
             os.remove(chat_file)
         except OSError:
             pass
+
+        os.makedirs(COMMENTS_DIR, exist_ok=True)
+        save_json(os.path.join(COMMENTS_DIR, f"{vid}.json"), all_messages)
 
         known.add(vid)
         pending.pop(vid, None)

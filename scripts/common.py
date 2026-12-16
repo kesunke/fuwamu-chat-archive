@@ -8,7 +8,10 @@ SHORTCODE_RE = re.compile(r':[^\s:]+:')
 
 def log(msg, log_path=None):
     line = f"[{time.strftime('%Y-%m-%d %H:%M:%S')}] {msg}"
-    print(line, flush=True)
+    try:
+        print(line, flush=True)
+    except UnicodeEncodeError:
+        print(line.encode("ascii", "replace").decode("ascii"), flush=True)
     if log_path:
         with open(log_path, "a", encoding="utf-8") as f:
             f.write(line + "\n")
