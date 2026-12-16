@@ -17,6 +17,8 @@
     --accent2-soft:#fbeaf0;
     --good:#2f8f72;
     --good-soft:#e5f5ef;
+    --member:#b8860b;
+    --member-soft:#fbf1dc;
     --shadow: 0 1px 2px rgba(40,30,80,.06), 0 8px 24px -12px rgba(40,30,80,.18);
   }
   @media (prefers-color-scheme: dark){
@@ -35,6 +37,8 @@
       --accent2-soft:#3a2238;
       --good:#79d9b8;
       --good-soft:#1c3a37;
+      --member:#e0b84a;
+      --member-soft:#3d3115;
       --shadow: 0 1px 2px rgba(0,0,0,.3), 0 12px 32px -16px rgba(0,0,0,.6);
     }
   }
@@ -53,6 +57,8 @@
     --accent2-soft:#3a2238;
     --good:#79d9b8;
     --good-soft:#1c3a37;
+    --member:#e0b84a;
+    --member-soft:#3d3115;
     --shadow: 0 1px 2px rgba(0,0,0,.3), 0 12px 32px -16px rgba(0,0,0,.6);
   }
 
@@ -398,6 +404,7 @@
   .badge.k-chat{ background:var(--accent-soft); color:var(--accent); }
   .badge.k-super{ background:var(--accent2-soft); color:var(--accent2); }
   .badge.k-member,.badge.k-gift{ background:var(--good-soft); color:var(--good); }
+  .badge.mem-only{ background:var(--member-soft); color:var(--member); margin-left:4px; }
 
   .empty{
     padding:60px 20px;
@@ -714,7 +721,7 @@
           '<td class="uname">'+ esc(r.n) +'</td>' +
           '<td class="when">'+ esc(r.d) +'<br><span class="badge '+kc+'">'+ esc(r.k) +'</span></td>' +
           '<td class="msg">'+ renderMessage(r) +'</td>' +
-          '<td class="video"><span class="title">'+ esc(r.t) +'</span>' +
+          '<td class="video"><span class="title">'+ esc(r.t) + (r.mem ? ' <span class="badge mem-only">メンバー限定</span>' : '') +'</span>' +
             '<a href="'+ esc(r.l) +'" target="_blank" rel="noopener">▶ この瞬間を見る</a></td>' +
           '</tr>';
       }).join('');
@@ -750,6 +757,7 @@
           '<div class="streamhead">' +
             '<span class="sdate">'+ esc(s.d.slice(0,10)) +'</span>' +
             '<a class="stitle" href="https://youtu.be/'+ esc(s.vid) +'" target="_blank" rel="noopener">'+ esc(s.t) +'</a>' +
+            (s.items[0] && s.items[0].mem ? '<span class="badge mem-only">メンバー限定</span>' : '') +
             '<span class="scount">初コメ '+ s.items.length +' 人</span>' +
           '</div>' +
           '<table class="susers"><tbody>'+ rows +'</tbody></table>' +
