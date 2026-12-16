@@ -11,6 +11,8 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    env:
+      YT_COOKIES: ${{ secrets.YT_COOKIES }}
     steps:
       - uses: actions/checkout@v4
 
@@ -26,9 +28,7 @@ jobs:
         run: pip install -U yt-dlp
 
       - name: Write member cookies (if configured)
-        if: ${{ secrets.YT_COOKIES != '' }}
-        env:
-          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+        if: ${{ env.YT_COOKIES != '' }}
         run: printf '%s\n' "$YT_COOKIES" > cookies_secret.txt
 
       - name: Fetch new archives and update aggregate data
