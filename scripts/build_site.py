@@ -21,6 +21,7 @@ PARTS_PATH = os.path.join(DATA, "emoji_parts.json")
 KNOWN_PATH = os.path.join(DATA, "known_videos.json")
 VIDEOS_PATH = os.path.join(DATA, "videos.json")
 MEMBER_PATH = os.path.join(DATA, "member_videos.json")
+AUTHOR_NAMES_PATH = os.path.join(DATA, "author_names.json")
 TEMPLATE_PATH = os.path.join(BASE, "template.html")
 OUT_PATH = os.path.join(BASE, "docs", "index.html")
 JST = datetime.timezone(datetime.timedelta(hours=9))
@@ -36,6 +37,7 @@ def main():
     known = load_json(KNOWN_PATH, [])
     videos_meta = load_json(VIDEOS_PATH, [])
     member_videos = set(load_json(MEMBER_PATH, []))
+    author_names = load_json(AUTHOR_NAMES_PATH, {})
 
     rows = sorted(aggregate.values(), key=lambda r: r["ts_usec"])
     users = []
@@ -43,9 +45,10 @@ def main():
         offset = r.get("offset_sec")
         link = f"https://youtu.be/{r['video_id']}?t={offset if offset else 0}s"
         dt = datetime.datetime.fromtimestamp(int(r["ts_usec"]) / 1_000_000, tz=JST)
+        current_name = author_names.get(r["author_id"], {}).get("n")
         entry = {
             "r": i,
-            "n": r.get("author_name") or "(不明)",
+            "n": current_name or r.get("author_name") or "(不明)",
             "d": dt.strftime("%Y-%m-%d %H:%M:%S"),
             "m": r.get("text") or "",
             "t": r.get("video_title") or "",

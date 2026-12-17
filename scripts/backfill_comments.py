@@ -46,7 +46,7 @@ def main():
             log(f"{vid} FAILED (cookies_tried={used_cookies}): {reason[:200] if reason else ''}", LOG_PATH)
             continue
 
-        _, _, all_messages = process_video(vid, title, chat_file, {}, {})
+        _, _, all_messages = process_video(vid, title, chat_file, {}, {}, {})
         try:
             os.remove(chat_file)
         except OSError:

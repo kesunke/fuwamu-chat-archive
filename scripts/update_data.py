@@ -21,6 +21,7 @@ KNOWN_PATH = os.path.join(DATA, "known_videos.json")
 PENDING_PATH = os.path.join(DATA, "pending_member.json")
 MEMBER_PATH = os.path.join(DATA, "member_videos.json")
 AGG_PATH = os.path.join(DATA, "aggregate.json")
+AUTHOR_NAMES_PATH = os.path.join(DATA, "author_names.json")
 PARTS_PATH = os.path.join(DATA, "emoji_parts.json")
 LOG_PATH = os.path.join(DATA, "update_log.txt")
 LOG_MAX_LINES = 500
@@ -79,7 +80,7 @@ def try_download(vid, use_cookies):
     return None, reason[-500:] if reason else "no chat file produced (no error output)"
 
 
-def process_video(vid, title, chat_file, aggregate, parts_result):
+def process_video(vid, title, chat_file, aggregate, parts_result, author_names):
     msg_count = 0
     new_authors = 0
     all_messages = []
@@ -122,6 +123,21 @@ def process_video(vid, title, chat_file, aggregate, parts_result):
                         "k": KIND_LABEL.get(kind, "チャット"),
                         "o": offset_sec,
                     })
+                    name_entry = author_names.get(author_id)
+                    if name_entry is None:
+                        author_names[author_id] = {"n": author_name, "ts": ts_int, "h": []}
+                    elif author_name != name_entry["n"]:
+                        if ts_int >= name_entry["ts"]:
+                            old_name = name_entry["n"]
+                            if old_name not in name_entry["h"]:
+                                name_entry["h"].append(old_name)
+                            name_entry["n"] = author_name
+                            name_entry["ts"] = ts_int
+                        elif author_name not in name_entry["h"]:
+                            name_entry["h"].append(author_name)
+                    elif ts_int > name_entry["ts"]:
+                        name_entry["ts"] = ts_int
+
                     existing = aggregate.get(author_id)
                     if existing is None or ts_int < existing["ts_usec"]:
                         if existing is None:
@@ -160,6 +176,7 @@ def main():
     member_videos = set(load_json(MEMBER_PATH, []))
     aggregate = load_json(AGG_PATH, {})
     parts_result = load_json(PARTS_PATH, {})
+    author_names = load_json(AUTHOR_NAMES_PATH, {})
 
     log("=== checking channel for new archives ===", LOG_PATH)
     try:
@@ -208,7 +225,9 @@ def main():
             save_json(PENDING_PATH, pending)
             continue
 
-        msg_count, new_authors, all_messages = process_video(vid, title, chat_file, aggregate, parts_result)
+        msg_count, new_authors, all_messages = process_video(
+            vid, title, chat_file, aggregate, parts_result, author_names
+        )
         try:
             os.remove(chat_file)
         except OSError:
@@ -226,6 +245,7 @@ def main():
         save_json(PENDING_PATH, pending)
         save_json(AGG_PATH, aggregate)
         save_json(PARTS_PATH, parts_result)
+        save_json(AUTHOR_NAMES_PATH, author_names)
         log(f"{vid} ok msgs={msg_count} new_authors={new_authors} total_users={len(aggregate)} title={title[:40]}", LOG_PATH)
 
     log(f"=== done: {len(to_process)} candidates, {len(known)} known, {len(pending)} pending ===", LOG_PATH)
