@@ -123,20 +123,27 @@ def process_video(vid, title, chat_file, aggregate, parts_result, author_names):
                         "k": KIND_LABEL.get(kind, "チャット"),
                         "o": offset_sec,
                     })
+                    photo = None
+                    ap = renderer.get("authorPhoto")
+                    if isinstance(ap, dict):
+                        thumbs = ap.get("thumbnails") or []
+                        if thumbs:
+                            photo = thumbs[-1].get("url")
+
                     name_entry = author_names.get(author_id)
                     if name_entry is None:
-                        author_names[author_id] = {"n": author_name, "ts": ts_int, "h": []}
-                    elif author_name != name_entry["n"]:
-                        if ts_int >= name_entry["ts"]:
+                        author_names[author_id] = {"n": author_name, "ts": ts_int, "h": [], "p": photo}
+                    elif ts_int >= name_entry["ts"]:
+                        if author_name != name_entry["n"]:
                             old_name = name_entry["n"]
                             if old_name not in name_entry["h"]:
                                 name_entry["h"].append(old_name)
                             name_entry["n"] = author_name
-                            name_entry["ts"] = ts_int
-                        elif author_name not in name_entry["h"]:
-                            name_entry["h"].append(author_name)
-                    elif ts_int > name_entry["ts"]:
+                        if photo:
+                            name_entry["p"] = photo
                         name_entry["ts"] = ts_int
+                    elif author_name != name_entry["n"] and author_name not in name_entry["h"]:
+                        name_entry["h"].append(author_name)
 
                     existing = aggregate.get(author_id)
                     if existing is None or ts_int < existing["ts_usec"]:

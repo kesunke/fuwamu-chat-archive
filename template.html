@@ -335,6 +335,14 @@
     font-weight:600;
     word-break:break-word;
   }
+  .avatar{
+    width:24px;
+    height:24px;
+    border-radius:50%;
+    vertical-align:middle;
+    margin-right:6px;
+    object-fit:cover;
+  }
   .when{
     color:var(--text-dim);
     white-space:nowrap;
@@ -597,6 +605,11 @@
     });
   }
 
+  function avatarHtml(r){
+    if(!r.ic) return '';
+    return '<img class="avatar" src="'+ esc(r.ic) +'" alt="" loading="lazy" onerror="this.style.display=\'none\'">';
+  }
+
   function renderStats(rows, meta){
     var kinds = {};
     rows.forEach(function(r){ kinds[r.k] = (kinds[r.k]||0) + 1; });
@@ -722,7 +735,7 @@
         var kc = KIND_CLASS[r.k] || 'k-chat';
         return '<tr>' +
           '<td class="num rank">'+ r.r +'</td>' +
-          '<td class="uname">'+ esc(r.n) +'</td>' +
+          '<td class="uname">'+ avatarHtml(r) + esc(r.n) +'</td>' +
           '<td class="when">'+ esc(r.d) +'<br><span class="badge '+kc+'">'+ esc(r.k) +'</span></td>' +
           '<td class="msg">'+ renderMessage(r) +'</td>' +
           '<td class="video"><span class="title">'+ esc(r.t) + (r.mem ? ' <span class="badge mem-only">メンバー限定</span>' : '') +'</span>' +
@@ -753,7 +766,7 @@
           var time = r.d.slice(11);
           return '<tr>' +
             '<td class="stime"><a href="'+ esc(r.l) +'" target="_blank" rel="noopener">'+ esc(time) +'</a></td>' +
-            '<td class="suname">'+ esc(r.n) +' <span class="badge '+kc+'" style="margin-left:4px;">'+ esc(r.k) +'</span></td>' +
+            '<td class="suname">'+ avatarHtml(r) + esc(r.n) +' <span class="badge '+kc+'" style="margin-left:4px;">'+ esc(r.k) +'</span></td>' +
             '<td class="smsg">'+ renderMessage(r) +'</td>' +
             '</tr>';
         }).join('');

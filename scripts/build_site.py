@@ -45,16 +45,18 @@ def main():
         offset = r.get("offset_sec")
         link = f"https://youtu.be/{r['video_id']}?t={offset if offset else 0}s"
         dt = datetime.datetime.fromtimestamp(int(r["ts_usec"]) / 1_000_000, tz=JST)
-        current_name = author_names.get(r["author_id"], {}).get("n")
+        name_info = author_names.get(r["author_id"], {})
         entry = {
             "r": i,
-            "n": current_name or r.get("author_name") or "(不明)",
+            "n": name_info.get("n") or r.get("author_name") or "(不明)",
             "d": dt.strftime("%Y-%m-%d %H:%M:%S"),
             "m": r.get("text") or "",
             "t": r.get("video_title") or "",
             "l": link,
             "k": KIND_LABEL.get(r.get("kind"), "チャット"),
         }
+        if name_info.get("p"):
+            entry["ic"] = resolve_url(name_info["p"])
         if r["video_id"] in member_videos:
             entry["mem"] = True
         key = f"{r['author_id']}|{r['ts_usec']}"
