@@ -33,3 +33,29 @@
 [youtube] w0U_vaEspc4: Downloading webpage
 [youtube] w0U_vaEspc4: Downloading visionos player API JSON
 [2026-12-18 19:38:32] === done: 1 candidates, 324 known, 1 pending ===
+[2026-12-19 19:03:21] === checking channel for new archives ===
+[2026-12-19 19:04:12] dW4RJYyROEU FAILED (cookies_tried=True) -> pending: g out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+[youtube] Extracting URL: https://www.youtube.com/watch?v=dW4RJYyROEU
+[youtube] dW4RJYyROEU: Downloading webpage
+[youtube] dW4RJYyROEU: Downloading initial data API JSON
+[youtube] dW4RJYyROEU: Downloading tv downgraded client config
+[youtube] dW4RJYyROEU: Downloading player 32ecd6ef-tcl
+[youtube] dW4RJYyROEU: Downloading tv downgraded player API JSON
+[youtube] dW4RJYyROEU: Downloading web player API JSON
+[2026-12-19 19:04:50] qAAjxXt6Knc FAILED (cookies_tried=True) -> pending: g out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+[youtube] Extracting URL: https://www.youtube.com/watch?v=qAAjxXt6Knc
+[youtube] qAAjxXt6Knc: Downloading webpage
+[youtube] qAAjxXt6Knc: Downloading initial data API JSON
+[youtube] qAAjxXt6Knc: Downloading tv downgraded client config
+[youtube] qAAjxXt6Knc: Downloading player 32ecd6ef-tcl
+[youtube] qAAjxXt6Knc: Downloading tv downgraded player API JSON
+[youtube] qAAjxXt6Knc: Downloading web player API JSON
+[2026-12-19 19:05:32] w0U_vaEspc4 FAILED (cookies_tried=True) -> pending: g out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+[youtube] Extracting URL: https://www.youtube.com/watch?v=w0U_vaEspc4
+[youtube] w0U_vaEspc4: Downloading webpage
+[youtube] w0U_vaEspc4: Downloading initial data API JSON
+[youtube] w0U_vaEspc4: Downloading tv downgraded client config
+[youtube] w0U_vaEspc4: Downloading player 32ecd6ef-tcl
+[youtube] w0U_vaEspc4: Downloading tv downgraded player API JSON
+[youtube] w0U_vaEspc4: Downloading web player API JSON
+[2026-12-19 19:05:32] === done: 3 candidates, 324 known, 3 pending ===
