@@ -59,3 +59,17 @@
 [youtube] w0U_vaEspc4: Downloading tv downgraded player API JSON
 [youtube] w0U_vaEspc4: Downloading web player API JSON
 [2026-12-19 19:05:32] === done: 3 candidates, 324 known, 3 pending ===
+[2026-12-20 19:14:23] === checking channel for new archives ===
+[2026-12-20 19:14:29] w0U_vaEspc4 FAILED (cookies_tried=True) -> pending: ur community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://www.youtube.com/watch?v=w0U_vaEspc4
+[youtube] w0U_vaEspc4: Downloading webpage
+[youtube] w0U_vaEspc4: Downloading visionos player API JSON
+[2026-12-20 19:14:31] dW4RJYyROEU FAILED (cookies_tried=True) -> pending: ur community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://www.youtube.com/watch?v=dW4RJYyROEU
+[youtube] dW4RJYyROEU: Downloading webpage
+[youtube] dW4RJYyROEU: Downloading visionos player API JSON
+[2026-12-20 19:14:33] qAAjxXt6Knc FAILED (cookies_tried=True) -> pending: ERROR: [youtube] qAAjxXt6Knc: This video is available to this channel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=qAAjxXt6Knc
+[youtube] qAAjxXt6Knc: Downloading webpage
+[youtube] qAAjxXt6Knc: Downloading visionos player API JSON
+[2026-12-20 19:14:33] === done: 3 candidates, 324 known, 3 pending ===

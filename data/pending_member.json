@@ -1,20 +1,20 @@
 {
   "w0U_vaEspc4": {
     "title": "Singing Stream🐑 I want you to call me cute! ┆#YoimuFuwamu #VerticalStream #vtuber #shorts",
-    "attempts": 2,
+    "attempts": 3,
     "cookies_tried": true,
-    "last_error": "g out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U\n[youtube] Extracting URL: https://www.youtube.com/watch?v=w0U_vaEspc4\n[youtube] w0U_vaEspc4: Downloading webpage\n[youtube] w0U_vaEspc4: Downloading initial data API JSON\n[youtube] w0U_vaEspc4: Downloading tv downgraded client config\n[youtube] w0U_vaEspc4: Downloading player 32ecd6ef-tcl\n[youtube] w0U_vaEspc4: Downloading tv downgraded player API JSON\n[youtube] w0U_vaEspc4: Downloading web player API JSON"
+    "last_error": "ur community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n[youtube] Extracting URL: https://www.youtube.com/watch?v=w0U_vaEspc4\n[youtube] w0U_vaEspc4: Downloading webpage\n[youtube] w0U_vaEspc4: Downloading visionos player API JSON"
   },
   "dW4RJYyROEU": {
     "title": "君のコメントいっぱい読む雑談 ✧ まったりちるい深夜を一緒にすごそ？ 寝落ち◎┆#宵夢ふわむ   #vtuber",
-    "attempts": 1,
+    "attempts": 2,
     "cookies_tried": true,
-    "last_error": "g out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U\n[youtube] Extracting URL: https://www.youtube.com/watch?v=dW4RJYyROEU\n[youtube] dW4RJYyROEU: Downloading webpage\n[youtube] dW4RJYyROEU: Downloading initial data API JSON\n[youtube] dW4RJYyROEU: Downloading tv downgraded client config\n[youtube] dW4RJYyROEU: Downloading player 32ecd6ef-tcl\n[youtube] dW4RJYyROEU: Downloading tv downgraded player API JSON\n[youtube] dW4RJYyROEU: Downloading web player API JSON"
+    "last_error": "ur community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n[youtube] Extracting URL: https://www.youtube.com/watch?v=dW4RJYyROEU\n[youtube] dW4RJYyROEU: Downloading webpage\n[youtube] dW4RJYyROEU: Downloading visionos player API JSON"
   },
   "qAAjxXt6Knc": {
     "title": "暗め画面🌙ふわふわ小声/飲酒 ✧ 深夜だけ会えるVtuberかも 寝落ち◎┆#宵夢ふわむ   #vtuber",
-    "attempts": 1,
+    "attempts": 2,
     "cookies_tried": true,
-    "last_error": "g out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U\n[youtube] Extracting URL: https://www.youtube.com/watch?v=qAAjxXt6Knc\n[youtube] qAAjxXt6Knc: Downloading webpage\n[youtube] qAAjxXt6Knc: Downloading initial data API JSON\n[youtube] qAAjxXt6Knc: Downloading tv downgraded client config\n[youtube] qAAjxXt6Knc: Downloading player 32ecd6ef-tcl\n[youtube] qAAjxXt6Knc: Downloading tv downgraded player API JSON\n[youtube] qAAjxXt6Knc: Downloading web player API JSON"
+    "last_error": "ERROR: [youtube] qAAjxXt6Knc: This video is available to this channel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.\n[youtube] Extracting URL: https://www.youtube.com/watch?v=qAAjxXt6Knc\n[youtube] qAAjxXt6Knc: Downloading webpage\n[youtube] qAAjxXt6Knc: Downloading visionos player API JSON"
   }
 }
