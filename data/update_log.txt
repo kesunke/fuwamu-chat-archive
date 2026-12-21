@@ -121,3 +121,7 @@
 [youtube] Hd8vNmfaMbk: Downloading tv samsung player API JSON
 [youtube] Hd8vNmfaMbk: Downloading visionos player API JSON
 [2026-12-21 11:04:41] === done: 4 candidates, 326 known, 2 pending ===
+[2026-12-21 11:33:52] === checking channel for new archives ===
+[2026-12-21 11:34:12] qAAjxXt6Knc ok msgs=1523 new_authors=9 total_users=5512 title=暗め画面🌙ふわふわ小声/飲酒 ✧ 深夜だけ会えるVtuberかも 寝落ち◎┆#宵
+[2026-12-21 11:34:37] Hd8vNmfaMbk ok msgs=3537 new_authors=22 total_users=5534 title=（そのうちメン限からも消える）初歌曲ばっかりボカロ老人会 歌枠  Sing ┆#
+[2026-12-21 11:34:37] === done: 2 candidates, 328 known, 0 pending ===
