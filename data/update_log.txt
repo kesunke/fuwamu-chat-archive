@@ -125,3 +125,9 @@
 [2026-12-21 11:34:12] qAAjxXt6Knc ok msgs=1523 new_authors=9 total_users=5512 title=暗め画面🌙ふわふわ小声/飲酒 ✧ 深夜だけ会えるVtuberかも 寝落ち◎┆#宵
 [2026-12-21 11:34:37] Hd8vNmfaMbk ok msgs=3537 new_authors=22 total_users=5534 title=（そのうちメン限からも消える）初歌曲ばっかりボカロ老人会 歌枠  Sing ┆#
 [2026-12-21 11:34:37] === done: 2 candidates, 328 known, 0 pending ===
+[2026-12-21 22:28:46] === checking channel for new archives ===
+[2026-12-21 22:28:52] k-QjH_wkSGU FAILED (cookies_tried=True) -> pending: ERROR: [youtube] k-QjH_wkSGU: This video is available to this channel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=k-QjH_wkSGU
+[youtube] k-QjH_wkSGU: Downloading webpage
+[youtube] k-QjH_wkSGU: Downloading visionos player API JSON
+[2026-12-21 22:28:52] === done: 1 candidates, 328 known, 1 pending ===
