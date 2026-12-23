@@ -153,3 +153,9 @@
 [youtube] k-QjH_wkSGU: Downloading tv downgraded player API JSON
 [youtube] k-QjH_wkSGU: Downloading web player API JSON
 [2026-12-23 17:02:57] === done: 1 candidates ===
+[2026-12-23 20:32:55] === checking channel for new archives ===
+[2026-12-23 20:33:05] k-QjH_wkSGU FAILED (cookies_tried=True) -> pending: ERROR: [youtube] k-QjH_wkSGU: This video is available to this channel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=k-QjH_wkSGU
+[youtube] k-QjH_wkSGU: Downloading webpage
+[youtube] k-QjH_wkSGU: Downloading visionos player API JSON
+[2026-12-23 20:33:06] === done: 1 candidates ===
