@@ -18,28 +18,86 @@
     "t": 1738325438,
     "m": ":_taiki::_taiki::_taiki:",
     "k": "チャット",
-    "o": 0
+    "o": 0,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
     "t": 1738325513,
     "m": ":_taiki::_taiki::_taiki:",
     "k": "チャット",
-    "o": 0
+    "o": 0,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      }
+    ]
   },
   {
     "a": "@メガネモジャンボ",
     "t": 1738325550,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 0
+    "o": 0,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@小栗アグニ",
     "t": 1738325615,
     "m": ":_taiki::_taiki:",
     "k": "チャット",
-    "o": 0
+    "o": 0,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -95,7 +153,23 @@
     "t": 1738325857,
     "m": "helpo fuwamu:_naisupa::_naisupa:",
     "k": "チャット",
-    "o": 232
+    "o": 232,
+    "p": [
+      {
+        "type": "text",
+        "text": "helpo fuwamu"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/LR3wDWwGh_6qdZeo0UwG0R81hGvDirXG3khn3q7IlC67INeoJgTnpV6mJ7wFCHMpULwN0LneVg8=w48-h48-c-k-nd",
+        "alt": ":_naisupa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/LR3wDWwGh_6qdZeo0UwG0R81hGvDirXG3khn3q7IlC67INeoJgTnpV6mJ7wFCHMpULwN0LneVg8=w48-h48-c-k-nd",
+        "alt": ":_naisupa:"
+      }
+    ]
   },
   {
     "a": "@小栗アグニ",
@@ -228,7 +302,29 @@
     "t": 1738327240,
     "m": ":_nakinaki::_nakinaki::_nakinaki::_nakinaki:",
     "k": "チャット",
-    "o": 1616
+    "o": 1616,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      }
+    ]
   },
   {
     "a": "@小栗アグニ",
@@ -298,7 +394,34 @@
     "t": 1738327753,
     "m": ":_Nice::_Nice::_Nice::_Nice::_Nice:",
     "k": "チャット",
-    "o": 2128
+    "o": 2128,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -312,7 +435,34 @@
     "t": 1738328154,
     "m": ":_pachpach::_pachpach::_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 2530
+    "o": 2530,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@Neu-q4y",
@@ -333,7 +483,19 @@
     "t": 1738328806,
     "m": ":_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 3182
+    "o": 3182,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@ラズ-Razz",
@@ -347,14 +509,53 @@
     "t": 1738328960,
     "m": ":_pachpach::_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 3336
+    "o": 3336,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
     "t": 1738329049,
     "m": ":_tensai::_tensai::_tensai:",
     "k": "チャット",
-    "o": 3425
+    "o": 3425,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -382,14 +583,53 @@
     "t": 1738329145,
     "m": ":_Nice::_Nice:",
     "k": "チャット",
-    "o": 3521
+    "o": 3521,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
     "t": 1738329166,
     "m": ":_pachpach::_pachpach::_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 3542
+    "o": 3542,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@ラズ-Razz",
@@ -403,7 +643,22 @@
     "t": 1738329411,
     "m": "ｿｯ…:palm_up_hand:",
     "k": "チャット",
-    "o": 3787
+    "o": 3787,
+    "p": [
+      {
+        "type": "text",
+        "text": "ｿｯ"
+      },
+      {
+        "type": "text",
+        "text": "…"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1faf4/72.png",
+        "alt": ":palm_up_hand:"
+      }
+    ]
   },
   {
     "a": "@IEMON1919",
@@ -564,7 +819,24 @@
     "t": 1738331522,
     "m": ":_nakinaki::_nakinaki::_nakinaki:",
     "k": "チャット",
-    "o": 5876
+    "o": 5876,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -585,7 +857,24 @@
     "t": 1738331560,
     "m": ":_gaaan::_gaaan::_gaaan:",
     "k": "チャット",
-    "o": 5914
+    "o": 5914,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -613,35 +902,124 @@
     "t": 1738331814,
     "m": ":_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 6168
+    "o": 6168,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@小栗アグニ",
     "t": 1738331823,
     "m": ":_kusa::_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 6177
+    "o": 6177,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
     "t": 1738332015,
     "m": "借金が……:_fxface::_fxface:",
     "k": "チャット",
-    "o": 6369
+    "o": 6369,
+    "p": [
+      {
+        "type": "text",
+        "text": "借金が……"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      }
+    ]
   },
   {
     "a": "@小栗アグニ",
     "t": 1738332035,
     "m": ":_fxface::_fxface::_fxface:",
     "k": "チャット",
-    "o": 6388
+    "o": 6388,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
     "t": 1738332036,
     "m": ":_gaaan::_gaaan::_gaaan:",
     "k": "チャット",
-    "o": 6390
+    "o": 6390,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      }
+    ]
   },
   {
     "a": "@pwpjtulc",
@@ -662,21 +1040,72 @@
     "t": 1738332359,
     "m": ":_pachpach::_pachpach::_pachpach::_niko:",
     "k": "チャット",
-    "o": 6713
+    "o": 6713,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Dfnlg0_LxPxmSD61BcxnExQdw6nHA3hoBmWqIJYZf7naWQKQDzUETUI5CC4EXuGO54--HwA-qQ=w48-h48-c-k-nd",
+        "alt": ":_niko:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
     "t": 1738332359,
     "m": ":_pachpach::_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 6713
+    "o": 6713,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@小栗アグニ",
     "t": 1738332456,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 6809
+    "o": 6809,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -690,14 +1119,53 @@
     "t": 1738332600,
     "m": ":_kusa::_kusa:",
     "k": "チャット",
-    "o": 6954
+    "o": 6954,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
     "t": 1738332724,
     "m": ":_pachpach::_pachpach::_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 7077
+    "o": 7077,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@小栗アグニ",
@@ -711,7 +1179,29 @@
     "t": 1738332734,
     "m": ":_pachpach::_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 7087
+    "o": 7087,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -760,7 +1250,29 @@
     "t": 1738332994,
     "m": ":_kusa::_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 7347
+    "o": 7347,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -781,7 +1293,29 @@
     "t": 1738333017,
     "m": ":_gaaan::_gaaan::_gaaan::_gaaan:",
     "k": "チャット",
-    "o": 7370
+    "o": 7370,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -830,7 +1364,29 @@
     "t": 1738333166,
     "m": ":money_bag::money_bag::money_bag::money_bag:",
     "k": "チャット",
-    "o": 7519
+    "o": 7519,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f4b0/72.png",
+        "alt": ":money_bag:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f4b0/72.png",
+        "alt": ":money_bag:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f4b0/72.png",
+        "alt": ":money_bag:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f4b0/72.png",
+        "alt": ":money_bag:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -844,7 +1400,34 @@
     "t": 1738333248,
     "m": ":_kusa::_kusa::_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 7602
+    "o": 7602,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -879,7 +1462,24 @@
     "t": 1738333398,
     "m": ":_fxface::_fxface::_fxface:",
     "k": "チャット",
-    "o": 7751
+    "o": 7751,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -900,7 +1500,19 @@
     "t": 1738333514,
     "m": ":_Nice::_Nice:",
     "k": "チャット",
-    "o": 7867
+    "o": 7867,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      }
+    ]
   },
   {
     "a": "@小栗アグニ",
@@ -914,7 +1526,44 @@
     "t": 1738333626,
     "m": ":_pachpach::_pachpach::_pachpach::_pachpach::_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 7979
+    "o": 7979,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -970,14 +1619,63 @@
     "t": 1738334000,
     "m": ":clapping_hands::clapping_hands::clapping_hands::clapping_hands::clapping_hands:",
     "k": "チャット",
-    "o": 8353
+    "o": 8353,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
     "t": 1738334008,
     "m": ":_pachpach::_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 8362
+    "o": 8362,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -1012,7 +1710,33 @@
     "t": 1738334264,
     "m": "すごい:clapping_hands::clapping_hands::clapping_hands::clapping_hands:",
     "k": "チャット",
-    "o": 8617
+    "o": 8617,
+    "p": [
+      {
+        "type": "text",
+        "text": "すごい"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -1033,21 +1757,112 @@
     "t": 1738334329,
     "m": ":_nakinaki::_nakinaki::_nakinaki::_nakinaki::_nakinaki::_nakinaki:",
     "k": "チャット",
-    "o": 8682
+    "o": 8682,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
     "t": 1738334355,
     "m": ":_gaaan::_gaaan::_gaaan::_gaaan:",
     "k": "チャット",
-    "o": 8708
+    "o": 8708,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
     "t": 1738334360,
     "m": ":_gaaan::_gaaan::_gaaan::_gaaan::_gaaan::_gaaan::_gaaan:",
     "k": "チャット",
-    "o": 8713
+    "o": 8713,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      }
+    ]
   },
   {
     "a": "@小栗アグニ",
@@ -1096,14 +1911,53 @@
     "t": 1738334479,
     "m": ":_hatena::_hatena::_hatena::_hatena:",
     "k": "チャット",
-    "o": 8832
+    "o": 8832,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      }
+    ]
   },
   {
     "a": "@小栗アグニ",
     "t": 1738334489,
     "m": ":_hatena::_hatena::_hatena:",
     "k": "チャット",
-    "o": 8843
+    "o": 8843,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -1124,7 +1978,29 @@
     "t": 1738334632,
     "m": ":_pachpach::_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 8985
+    "o": 8985,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -1145,7 +2021,29 @@
     "t": 1738334932,
     "m": ":_tensai::_tensai::_tensai::_tensai:",
     "k": "チャット",
-    "o": 9285
+    "o": 9285,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -1180,14 +2078,48 @@
     "t": 1738335229,
     "m": ":_fxface::_fxface::_fxface::_fxface:",
     "k": "チャット",
-    "o": 9582
+    "o": 9582,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      }
+    ]
   },
   {
     "a": "@小栗アグニ",
     "t": 1738335238,
     "m": ":_fxface::_fxface:",
     "k": "チャット",
-    "o": 9592
+    "o": 9592,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -1201,7 +2133,29 @@
     "t": 1738335412,
     "m": ":_zawa::_zawa::_zawa::_zawa:",
     "k": "チャット",
-    "o": 9766
+    "o": 9766,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@ひなたん-35pとあまつか組",
@@ -1222,7 +2176,18 @@
     "t": 1738335485,
     "m": "左上にたまに表示されてたので、間違いないかと思いやす:eyes:",
     "k": "チャット",
-    "o": 9838
+    "o": 9838,
+    "p": [
+      {
+        "type": "text",
+        "text": "左上にたまに表示されてたので、間違いないかと思いやす"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f440/72.png",
+        "alt": ":eyes:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -1264,14 +2229,33 @@
     "t": 1738335848,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 10202
+    "o": 10202,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@小栗アグニ",
     "t": 1738335867,
     "m": ":_kusa::_kusa:",
     "k": "チャット",
-    "o": 10220
+    "o": 10220,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -1285,21 +2269,89 @@
     "t": 1738336205,
     "m": ":_pachpach::_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 10559
+    "o": 10559,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
     "t": 1738336279,
     "m": ":_uni:□:_uni:□:_uni:□",
     "k": "チャット",
-    "o": 10632
+    "o": 10632,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/uRxqJwyzJLUPpDqb9jox21C3d4G1DYPdmAQy7fWfjLhsE07PnS5P8X96bFYKWiiDRIlw9wi-=w48-h48-c-k-nd",
+        "alt": ":_uni:"
+      },
+      {
+        "type": "text",
+        "text": "□"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/uRxqJwyzJLUPpDqb9jox21C3d4G1DYPdmAQy7fWfjLhsE07PnS5P8X96bFYKWiiDRIlw9wi-=w48-h48-c-k-nd",
+        "alt": ":_uni:"
+      },
+      {
+        "type": "text",
+        "text": "□"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/uRxqJwyzJLUPpDqb9jox21C3d4G1DYPdmAQy7fWfjLhsE07PnS5P8X96bFYKWiiDRIlw9wi-=w48-h48-c-k-nd",
+        "alt": ":_uni:"
+      },
+      {
+        "type": "text",
+        "text": "□"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
     "t": 1738336319,
     "m": ":_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 10672
+    "o": 10672,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -1327,7 +2379,34 @@
     "t": 1738336392,
     "m": ":_crazy::_crazy::_crazy::_crazy::_crazy:",
     "k": "チャット",
-    "o": 10745
+    "o": 10745,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/WoAPXTS_49409MYY5rwIY_vG6y_DUv1v0I-BbbPzRcmFFRKRCopt5R-mQrdNEcclzIkI3GF3YTs=w48-h48-c-k-nd",
+        "alt": ":_crazy:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/WoAPXTS_49409MYY5rwIY_vG6y_DUv1v0I-BbbPzRcmFFRKRCopt5R-mQrdNEcclzIkI3GF3YTs=w48-h48-c-k-nd",
+        "alt": ":_crazy:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/WoAPXTS_49409MYY5rwIY_vG6y_DUv1v0I-BbbPzRcmFFRKRCopt5R-mQrdNEcclzIkI3GF3YTs=w48-h48-c-k-nd",
+        "alt": ":_crazy:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/WoAPXTS_49409MYY5rwIY_vG6y_DUv1v0I-BbbPzRcmFFRKRCopt5R-mQrdNEcclzIkI3GF3YTs=w48-h48-c-k-nd",
+        "alt": ":_crazy:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/WoAPXTS_49409MYY5rwIY_vG6y_DUv1v0I-BbbPzRcmFFRKRCopt5R-mQrdNEcclzIkI3GF3YTs=w48-h48-c-k-nd",
+        "alt": ":_crazy:"
+      }
+    ]
   },
   {
     "a": "@小栗アグニ",
@@ -1369,14 +2448,53 @@
     "t": 1738336548,
     "m": ":_zawa::_zawa::_zawa::_zawa:",
     "k": "チャット",
-    "o": 10902
+    "o": 10902,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
     "t": 1738336580,
     "m": ":_gaaan::_gaaan::_gaaan:",
     "k": "チャット",
-    "o": 10934
+    "o": 10934,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      }
+    ]
   },
   {
     "a": "@小栗アグニ",
@@ -1390,14 +2508,48 @@
     "t": 1738336605,
     "m": ":_pachpach::_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 10959
+    "o": 10959,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
     "t": 1738336668,
     "m": ":_gaaan::_gaaan:",
     "k": "チャット",
-    "o": 11021
+    "o": 11021,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -1411,14 +2563,28 @@
     "t": 1738336759,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 11112
+    "o": 11112,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@konamotsu",
     "t": 1738336763,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 11116
+    "o": 11116,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@小栗アグニ",
@@ -1481,21 +2647,87 @@
     "t": 1738337269,
     "m": ":_zawa::_zawa::_zawa::_zawa:",
     "k": "チャット",
-    "o": 11623
+    "o": 11623,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
     "t": 1738337360,
     "m": ":_zawa::_zawa::_zawa:",
     "k": "チャット",
-    "o": 11713
+    "o": 11713,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
     "t": 1738337364,
     "m": ":_pachpach::_pachpach::_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 11718
+    "o": 11718,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -1509,42 +2741,213 @@
     "t": 1738337373,
     "m": ":_pachpach::_pachpach::_pachpach::_pachpach::_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 11727
+    "o": 11727,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
     "t": 1738337373,
     "m": ":_pachpach::_pachpach::_pachpach::_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 11727
+    "o": 11727,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
     "t": 1738337378,
     "m": ":_tensai::_tensai::_tensai::_tensai::_tensai:",
     "k": "チャット",
-    "o": 11731
+    "o": 11731,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
     "t": 1738337378,
     "m": "おめでとうございます:clapping_hands::clapping_hands::clapping_hands::clapping_hands:",
     "k": "チャット",
-    "o": 11732
+    "o": 11732,
+    "p": [
+      {
+        "type": "text",
+        "text": "おめでとうございます"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      }
+    ]
   },
   {
     "a": "@メガネモジャンボ",
     "t": 1738337381,
     "m": ":_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 11735
+    "o": 11735,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@hj-eichijei",
     "t": 1738337393,
     "m": ":clapping_hands::clapping_hands::clapping_hands::clapping_hands::clapping_hands::clapping_hands:",
     "k": "チャット",
-    "o": 11747
+    "o": 11747,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -1586,14 +2989,63 @@
     "t": 1738337515,
     "m": ":_pachpach::_pachpach::_pachpach::_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 11869
+    "o": 11869,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
     "t": 1738337585,
     "m": ":_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 11939
+    "o": 11939,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -1614,7 +3066,24 @@
     "t": 1738337652,
     "m": ":_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 12006
+    "o": 12006,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@toci4946",
@@ -1656,7 +3125,23 @@
     "t": 1738337799,
     "m": "よいゆめを～:_yoiyume::_yoiyume:",
     "k": "チャット",
-    "o": 12153
+    "o": 12153,
+    "p": [
+      {
+        "type": "text",
+        "text": "よいゆめを～"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/P23wGgCGikLVjSjHyQCMilqWaARZs8RmTdivDsE4tvZmVRQpRYt-MOR7YkkgAQxGXZuv_4nW0Q=w48-h48-c-k-nd",
+        "alt": ":_yoiyume:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/P23wGgCGikLVjSjHyQCMilqWaARZs8RmTdivDsE4tvZmVRQpRYt-MOR7YkkgAQxGXZuv_4nW0Q=w48-h48-c-k-nd",
+        "alt": ":_yoiyume:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",

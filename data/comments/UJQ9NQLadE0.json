@@ -46,7 +46,14 @@
     "t": 1724254607,
     "m": ":kitchen_knife:",
     "k": "チャット",
-    "o": 223
+    "o": 223,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f52a/72.png",
+        "alt": ":kitchen_knife:"
+      }
+    ]
   },
   {
     "a": "@sion721",
@@ -144,7 +151,14 @@
     "t": 1724254725,
     "m": ":clinking_beer_mugs:",
     "k": "チャット",
-    "o": 342
+    "o": 342,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37b/72.png",
+        "alt": ":clinking_beer_mugs:"
+      }
+    ]
   },
   {
     "a": "@JP.にもの",
@@ -158,7 +172,14 @@
     "t": 1724254731,
     "m": ":clinking_beer_mugs:",
     "k": "チャット",
-    "o": 347
+    "o": 347,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37b/72.png",
+        "alt": ":clinking_beer_mugs:"
+      }
+    ]
   },
   {
     "a": "@うめいじ猫",
@@ -291,7 +312,18 @@
     "t": 1724254931,
     "m": "広告詐欺:loudly_crying_face:",
     "k": "チャット",
-    "o": 548
+    "o": 548,
+    "p": [
+      {
+        "type": "text",
+        "text": "広告詐欺"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f62d/72.png",
+        "alt": ":loudly_crying_face:"
+      }
+    ]
   },
   {
     "a": "@うめいじ猫",
@@ -529,7 +561,24 @@
     "t": 1724255330,
     "m": ":clapping_hands::clapping_hands::clapping_hands:",
     "k": "チャット",
-    "o": 946
+    "o": 946,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      }
+    ]
   },
   {
     "a": "@すずくもさく",
@@ -578,7 +627,27 @@
     "t": 1724255409,
     "m": "WiFi弱すぎて:cyclone::cyclone:やめて欲しいかも",
     "k": "チャット",
-    "o": 1025
+    "o": 1025,
+    "p": [
+      {
+        "type": "text",
+        "text": "WiFi弱すぎて"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f300/72.png",
+        "alt": ":cyclone:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f300/72.png",
+        "alt": ":cyclone:"
+      },
+      {
+        "type": "text",
+        "text": "やめて欲しいかも"
+      }
+    ]
   },
   {
     "a": "@iToHaRi-Tumugu",
@@ -830,7 +899,18 @@
     "t": 1724255830,
     "m": "自分のガチ恋は見たこと無いので大丈夫です:_kusa:",
     "k": "チャット",
-    "o": 1446
+    "o": 1446,
+    "p": [
+      {
+        "type": "text",
+        "text": "自分のガチ恋は見たこと無いので大丈夫です"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -984,7 +1064,14 @@
     "t": 1724256087,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 1704
+    "o": 1704,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Saki-railway-Channel",
@@ -1068,7 +1155,18 @@
     "t": 1724256223,
     "m": "せれな、うちのインコ:parrot:",
     "k": "チャット",
-    "o": 1839
+    "o": 1839,
+    "p": [
+      {
+        "type": "text",
+        "text": "せれな、うちのインコ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f99c/72.png",
+        "alt": ":parrot:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -1117,7 +1215,24 @@
     "t": 1724256334,
     "m": ":_genkaku::_genkaku::_genkaku:",
     "k": "チャット",
-    "o": 1951
+    "o": 1951,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -1208,7 +1323,18 @@
     "t": 1724256669,
     "m": "何気にこのゲームめちゃ上手:sparkles:",
     "k": "チャット",
-    "o": 2285
+    "o": 2285,
+    "p": [
+      {
+        "type": "text",
+        "text": "何気にこのゲームめちゃ上手"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2728/72.png",
+        "alt": ":sparkles:"
+      }
+    ]
   },
   {
     "a": "@Saki-railway-Channel",
@@ -1733,7 +1859,26 @@
     "t": 1724257592,
     "m": "そろそろ寝ますね。おやすみなさい:star:良い夢をgood night have a sweet dreams ",
     "k": "チャット",
-    "o": 3208
+    "o": 3208,
+    "p": [
+      {
+        "type": "text",
+        "text": "そろそろ寝ますね。おやすみなさい"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2b50/72.png",
+        "alt": ":star:"
+      },
+      {
+        "type": "text",
+        "text": "良い夢を"
+      },
+      {
+        "type": "text",
+        "text": "good night have a sweet dreams "
+      }
+    ]
   },
   {
     "a": "@右ちゃん-migichan",
@@ -1950,7 +2095,14 @@
     "t": 1724258026,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 3643
+    "o": 3643,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -2027,7 +2179,24 @@
     "t": 1724258091,
     "m": ":_genkaku::_genkaku::_genkaku:",
     "k": "チャット",
-    "o": 3708
+    "o": 3708,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      }
+    ]
   },
   {
     "a": "@チペタリウス.救世のカルマ",
@@ -2272,7 +2441,14 @@
     "t": 1724258595,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 4211
+    "o": 4211,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Saki-railway-Channel",
@@ -3406,7 +3582,18 @@
     "t": 1724260663,
     "m": "私もオリジナルカーソル貰ったことあるけど、普通に使いやすかったな…:thinking_face:",
     "k": "チャット",
-    "o": 6279
+    "o": 6279,
+    "p": [
+      {
+        "type": "text",
+        "text": "私もオリジナルカーソル貰ったことあるけど、普通に使いやすかったな…"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f914/72.png",
+        "alt": ":thinking_face:"
+      }
+    ]
   },
   {
     "a": "@JP.にもの",
@@ -3469,7 +3656,23 @@
     "t": 1724260834,
     "m": ":crescent_moon::ribbon:をつけたカーソルとか？",
     "k": "チャット",
-    "o": 6451
+    "o": 6451,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f319/72.png",
+        "alt": ":crescent_moon:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f380/72.png",
+        "alt": ":ribbon:"
+      },
+      {
+        "type": "text",
+        "text": "をつけたカーソルとか？"
+      }
+    ]
   },
   {
     "a": "@ななせ_七星",
@@ -3504,7 +3707,18 @@
     "t": 1724260857,
     "m": "ハツしか勝たん:_noukinkun:",
     "k": "チャット",
-    "o": 6474
+    "o": 6474,
+    "p": [
+      {
+        "type": "text",
+        "text": "ハツしか勝たん"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/O-1-7qyuPzHRlEzGz9naUCYyYp0kWfORp22D8La1BGBbv0woFlOihwpL2_c30GXb8bh-GxEhUA=w48-h48-c-k-nd",
+        "alt": ":_noukinkun:"
+      }
+    ]
   },
   {
     "a": "@Yonaだよ",
@@ -3679,7 +3893,18 @@
     "t": 1724261127,
     "m": "釜揚げシラスに大根おろしが最高:sparkles:",
     "k": "チャット",
-    "o": 6743
+    "o": 6743,
+    "p": [
+      {
+        "type": "text",
+        "text": "釜揚げシラスに大根おろしが最高"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2728/72.png",
+        "alt": ":sparkles:"
+      }
+    ]
   },
   {
     "a": "@Saki-railway-Channel",
@@ -3959,7 +4184,18 @@
     "t": 1724261497,
     "m": "体重あるなら筋肉ムキムキかもしれんし:_noukinkun:",
     "k": "チャット",
-    "o": 7114
+    "o": 7114,
+    "p": [
+      {
+        "type": "text",
+        "text": "体重あるなら筋肉ムキムキかもしれんし"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/O-1-7qyuPzHRlEzGz9naUCYyYp0kWfORp22D8La1BGBbv0woFlOihwpL2_c30GXb8bh-GxEhUA=w48-h48-c-k-nd",
+        "alt": ":_noukinkun:"
+      }
+    ]
   },
   {
     "a": "@JP.にもの",
@@ -4120,7 +4356,24 @@
     "t": 1724261810,
     "m": ":_genkaku::_genkaku::_genkaku:",
     "k": "チャット",
-    "o": 7426
+    "o": 7426,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      }
+    ]
   },
   {
     "a": "@Yonaだよ",
@@ -4155,7 +4408,24 @@
     "t": 1724261859,
     "m": ":_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 7475
+    "o": 7475,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Saki-railway-Channel",
@@ -4267,7 +4537,18 @@
     "t": 1724262134,
     "m": "your voice is sweetest. i like :hand_with_index_finger_and_thumb_crossed:",
     "k": "チャット",
-    "o": 7750
+    "o": 7750,
+    "p": [
+      {
+        "type": "text",
+        "text": "your voice is sweetest. i like "
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1faf0/72.png",
+        "alt": ":hand_with_index_finger_and_thumb_crossed:"
+      }
+    ]
   },
   {
     "a": "@JP.にもの",
@@ -4330,7 +4611,22 @@
     "t": 1724262240,
     "m": "あまあまボイス:face_savoring_food:←日本語",
     "k": "チャット",
-    "o": 7856
+    "o": 7856,
+    "p": [
+      {
+        "type": "text",
+        "text": "あまあまボイス"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f60b/72.png",
+        "alt": ":face_savoring_food:"
+      },
+      {
+        "type": "text",
+        "text": "←日本語"
+      }
+    ]
   },
   {
     "a": "@Saki-railway-Channel",
@@ -4393,7 +4689,22 @@
     "t": 1724262343,
     "m": "ふたりきりだね…:red_heart:",
     "k": "チャット",
-    "o": 7960
+    "o": 7960,
+    "p": [
+      {
+        "type": "text",
+        "text": "ふたりきりだね"
+      },
+      {
+        "type": "text",
+        "text": "…"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2764/72.png",
+        "alt": ":red_heart:"
+      }
+    ]
   },
   {
     "a": "@Yonaだよ",
@@ -4477,7 +4788,14 @@
     "t": 1724262525,
     "m": ":_bouryoku:",
     "k": "チャット",
-    "o": 8141
+    "o": 8141,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vO4xKuKCAMRsNjNg4RrXykt_Ilvyc8C7VW8ETxGciQmKmF6wmSweh6_Caatvx0hwzgn92JotfFY=w48-h48-c-k-nd",
+        "alt": ":_bouryoku:"
+      }
+    ]
   },
   {
     "a": "@Yonaだよ",
@@ -4512,7 +4830,18 @@
     "t": 1724262548,
     "m": "1万だと少し足りないかな？…:thinking_face:",
     "k": "チャット",
-    "o": 8165
+    "o": 8165,
+    "p": [
+      {
+        "type": "text",
+        "text": "1万だと少し足りないかな？…"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f914/72.png",
+        "alt": ":thinking_face:"
+      }
+    ]
   },
   {
     "a": "@hi_na_19",
@@ -4596,7 +4925,18 @@
     "t": 1724262706,
     "m": "キモコメやめなー:_kusa:",
     "k": "チャット",
-    "o": 8322
+    "o": 8322,
+    "p": [
+      {
+        "type": "text",
+        "text": "キモコメやめなー"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ななせ_七星",
@@ -4799,7 +5139,14 @@
     "t": 1724263071,
     "m": ":scissors:",
     "k": "チャット",
-    "o": 8687
+    "o": 8687,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2702/72.png",
+        "alt": ":scissors:"
+      }
+    ]
   },
   {
     "a": "@Yonaだよ",
@@ -4827,7 +5174,22 @@
     "t": 1724263147,
     "m": "べ、、、別に、これは今日のご飯代で投げてる訳じゃないんだからね:double_exclamation_mark:///",
     "k": "スパチャ",
-    "o": 8764
+    "o": 8764,
+    "p": [
+      {
+        "type": "text",
+        "text": "べ、、、別に、これは今日のご飯代で投げてる訳じゃないんだからね"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/203c/72.png",
+        "alt": ":double_exclamation_mark:"
+      },
+      {
+        "type": "text",
+        "text": "///"
+      }
+    ]
   },
   {
     "a": "@ななせ_七星",
@@ -5072,7 +5434,18 @@
     "t": 1724263642,
     "m": "17アイスは「17歳にも人気が出るように」って意味で名前付いてたはず:thinking_face:",
     "k": "チャット",
-    "o": 9258
+    "o": 9258,
+    "p": [
+      {
+        "type": "text",
+        "text": "17アイスは「17歳にも人気が出るように」って意味で名前付いてたはず"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f914/72.png",
+        "alt": ":thinking_face:"
+      }
+    ]
   },
   {
     "a": "@an1_you_doragon",
@@ -5408,7 +5781,18 @@
     "t": 1724264342,
     "m": "なんか、前に写真見たことあるような…:thinking_face:",
     "k": "チャット",
-    "o": 9959
+    "o": 9959,
+    "p": [
+      {
+        "type": "text",
+        "text": "なんか、前に写真見たことあるような…"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f914/72.png",
+        "alt": ":thinking_face:"
+      }
+    ]
   },
   {
     "a": "@Yonaだよ",
@@ -5485,7 +5869,18 @@
     "t": 1724264549,
     "m": "東京だと、ハンバーガーで3000円とかもあるしね( ´•ᴗ•ก ):sweat_droplets:",
     "k": "チャット",
-    "o": 10165
+    "o": 10165,
+    "p": [
+      {
+        "type": "text",
+        "text": "東京だと、ハンバーガーで3000円とかもあるしね( ´•ᴗ•ก )"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f4a6/72.png",
+        "alt": ":sweat_droplets:"
+      }
+    ]
   },
   {
     "a": "@メガネモジャンボ",
@@ -5534,7 +5929,18 @@
     "t": 1724264663,
     "m": "果実園リーベルって所のパフェだと、8000円のパフェとかもあったから、3000円はまだマシかも？…:thinking_face:",
     "k": "チャット",
-    "o": 10280
+    "o": 10280,
+    "p": [
+      {
+        "type": "text",
+        "text": "果実園リーベルって所のパフェだと、8000円のパフェとかもあったから、3000円はまだマシかも？…"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f914/72.png",
+        "alt": ":thinking_face:"
+      }
+    ]
   },
   {
     "a": "@Yonaだよ",
@@ -5583,7 +5989,18 @@
     "t": 1724264774,
     "m": "そもそも、都内でココスのお店をあんま見ない…:thinking_face:",
     "k": "チャット",
-    "o": 10390
+    "o": 10390,
+    "p": [
+      {
+        "type": "text",
+        "text": "そもそも、都内でココスのお店をあんま見ない…"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f914/72.png",
+        "alt": ":thinking_face:"
+      }
+    ]
   },
   {
     "a": "@Yonaだよ",
@@ -5912,7 +6329,14 @@
     "t": 1724265694,
     "m": ":pleading_face:",
     "k": "チャット",
-    "o": 11311
+    "o": 11311,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f97a/72.png",
+        "alt": ":pleading_face:"
+      }
+    ]
   },
   {
     "a": "@とりにんげん_Tori-Ningen",
@@ -5940,14 +6364,32 @@
     "t": 1724265768,
     "m": ":_genkaku:",
     "k": "チャット",
-    "o": 11385
+    "o": 11385,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
     "t": 1724265782,
     "m": "おはようございます:yawning_face:",
     "k": "チャット",
-    "o": 11399
+    "o": 11399,
+    "p": [
+      {
+        "type": "text",
+        "text": "おはようございます"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f971/72.png",
+        "alt": ":yawning_face:"
+      }
+    ]
   },
   {
     "a": "@アカイ-qn",

@@ -4,7 +4,18 @@
     "t": 1708602511,
     "m": "こんばんは～:_noukinkun:",
     "k": "チャット",
-    "o": 88
+    "o": 88,
+    "p": [
+      {
+        "type": "text",
+        "text": "こんばんは～"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/O-1-7qyuPzHRlEzGz9naUCYyYp0kWfORp22D8La1BGBbv0woFlOihwpL2_c30GXb8bh-GxEhUA=w48-h48-c-k-nd",
+        "alt": ":_noukinkun:"
+      }
+    ]
   },
   {
     "a": "@quekjoohuat8792",
@@ -130,7 +141,14 @@
     "t": 1708603890,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 1467
+    "o": 1467,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -249,7 +267,28 @@
     "t": 1708604809,
     "m": ":clapping_hands::clapping_hands::clapping_hands: 一気に雰囲気変わりましたね",
     "k": "チャット",
-    "o": 2386
+    "o": 2386,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "text",
+        "text": " 一気に雰囲気変わりましたね"
+      }
+    ]
   },
   {
     "a": "@hazard_b",
@@ -263,7 +302,18 @@
     "t": 1708604855,
     "m": "ふわむのほうがかわいいよ:face_blowing_a_kiss:",
     "k": "チャット",
-    "o": 2432
+    "o": 2432,
+    "p": [
+      {
+        "type": "text",
+        "text": "ふわむのほうがかわいいよ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f618/72.png",
+        "alt": ":face_blowing_a_kiss:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -333,7 +383,14 @@
     "t": 1708605326,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 2903
+    "o": 2903,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Naoya-n4m",
@@ -494,7 +551,18 @@
     "t": 1708606459,
     "m": "フグ:blowfish:",
     "k": "チャット",
-    "o": 4035
+    "o": 4035,
+    "p": [
+      {
+        "type": "text",
+        "text": "フグ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f421/72.png",
+        "alt": ":blowfish:"
+      }
+    ]
   },
   {
     "a": "@Naoya-n4m",
@@ -522,7 +590,24 @@
     "t": 1708606582,
     "m": ":clapping_hands::clapping_hands::clapping_hands:",
     "k": "チャット",
-    "o": 4158
+    "o": 4158,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      }
+    ]
   },
   {
     "a": "@hazard_b",

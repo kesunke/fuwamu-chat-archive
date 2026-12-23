@@ -50,6 +50,8 @@ def main():
             rec = {"v": idx, "a": m["a"], "d": m["t"], "m": m["m"], "o": m["o"]}
             if m.get("k") and m["k"] != "チャット":
                 rec["k"] = m["k"]
+            if m.get("p"):
+                rec["p"] = m["p"]
             messages.append(rec)
 
     messages.sort(key=lambda r: r["d"])

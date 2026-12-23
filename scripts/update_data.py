@@ -6,6 +6,7 @@ video previously parked in data/pending_member.json because member-only auth fai
 Never re-scans the whole channel history.
 """
 import json
+import locale
 import os
 import shutil
 import subprocess
@@ -70,7 +71,8 @@ def try_download(vid, use_cookies):
         ]
     try:
         result = subprocess.run(
-            cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=900
+            cmd, capture_output=True, text=True,
+            encoding=locale.getpreferredencoding(False), errors="replace", timeout=900
         )
     except subprocess.TimeoutExpired:
         return None, "timeout after 900s"
@@ -116,13 +118,18 @@ def process_video(vid, title, chat_file, aggregate, parts_result, author_names):
                         ts_int = int(ts_usec)
                     except (TypeError, ValueError):
                         continue
-                    all_messages.append({
+                    msg_rec = {
                         "a": author_name or "(不明)",
                         "t": ts_int // 1_000_000,
                         "m": text,
                         "k": KIND_LABEL.get(kind, "チャット"),
                         "o": offset_sec,
-                    })
+                    }
+                    has_rich = SHORTCODE_RE.search(text) or kind == "liveChatPaidStickerRenderer"
+                    parts = build_parts(renderer) if has_rich else None
+                    if parts:
+                        msg_rec["p"] = parts
+                    all_messages.append(msg_rec)
                     photo = None
                     ap = renderer.get("authorPhoto")
                     if isinstance(ap, dict):
@@ -159,10 +166,8 @@ def process_video(vid, title, chat_file, aggregate, parts_result, author_names):
                             "video_title": title,
                             "offset_sec": offset_sec,
                         }
-                        if SHORTCODE_RE.search(text) or kind == "liveChatPaidStickerRenderer":
-                            parts = build_parts(renderer)
-                            if parts:
-                                parts_result[f"{author_id}|{ts_int}"] = parts
+                        if parts:
+                            parts_result[f"{author_id}|{ts_int}"] = parts
     return msg_count, new_authors, all_messages
 
 
@@ -194,17 +199,30 @@ def main():
         return
 
     title_by_id = {v["id"]: v["title"] for v in current}
-    meta_ids = {v["id"] for v in videos_meta}
+    meta_by_id = {v["id"]: v for v in videos_meta}
     for v in current:
-        if v["id"] not in meta_ids:
+        existing_meta = meta_by_id.get(v["id"])
+        if existing_meta is None:
             videos_meta.append(v)
+            meta_by_id[v["id"]] = v
+        else:
+            # title/duration can change after a video is already known (e.g. the
+            # streamer renames it later) - keep resyncing them on every run.
+            existing_meta["title"] = v["title"]
+            existing_meta["duration"] = v.get("duration")
     save_json(VIDEOS_PATH, videos_meta)
+
+    for author_id, rec in aggregate.items():
+        new_title = title_by_id.get(rec.get("video_id"))
+        if new_title and rec.get("video_title") != new_title:
+            rec["video_title"] = new_title
 
     new_ids = [v["id"] for v in current if v["id"] not in known and v["id"] not in pending]
     retry_ids = list(pending.keys())
     to_process = (new_ids + retry_ids)[:MAX_NEW_PER_RUN]
 
     if not to_process:
+        save_json(AGG_PATH, aggregate)
         log("no new or pending videos", LOG_PATH)
         trim_log()
         return

@@ -578,7 +578,14 @@
     "t": 1716388015,
     "m": ":face_with_tears_of_joy:",
     "k": "チャット",
-    "o": 794
+    "o": 794,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f602/72.png",
+        "alt": ":face_with_tears_of_joy:"
+      }
+    ]
   },
   {
     "a": "@小栗アグニ",
@@ -774,14 +781,48 @@
     "t": 1716388294,
     "m": ":_genkaku::_genkaku::_genkaku:",
     "k": "チャット",
-    "o": 1072
+    "o": 1072,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      }
+    ]
   },
   {
     "a": "@おでん-p",
     "t": 1716388308,
     "m": ":_genkaku::_genkaku::_genkaku:",
     "k": "チャット",
-    "o": 1086
+    "o": 1086,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -949,7 +990,24 @@
     "t": 1716388765,
     "m": ":_bouryoku::_bouryoku::_bouryoku:",
     "k": "チャット",
-    "o": 1544
+    "o": 1544,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vO4xKuKCAMRsNjNg4RrXykt_Ilvyc8C7VW8ETxGciQmKmF6wmSweh6_Caatvx0hwzgn92JotfFY=w48-h48-c-k-nd",
+        "alt": ":_bouryoku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vO4xKuKCAMRsNjNg4RrXykt_Ilvyc8C7VW8ETxGciQmKmF6wmSweh6_Caatvx0hwzgn92JotfFY=w48-h48-c-k-nd",
+        "alt": ":_bouryoku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vO4xKuKCAMRsNjNg4RrXykt_Ilvyc8C7VW8ETxGciQmKmF6wmSweh6_Caatvx0hwzgn92JotfFY=w48-h48-c-k-nd",
+        "alt": ":_bouryoku:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -1019,7 +1077,34 @@
     "t": 1716388956,
     "m": ":clapping_hands::clapping_hands::clapping_hands::clapping_hands::clapping_hands:",
     "k": "チャット",
-    "o": 1734
+    "o": 1734,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      }
+    ]
   },
   {
     "a": "@たまこ-d4w",
@@ -1439,7 +1524,18 @@
     "t": 1716390032,
     "m": "やってます～全員魅力的でいいですよね:smiling_face_with_hearts:",
     "k": "チャット",
-    "o": 2811
+    "o": 2811,
+    "p": [
+      {
+        "type": "text",
+        "text": "やってます～全員魅力的でいいですよね"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f970/72.png",
+        "alt": ":smiling_face_with_hearts:"
+      }
+    ]
   },
   {
     "a": "@ななせ_七星",
@@ -1635,7 +1731,14 @@
     "t": 1716390261,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 3039
+    "o": 3039,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@LillyChiyo-りりちよ",
@@ -1649,7 +1752,14 @@
     "t": 1716390267,
     "m": ":rolling_on_the_floor_laughing:",
     "k": "チャット",
-    "o": 3045
+    "o": 3045,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f923/72.png",
+        "alt": ":rolling_on_the_floor_laughing:"
+      }
+    ]
   },
   {
     "a": "@きたにし_かえで",
@@ -2265,7 +2375,18 @@
     "t": 1716391641,
     "m": "こんばんは〜:crescent_moon:",
     "k": "チャット",
-    "o": 4420
+    "o": 4420,
+    "p": [
+      {
+        "type": "text",
+        "text": "こんばんは〜"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f319/72.png",
+        "alt": ":crescent_moon:"
+      }
+    ]
   },
   {
     "a": "@ななせ_七星",
@@ -2363,7 +2484,18 @@
     "t": 1716391860,
     "m": "なにその黄色いの:yellow_circle:",
     "k": "チャット",
-    "o": 4639
+    "o": 4639,
+    "p": [
+      {
+        "type": "text",
+        "text": "なにその黄色いの"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f7e1/72.png",
+        "alt": ":yellow_circle:"
+      }
+    ]
   },
   {
     "a": "@serraREALITY",
@@ -2391,7 +2523,14 @@
     "t": 1716391911,
     "m": ":rolling_on_the_floor_laughing:",
     "k": "チャット",
-    "o": 4690
+    "o": 4690,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f923/72.png",
+        "alt": ":rolling_on_the_floor_laughing:"
+      }
+    ]
   },
   {
     "a": "@たまこ-d4w",
@@ -2755,7 +2894,30 @@
     "t": 1716392802,
     "m": "さっきのカード選択ゲームみたいなのは、緑のハート:green_heart:が20とかだった気がしますね、、、",
     "k": "チャット",
-    "o": 5581
+    "o": 5581,
+    "p": [
+      {
+        "type": "text",
+        "text": "さっきのカード選択ゲームみたいなのは、緑のハート"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f49a/72.png",
+        "alt": ":green_heart:"
+      },
+      {
+        "type": "text",
+        "text": "が"
+      },
+      {
+        "type": "text",
+        "text": "20"
+      },
+      {
+        "type": "text",
+        "text": "とかだった気がしますね、、、"
+      }
+    ]
   },
   {
     "a": "@ななせ_七星",
@@ -2846,7 +3008,39 @@
     "t": 1716393154,
     "m": ":_genkaku::_genkaku::_genkaku::_genkaku::_genkaku::_genkaku:",
     "k": "チャット",
-    "o": 5933
+    "o": 5933,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      }
+    ]
   },
   {
     "a": "@ななせ_七星",
@@ -3805,7 +3999,27 @@
     "t": 1716396002,
     "m": "「そうだよ:double_exclamation_mark::double_exclamation_mark:」迫真",
     "k": "チャット",
-    "o": 8780
+    "o": 8780,
+    "p": [
+      {
+        "type": "text",
+        "text": "「そうだよ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/203c/72.png",
+        "alt": ":double_exclamation_mark:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/203c/72.png",
+        "alt": ":double_exclamation_mark:"
+      },
+      {
+        "type": "text",
+        "text": "」迫真"
+      }
+    ]
   },
   {
     "a": "@sabakanサバカン",
@@ -3819,7 +4033,18 @@
     "t": 1716396020,
     "m": "こんばんは、可愛いゲームやってますなぁ:two_hearts:",
     "k": "チャット",
-    "o": 8799
+    "o": 8799,
+    "p": [
+      {
+        "type": "text",
+        "text": "こんばんは、可愛いゲームやってますなぁ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f495/72.png",
+        "alt": ":two_hearts:"
+      }
+    ]
   },
   {
     "a": "@メルクリウスP",
@@ -4155,7 +4380,14 @@
     "t": 1716396629,
     "m": ":rolling_on_the_floor_laughing:",
     "k": "チャット",
-    "o": 9408
+    "o": 9408,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f923/72.png",
+        "alt": ":rolling_on_the_floor_laughing:"
+      }
+    ]
   },
   {
     "a": "@ハムpiku",
@@ -4722,7 +4954,14 @@
     "t": 1716398959,
     "m": ":_bouryoku:",
     "k": "チャット",
-    "o": 11737
+    "o": 11737,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vO4xKuKCAMRsNjNg4RrXykt_Ilvyc8C7VW8ETxGciQmKmF6wmSweh6_Caatvx0hwzgn92JotfFY=w48-h48-c-k-nd",
+        "alt": ":_bouryoku:"
+      }
+    ]
   },
   {
     "a": "@sabakanサバカン",
@@ -5114,7 +5353,23 @@
     "t": 1716400036,
     "m": "よいゆめを～:ewe::crescent_moon:",
     "k": "チャット",
-    "o": 12814
+    "o": 12814,
+    "p": [
+      {
+        "type": "text",
+        "text": "よいゆめを～"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f411/72.png",
+        "alt": ":ewe:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f319/72.png",
+        "alt": ":crescent_moon:"
+      }
+    ]
   },
   {
     "a": "@sabakanサバカン",

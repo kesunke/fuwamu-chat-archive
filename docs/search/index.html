@@ -1,3 +1,4 @@
+<meta charset="utf-8">
 <title>全コメント検索 - 宵夢ふわむ Ch.</title>
 <meta name="robots" content="noindex, nofollow">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
@@ -254,6 +255,8 @@
     "ギフト受領": "k-gift"
   };
   var JST_OFFSET_SEC = 9 * 3600;
+  var KIND_LABEL_DISPLAY = { "新規メンバー": "マイルストーン" };
+  function kindLabel(k){ return KIND_LABEL_DISPLAY[k] || k; }
 
   var tbody = document.getElementById('tbody');
   var pager = document.getElementById('pager');
@@ -285,7 +288,7 @@
       if(key !== "all" && !present[key]) return;
       var btn = document.createElement('button');
       btn.className = 'chip' + (key === activeKind ? ' active' : '');
-      btn.textContent = labels[key] || key;
+      btn.textContent = labels[key] || kindLabel(key);
       btn.dataset.kind = key;
       btn.addEventListener('click', function(){
         activeKind = key;
@@ -386,7 +389,7 @@
         var v = videos[r.v] || {};
         var link = 'https://youtu.be/' + v.id + '?t=' + (r.o || 0) + 's';
         return '<tr>' +
-          '<td class="when">'+ esc(fmtDate(r.d)) +'<br><span class="badge '+kc+'">'+ esc(r.k || "チャット") +'</span></td>' +
+          '<td class="when">'+ esc(fmtDate(r.d)) +'<br><span class="badge '+kc+'">'+ esc(kindLabel(r.k || "チャット")) +'</span></td>' +
           '<td class="uname">'+ esc(r.a) +'</td>' +
           '<td class="msg">'+ renderMessage(r) +'</td>' +
           '<td class="video"><span class="title">'+ esc(v.t || "") + (v.mem ? ' <span class="badge mem-only">メンバー限定</span>' : '') +'</span>' +

@@ -67,7 +67,23 @@
     "t": 1711179512,
     "m": "おおー！:clapping_hands::clapping_hands:",
     "k": "チャット",
-    "o": 284
+    "o": 284,
+    "p": [
+      {
+        "type": "text",
+        "text": "おおー！"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      }
+    ]
   },
   {
     "a": "@hazard_b",
@@ -144,7 +160,14 @@
     "t": 1711179831,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 603
+    "o": 603,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@シフトです",
@@ -298,7 +321,18 @@
     "t": 1711180152,
     "m": "ニー島幼稚園児補完計画、始動:double_exclamation_mark:",
     "k": "チャット",
-    "o": 924
+    "o": 924,
+    "p": [
+      {
+        "type": "text",
+        "text": "ニー島幼稚園児補完計画、始動"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/203c/72.png",
+        "alt": ":double_exclamation_mark:"
+      }
+    ]
   },
   {
     "a": "@シフトです",
@@ -557,7 +591,18 @@
     "t": 1711180962,
     "m": "可愛いいい:face-purple-crying:",
     "k": "チャット",
-    "o": 1734
+    "o": 1734,
+    "p": [
+      {
+        "type": "text",
+        "text": "可愛いいい"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/g6_km98AfdHbN43gvEuNdZ2I07MmzVpArLwEvNBwwPqpZYzszqhRzU_DXALl11TchX5_xFE=w48-h48-c-k-nd",
+        "alt": ":face-purple-crying:"
+      }
+    ]
   },
   {
     "a": "@シフトです",
@@ -599,7 +644,14 @@
     "t": 1711181005,
     "m": ":frog:",
     "k": "チャット",
-    "o": 1777
+    "o": 1777,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f438/72.png",
+        "alt": ":frog:"
+      }
+    ]
   },
   {
     "a": "@シフトです",
@@ -788,7 +840,18 @@
     "t": 1711181435,
     "m": "必ず:exclamation_question_mark:",
     "k": "チャット",
-    "o": 2206
+    "o": 2206,
+    "p": [
+      {
+        "type": "text",
+        "text": "必ず"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2049/72.png",
+        "alt": ":exclamation_question_mark:"
+      }
+    ]
   },
   {
     "a": "@アカイ-qn",
@@ -1005,14 +1068,44 @@
     "t": 1711181882,
     "m": "ｺﾛﾝ:star:︎",
     "k": "チャット",
-    "o": 2654
+    "o": 2654,
+    "p": [
+      {
+        "type": "text",
+        "text": "ｺﾛﾝ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2b50/72.png",
+        "alt": ":star:"
+      },
+      {
+        "type": "text",
+        "text": "︎"
+      }
+    ]
   },
   {
     "a": "@たまこ-d4w",
     "t": 1711181890,
     "m": "俺に惚れちゃだめだぞ…:white_exclamation_mark:",
     "k": "チャット",
-    "o": 2661
+    "o": 2661,
+    "p": [
+      {
+        "type": "text",
+        "text": "俺に惚れちゃだめだぞ"
+      },
+      {
+        "type": "text",
+        "text": "…"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2755/72.png",
+        "alt": ":white_exclamation_mark:"
+      }
+    ]
   },
   {
     "a": "@たまこ-d4w",
@@ -1264,7 +1357,18 @@
     "t": 1711182428,
     "m": "学校ってより、田舎の駅みたい？…:thinking_face:",
     "k": "チャット",
-    "o": 3199
+    "o": 3199,
+    "p": [
+      {
+        "type": "text",
+        "text": "学校ってより、田舎の駅みたい？…"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f914/72.png",
+        "alt": ":thinking_face:"
+      }
+    ]
   },
   {
     "a": "@シフトです",
@@ -1397,14 +1501,45 @@
     "t": 1711183186,
     "m": ":hand-pink-waving:",
     "k": "チャット",
-    "o": 3957
+    "o": 3957,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KOxdr_z3A5h1Gb7kqnxqOCnbZrBmxI2B_tRQ453BhTWUhYAlpg5ZP8IKEBkcvRoY8grY91Q=w48-h48-c-k-nd",
+        "alt": ":hand-pink-waving:"
+      }
+    ]
   },
   {
     "a": "@アカイ-qn",
     "t": 1711183205,
     "m": "「お前、可愛くないな。じゃ、スリザリンで(●´σ‥｀)ﾎｼﾞﾎｼﾞ」「君、可愛いねぇ〜:red_heart:グリフィンドールで:sparkles:」",
     "k": "チャット",
-    "o": 3976
+    "o": 3976,
+    "p": [
+      {
+        "type": "text",
+        "text": "「お前、可愛くないな。じゃ、スリザリンで(●´σ‥｀)ﾎｼﾞﾎｼﾞ」「君、可愛いねぇ〜"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2764/72.png",
+        "alt": ":red_heart:"
+      },
+      {
+        "type": "text",
+        "text": "グリフィンドールで"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2728/72.png",
+        "alt": ":sparkles:"
+      },
+      {
+        "type": "text",
+        "text": "」"
+      }
+    ]
   },
   {
     "a": "@シフトです",
@@ -1502,7 +1637,18 @@
     "t": 1711183597,
     "m": "学校の棚って灰色やない？私の所だけなんかな？…:thinking_face:",
     "k": "チャット",
-    "o": 4369
+    "o": 4369,
+    "p": [
+      {
+        "type": "text",
+        "text": "学校の棚って灰色やない？私の所だけなんかな？…"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f914/72.png",
+        "alt": ":thinking_face:"
+      }
+    ]
   },
   {
     "a": "@マーブル-t6m",
@@ -1663,7 +1809,18 @@
     "t": 1711184985,
     "m": "羽の色も変わるのが気持ち悪さの原因かな？…:thinking_face:",
     "k": "チャット",
-    "o": 5757
+    "o": 5757,
+    "p": [
+      {
+        "type": "text",
+        "text": "羽の色も変わるのが気持ち悪さの原因かな？…"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f914/72.png",
+        "alt": ":thinking_face:"
+      }
+    ]
   },
   {
     "a": "@kanokoypp",
@@ -1761,7 +1918,26 @@
     "t": 1711186050,
     "m": "こんばんはー。忙しいから30分ほど見にきました〜:smiling_face:",
     "k": "チャット",
-    "o": 6822
+    "o": 6822,
+    "p": [
+      {
+        "type": "text",
+        "text": "こんばんはー。忙しいから"
+      },
+      {
+        "type": "text",
+        "text": "30"
+      },
+      {
+        "type": "text",
+        "text": "分ほど見にきました〜"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/263a/72.png",
+        "alt": ":smiling_face:"
+      }
+    ]
   },
   {
     "a": "@たまこ-d4w",
@@ -1817,7 +1993,29 @@
     "t": 1711186313,
     "m": ":clapping_hands::clapping_hands::clapping_hands::clapping_hands:",
     "k": "チャット",
-    "o": 7085
+    "o": 7085,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      }
+    ]
   },
   {
     "a": "@hazard_b",

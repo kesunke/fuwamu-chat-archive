@@ -60,7 +60,18 @@
     "t": 1707912311,
     "m": "最初から飛ばしてますね:_genkaku:",
     "k": "チャット",
-    "o": 128
+    "o": 128,
+    "p": [
+      {
+        "type": "text",
+        "text": "最初から飛ばしてますね"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      }
+    ]
   },
   {
     "a": "@アカイ-qn",
@@ -81,7 +92,38 @@
     "t": 1707912340,
     "m": "わーー:clapping_hands::clapping_hands::clapping_hands::clapping_hands::clapping_hands:",
     "k": "チャット",
-    "o": 158
+    "o": 158,
+    "p": [
+      {
+        "type": "text",
+        "text": "わーー"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -263,7 +305,18 @@
     "t": 1707912927,
     "m": "缶ってのが良いよね。災害時はアルコールランプ代わりになったり、コッヘルの代用になったりして便利:sparkles:",
     "k": "チャット",
-    "o": 745
+    "o": 745,
+    "p": [
+      {
+        "type": "text",
+        "text": "缶ってのが良いよね。災害時はアルコールランプ代わりになったり、コッヘルの代用になったりして便利"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2728/72.png",
+        "alt": ":sparkles:"
+      }
+    ]
   },
   {
     "a": "@次郎-WD",
@@ -305,7 +358,18 @@
     "t": 1707913095,
     "m": "缶詰って聞くと、パサパサしたパンのイメージだけど、意外としっとりしてるよね。口当たりは食パンに近いかな？…:thinking_face:",
     "k": "チャット",
-    "o": 913
+    "o": 913,
+    "p": [
+      {
+        "type": "text",
+        "text": "缶詰って聞くと、パサパサしたパンのイメージだけど、意外としっとりしてるよね。口当たりは食パンに近いかな？…"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f914/72.png",
+        "alt": ":thinking_face:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -354,7 +418,18 @@
     "t": 1707913361,
     "m": "非常食は基本的に単体で完結してる方が良い。カップ麺は水無いと食べれんけど、これなら開けてすぐ食べれる。しかも、持ち運び易いコンパクトサイズ。更に、推しが癒してくれる:double_exclamation_mark:",
     "k": "チャット",
-    "o": 1178
+    "o": 1178,
+    "p": [
+      {
+        "type": "text",
+        "text": "非常食は基本的に単体で完結してる方が良い。カップ麺は水無いと食べれんけど、これなら開けてすぐ食べれる。しかも、持ち運び易いコンパクトサイズ。更に、推しが癒してくれる"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/203c/72.png",
+        "alt": ":double_exclamation_mark:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -375,7 +450,30 @@
     "t": 1707913410,
     "m": "アカイさんの案件配信だった…？:thinking_face:w",
     "k": "チャット",
-    "o": 1227
+    "o": 1227,
+    "p": [
+      {
+        "type": "text",
+        "text": "アカイさんの案件配信だった"
+      },
+      {
+        "type": "text",
+        "text": "…"
+      },
+      {
+        "type": "text",
+        "text": "？"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f914/72.png",
+        "alt": ":thinking_face:"
+      },
+      {
+        "type": "text",
+        "text": "w"
+      }
+    ]
   },
   {
     "a": "@ayutium",
@@ -424,7 +522,18 @@
     "t": 1707913942,
     "m": "1月1日はTwitterの悪い部分が出たから、私も数日気分悪かった:sweat_droplets:",
     "k": "チャット",
-    "o": 1760
+    "o": 1760,
+    "p": [
+      {
+        "type": "text",
+        "text": "1月1日はTwitterの悪い部分が出たから、私も数日気分悪かった"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f4a6/72.png",
+        "alt": ":sweat_droplets:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -445,7 +554,18 @@
     "t": 1707914062,
     "m": "つまり、まとめ買いがお得:double_exclamation_mark:",
     "k": "チャット",
-    "o": 1879
+    "o": 1879,
+    "p": [
+      {
+        "type": "text",
+        "text": "つまり、まとめ買いがお得"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/203c/72.png",
+        "alt": ":double_exclamation_mark:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -508,7 +628,18 @@
     "t": 1707914262,
     "m": "非常食で高カロリーは優秀:clapping_hands:",
     "k": "チャット",
-    "o": 2079
+    "o": 2079,
+    "p": [
+      {
+        "type": "text",
+        "text": "非常食で高カロリーは優秀"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44f/72.png",
+        "alt": ":clapping_hands:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -585,7 +716,14 @@
     "t": 1707914380,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 2198
+    "o": 2198,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@次郎-WD",

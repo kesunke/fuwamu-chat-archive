@@ -11,28 +11,86 @@
     "t": 1795275035,
     "m": ":_taiki::_taiki:",
     "k": "チャット",
-    "o": 33
+    "o": 33,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
     "t": 1795275042,
     "m": ":_taiki::_taiki:",
     "k": "チャット",
-    "o": 40
+    "o": 40,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      }
+    ]
   },
   {
     "a": "@yumoyumorin",
     "t": 1795275046,
     "m": ":_mojifu::_mojiwa::_mojifu::_mojiwa::_taiki:",
     "k": "チャット",
-    "o": 44
+    "o": 44,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/j14DQcuHKWjKEREkZlj-fJScE_CiW_ZnFKZ3aultSwRXirmuAy1klUIC0KxeIth6fNC1Ke3M=w48-h48-c-k-nd",
+        "alt": ":_mojifu:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/YZbZ2On1MFh0yrV6ACkDL7JwbhGwTU0l-U2Q9TKRYP5dQdH7cfh82uismwqANtVFWUtkJr94Tfg=w48-h48-c-k-nd",
+        "alt": ":_mojiwa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/j14DQcuHKWjKEREkZlj-fJScE_CiW_ZnFKZ3aultSwRXirmuAy1klUIC0KxeIth6fNC1Ke3M=w48-h48-c-k-nd",
+        "alt": ":_mojifu:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/YZbZ2On1MFh0yrV6ACkDL7JwbhGwTU0l-U2Q9TKRYP5dQdH7cfh82uismwqANtVFWUtkJr94Tfg=w48-h48-c-k-nd",
+        "alt": ":_mojiwa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      }
+    ]
   },
   {
     "a": "@chaos_2_",
     "t": 1795275048,
     "m": ":_taiki:",
     "k": "チャット",
-    "o": 46
+    "o": 46,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      }
+    ]
   },
   {
     "a": "@rabbit4011",
@@ -46,14 +104,28 @@
     "t": 1795275059,
     "m": ":_taiki:",
     "k": "チャット",
-    "o": 57
+    "o": 57,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      }
+    ]
   },
   {
     "a": "@ググール太朗",
     "t": 1795275082,
     "m": ":_taiki:",
     "k": "チャット",
-    "o": 80
+    "o": 80,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      }
+    ]
   },
   {
     "a": "@ももも_聖なる信者",
@@ -67,7 +139,14 @@
     "t": 1795275127,
     "m": ":_taiki:",
     "k": "チャット",
-    "o": 124
+    "o": 124,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      }
+    ]
   },
   {
     "a": "@そ茶_ネットリ悪魔崇拝",
@@ -81,14 +160,48 @@
     "t": 1795275153,
     "m": ":_taiki::_taiki::_taiki:",
     "k": "チャット",
-    "o": 151
+    "o": 151,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
     "t": 1795275168,
     "m": ":_taiki::_taiki::_taiki:",
     "k": "チャット",
-    "o": 165
+    "o": 165,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -102,7 +215,18 @@
     "t": 1795275170,
     "m": ":_taiki:あら、雑談も？",
     "k": "チャット",
-    "o": 168
+    "o": 168,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      },
+      {
+        "type": "text",
+        "text": "あら、雑談も？"
+      }
+    ]
   },
   {
     "a": "@キノコ歩き",
@@ -172,7 +296,18 @@
     "t": 1795275187,
     "m": "こんふぁーむ:_hitsuji:",
     "k": "チャット",
-    "o": 185
+    "o": 185,
+    "p": [
+      {
+        "type": "text",
+        "text": "こんふぁーむ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/DmKLfuMeKQG7Vw3HtlTR9BN6vgfshQDw26Yc76wdqxE0SQM6SFhpaLdcMLYGPrkvElSm9zVzXg=w48-h48-c-k-nd",
+        "alt": ":_hitsuji:"
+      }
+    ]
   },
   {
     "a": "@そ茶_ネットリ悪魔崇拝",
@@ -207,7 +342,18 @@
     "t": 1795275211,
     "m": "椅子取り合戦:_hatena:",
     "k": "チャット",
-    "o": 208
+    "o": 208,
+    "p": [
+      {
+        "type": "text",
+        "text": "椅子取り合戦"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      }
+    ]
   },
   {
     "a": "@キノコ歩き",
@@ -249,7 +395,19 @@
     "t": 1795275235,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 233
+    "o": 233,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@ググール太朗",
@@ -263,7 +421,19 @@
     "t": 1795275242,
     "m": ":_Nice::_Nice:",
     "k": "チャット",
-    "o": 240
+    "o": 240,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      }
+    ]
   },
   {
     "a": "@ももも_聖なる信者",
@@ -298,7 +468,19 @@
     "t": 1795275247,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 244
+    "o": 244,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
@@ -333,14 +515,42 @@
     "t": 1795275251,
     "m": ":_tensai::_tensai::_tensai:",
     "k": "チャット",
-    "o": 249
+    "o": 249,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
     "t": 1795275255,
     "m": "すごいですね:_niko:",
     "k": "チャット",
-    "o": 253
+    "o": 253,
+    "p": [
+      {
+        "type": "text",
+        "text": "すごいですね"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Dfnlg0_LxPxmSD61BcxnExQdw6nHA3hoBmWqIJYZf7naWQKQDzUETUI5CC4EXuGO54--HwA-qQ=w48-h48-c-k-nd",
+        "alt": ":_niko:"
+      }
+    ]
   },
   {
     "a": "@ほむん-cls",
@@ -403,7 +613,24 @@
     "t": 1795275275,
     "m": ":_uni::_uni::_uni:",
     "k": "チャット",
-    "o": 273
+    "o": 273,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/uRxqJwyzJLUPpDqb9jox21C3d4G1DYPdmAQy7fWfjLhsE07PnS5P8X96bFYKWiiDRIlw9wi-=w48-h48-c-k-nd",
+        "alt": ":_uni:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/uRxqJwyzJLUPpDqb9jox21C3d4G1DYPdmAQy7fWfjLhsE07PnS5P8X96bFYKWiiDRIlw9wi-=w48-h48-c-k-nd",
+        "alt": ":_uni:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/uRxqJwyzJLUPpDqb9jox21C3d4G1DYPdmAQy7fWfjLhsE07PnS5P8X96bFYKWiiDRIlw9wi-=w48-h48-c-k-nd",
+        "alt": ":_uni:"
+      }
+    ]
   },
   {
     "a": "@プレア-Purea",
@@ -536,14 +763,33 @@
     "t": 1795275336,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 333
+    "o": 333,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Sorachica",
     "t": 1795275336,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 333
+    "o": 333,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@魔王-大怪盗なスライム",
@@ -585,7 +831,24 @@
     "t": 1795275356,
     "m": ":_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 354
+    "o": 354,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@キノコ歩き",
@@ -606,7 +869,18 @@
     "t": 1795275364,
     "m": "初見さんは気軽に「初見だよ！」っておしえてね:ram:",
     "k": "チャット",
-    "o": 362
+    "o": 362,
+    "p": [
+      {
+        "type": "text",
+        "text": "初見さんは気軽に「初見だよ！」っておしえてね"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f40f/72.png",
+        "alt": ":ram:"
+      }
+    ]
   },
   {
     "a": "@aiai0655",
@@ -641,7 +915,29 @@
     "t": 1795275394,
     "m": ":_kusa::_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 392
+    "o": 392,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@サムライソウル_ネットリシナリオ",
@@ -669,7 +965,19 @@
     "t": 1795275401,
     "m": ":_kusa::_kusa:",
     "k": "チャット",
-    "o": 398
+    "o": 398,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@そ茶_ネットリ悪魔崇拝",
@@ -683,7 +991,24 @@
     "t": 1795275403,
     "m": ":_mojifu::_mojiwa::_mojimu:",
     "k": "チャット",
-    "o": 400
+    "o": 400,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/j14DQcuHKWjKEREkZlj-fJScE_CiW_ZnFKZ3aultSwRXirmuAy1klUIC0KxeIth6fNC1Ke3M=w48-h48-c-k-nd",
+        "alt": ":_mojifu:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/YZbZ2On1MFh0yrV6ACkDL7JwbhGwTU0l-U2Q9TKRYP5dQdH7cfh82uismwqANtVFWUtkJr94Tfg=w48-h48-c-k-nd",
+        "alt": ":_mojiwa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/ALCU4WLYQMHb4sU9Ebx1gpn5E-Es5TYbiOpm0vgod1RI0qcYQeu4_DGsxmGIq8IZHbNfRvfnFA=w48-h48-c-k-nd",
+        "alt": ":_mojimu:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
@@ -697,7 +1022,14 @@
     "t": 1795275407,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 404
+    "o": 404,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@魔王-大怪盗なスライム",
@@ -739,7 +1071,14 @@
     "t": 1795275414,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 412
+    "o": 412,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@むーたソ-75",
@@ -753,7 +1092,18 @@
     "t": 1795275432,
     "m": "やはり主が真ん中に座るべきですねꉂ:face_with_hand_over_mouth:",
     "k": "チャット",
-    "o": 430
+    "o": 430,
+    "p": [
+      {
+        "type": "text",
+        "text": "やはり主が真ん中に座るべきですねꉂ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f92d/72.png",
+        "alt": ":face_with_hand_over_mouth:"
+      }
+    ]
   },
   {
     "a": "@あっトン",
@@ -802,7 +1152,14 @@
     "t": 1795275479,
     "m": ":exclamation_question_mark:",
     "k": "チャット",
-    "o": 477
+    "o": 477,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2049/72.png",
+        "alt": ":exclamation_question_mark:"
+      }
+    ]
   },
   {
     "a": "@養殖うに",
@@ -879,14 +1236,43 @@
     "t": 1795275493,
     "m": ":_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 490
+    "o": 490,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@yumoyumorin",
     "t": 1795275493,
     "m": ":_kanpai::_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 491
+    "o": 491,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@そ茶_ネットリ悪魔崇拝",
@@ -900,35 +1286,115 @@
     "t": 1795275495,
     "m": ":_kanpai::_kanpai::_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 492
+    "o": 492,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@ほむん-cls",
     "t": 1795275495,
     "m": ":_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 493
+    "o": 493,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
     "t": 1795275496,
     "m": ":_kanpai::_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 493
+    "o": 493,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@Sorachica",
     "t": 1795275497,
     "m": ":_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 494
+    "o": 494,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@養殖うに",
     "t": 1795275497,
     "m": ":_kanpai::_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 494
+    "o": 494,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@むーたソ-75",
@@ -963,42 +1429,118 @@
     "t": 1795275504,
     "m": "かんぱーい:_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 502
+    "o": 502,
+    "p": [
+      {
+        "type": "text",
+        "text": "かんぱーい"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@プレア-Purea",
     "t": 1795275505,
     "m": ":_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 502
+    "o": 502,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@レバニラ-b8o",
     "t": 1795275507,
     "m": ":_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 505
+    "o": 505,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@ググール太朗",
     "t": 1795275513,
     "m": ":_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 511
+    "o": 511,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@トト木乃_ネットリ悪魔崇拝",
     "t": 1795275514,
     "m": ":_kanpai::_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 511
+    "o": 511,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@JJJJ-hu6zx",
     "t": 1795275514,
     "m": ":face-red-heart-shape:",
     "k": "チャット",
-    "o": 512
+    "o": 512,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/I0Mem9dU_IZ4a9cQPzR0pUJ8bH-882Eg0sDQjBmPcHA6Oq0uXOZcsjPvPbtormx91Ha2eRA=w48-h48-c-k-nd",
+        "alt": ":face-red-heart-shape:"
+      }
+    ]
   },
   {
     "a": "@魔王-大怪盗なスライム",
@@ -1089,14 +1631,32 @@
     "t": 1795275591,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 588
+    "o": 588,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Sorachica",
     "t": 1795275595,
     "m": "てすと:_hitsuji:",
     "k": "スパチャ",
-    "o": 593
+    "o": 593,
+    "p": [
+      {
+        "type": "text",
+        "text": "てすと"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/DmKLfuMeKQG7Vw3HtlTR9BN6vgfshQDw26Yc76wdqxE0SQM6SFhpaLdcMLYGPrkvElSm9zVzXg=w48-h48-c-k-nd",
+        "alt": ":_hitsuji:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -1110,7 +1670,14 @@
     "t": 1795275601,
     "m": ":_genkaku:",
     "k": "チャット",
-    "o": 599
+    "o": 599,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/nwUK3-D6M0Lq4jmwUqueGLBCGVJNKTOGIK-4DC4GYrn16a5yw5smuO5cKlkCWqDSZ0DW8tS-ZMs=w48-h48-c-k-nd",
+        "alt": ":_genkaku:"
+      }
+    ]
   },
   {
     "a": "@サムライソウル_ネットリシナリオ",
@@ -1187,7 +1754,14 @@
     "t": 1795275656,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 653
+    "o": 653,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@養殖うに",
@@ -1201,35 +1775,110 @@
     "t": 1795275657,
     "m": ":_sorehasou:",
     "k": "チャット",
-    "o": 654
+    "o": 654,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1239ZF_LqxCT2okE-WkFj965QI0l050gFmMcdlYXnSkVil6LsUrycgM5zIp4LWt9Qpfs_NJAmQ4=w48-h48-c-k-nd",
+        "alt": ":_sorehasou:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
     "t": 1795275662,
     "m": ":_sorehasou::_sorehasou::_sorehasou:",
     "k": "チャット",
-    "o": 659
+    "o": 659,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1239ZF_LqxCT2okE-WkFj965QI0l050gFmMcdlYXnSkVil6LsUrycgM5zIp4LWt9Qpfs_NJAmQ4=w48-h48-c-k-nd",
+        "alt": ":_sorehasou:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1239ZF_LqxCT2okE-WkFj965QI0l050gFmMcdlYXnSkVil6LsUrycgM5zIp4LWt9Qpfs_NJAmQ4=w48-h48-c-k-nd",
+        "alt": ":_sorehasou:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1239ZF_LqxCT2okE-WkFj965QI0l050gFmMcdlYXnSkVil6LsUrycgM5zIp4LWt9Qpfs_NJAmQ4=w48-h48-c-k-nd",
+        "alt": ":_sorehasou:"
+      }
+    ]
   },
   {
     "a": "@トト木乃_ネットリ悪魔崇拝",
     "t": 1795275662,
     "m": ":_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 660
+    "o": 660,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
     "t": 1795275662,
     "m": ":_zawa::_zawa::_zawa:",
     "k": "チャット",
-    "o": 660
+    "o": 660,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@Sorachica",
     "t": 1795275667,
     "m": ":_zawa::_zawa::_zawa:",
     "k": "チャット",
-    "o": 665
+    "o": 665,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@聖なる聖地入場無料",
@@ -1257,7 +1906,18 @@
     "t": 1795275671,
     "m": "配信画面にねw:_sorehasou:",
     "k": "チャット",
-    "o": 668
+    "o": 668,
+    "p": [
+      {
+        "type": "text",
+        "text": "配信画面にねw"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1239ZF_LqxCT2okE-WkFj965QI0l050gFmMcdlYXnSkVil6LsUrycgM5zIp4LWt9Qpfs_NJAmQ4=w48-h48-c-k-nd",
+        "alt": ":_sorehasou:"
+      }
+    ]
   },
   {
     "a": "@Neu-q4y",
@@ -1320,7 +1980,18 @@
     "t": 1795275712,
     "m": "ヤバい...アイコンまずいかも...:sushi:",
     "k": "チャット",
-    "o": 710
+    "o": 710,
+    "p": [
+      {
+        "type": "text",
+        "text": "ヤバい...アイコンまずいかも..."
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f363/72.png",
+        "alt": ":sushi:"
+      }
+    ]
   },
   {
     "a": "@じょに-mame",
@@ -1334,7 +2005,19 @@
     "t": 1795275727,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 725
+    "o": 725,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@ヴァのひと",
@@ -1362,14 +2045,43 @@
     "t": 1795275733,
     "m": ":_zawa::_zawa::_zawa:",
     "k": "チャット",
-    "o": 730
+    "o": 730,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@Sorachica",
     "t": 1795275735,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 732
+    "o": 732,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@魔王-大怪盗なスライム",
@@ -1390,21 +2102,62 @@
     "t": 1795275742,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 740
+    "o": 740,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@あっトン",
     "t": 1795275746,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 743
+    "o": 743,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@聖なる聖地入場無料",
     "t": 1795275748,
     "m": ":_zawa::_zawa::_zawa:",
     "k": "チャット",
-    "o": 745
+    "o": 745,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
@@ -1439,7 +2192,14 @@
     "t": 1795275757,
     "m": ":frowning_face_with_open_mouth:",
     "k": "チャット",
-    "o": 754
+    "o": 754,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f626/72.png",
+        "alt": ":frowning_face_with_open_mouth:"
+      }
+    ]
   },
   {
     "a": "@ヴァのひと",
@@ -1516,7 +2276,18 @@
     "t": 1795275809,
     "m": "タイムアウトのご褒美ありがとうございました:smiling_face_with_hearts:",
     "k": "チャット",
-    "o": 806
+    "o": 806,
+    "p": [
+      {
+        "type": "text",
+        "text": "タイムアウトのご褒美ありがとうございました"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f970/72.png",
+        "alt": ":smiling_face_with_hearts:"
+      }
+    ]
   },
   {
     "a": "@聖なる聖地入場無料",
@@ -1719,7 +2490,14 @@
     "t": 1795275902,
     "m": ":_Nice:",
     "k": "チャット",
-    "o": 900
+    "o": 900,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      }
+    ]
   },
   {
     "a": "@あっトン",
@@ -1740,14 +2518,33 @@
     "t": 1795275905,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 903
+    "o": 903,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Sorachica",
     "t": 1795275906,
     "m": ":_Nice::_Nice:",
     "k": "チャット",
-    "o": 904
+    "o": 904,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      }
+    ]
   },
   {
     "a": "@Neu-q4y",
@@ -1768,14 +2565,48 @@
     "t": 1795275913,
     "m": ":_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 910
+    "o": 910,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
     "t": 1795275913,
     "m": ":_Nice::_Nice::_Nice:",
     "k": "チャット",
-    "o": 911
+    "o": 911,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      }
+    ]
   },
   {
     "a": "@養殖うに",
@@ -1852,7 +2683,18 @@
     "t": 1795275955,
     "m": "みんな個性あって:_Nice:",
     "k": "チャット",
-    "o": 953
+    "o": 953,
+    "p": [
+      {
+        "type": "text",
+        "text": "みんな個性あって"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      }
+    ]
   },
   {
     "a": "@yumoyumorin",
@@ -1950,7 +2792,19 @@
     "t": 1795276056,
     "m": ":cat-orange-whistling::cat-orange-whistling:",
     "k": "チャット",
-    "o": 1054
+    "o": 1054,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0ocqEmuhrKCK87_J21lBkvjW70wRGC32-Buwk6TP4352CgcNjL6ug8zcsel6JiPbE58xhq5g=w48-h48-c-k-nd",
+        "alt": ":cat-orange-whistling:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0ocqEmuhrKCK87_J21lBkvjW70wRGC32-Buwk6TP4352CgcNjL6ug8zcsel6JiPbE58xhq5g=w48-h48-c-k-nd",
+        "alt": ":cat-orange-whistling:"
+      }
+    ]
   },
   {
     "a": "@魔王-大怪盗なスライム",
@@ -1964,14 +2818,33 @@
     "t": 1795276063,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 1060
+    "o": 1060,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
     "t": 1795276063,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 1060
+    "o": 1060,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@そ茶_ネットリ悪魔崇拝",
@@ -2055,7 +2928,18 @@
     "t": 1795276134,
     "m": "セミナー:double_exclamation_mark:",
     "k": "チャット",
-    "o": 1131
+    "o": 1131,
+    "p": [
+      {
+        "type": "text",
+        "text": "セミナー"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/203c/72.png",
+        "alt": ":double_exclamation_mark:"
+      }
+    ]
   },
   {
     "a": "@魔王-大怪盗なスライム",
@@ -2223,7 +3107,29 @@
     "t": 1795276227,
     "m": ":_nakinaki::_nakinaki::_nakinaki::_nakinaki:",
     "k": "チャット",
-    "o": 1225
+    "o": 1225,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      }
+    ]
   },
   {
     "a": "@聖なる聖地入場無料",
@@ -2244,7 +3150,24 @@
     "t": 1795276234,
     "m": ":_nakinaki::_nakinaki::_nakinaki:",
     "k": "チャット",
-    "o": 1232
+    "o": 1232,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      }
+    ]
   },
   {
     "a": "@チペタリウス.救世のカルマ",
@@ -2258,7 +3181,19 @@
     "t": 1795276239,
     "m": ":_nakinaki::_nakinaki:",
     "k": "チャット",
-    "o": 1237
+    "o": 1237,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      }
+    ]
   },
   {
     "a": "@右ちゃん-migichan",
@@ -2461,7 +3396,18 @@
     "t": 1795276359,
     "m": "オタクが集合しても気持ち悪いの？:smiling_face_with_tear:",
     "k": "チャット",
-    "o": 1356
+    "o": 1356,
+    "p": [
+      {
+        "type": "text",
+        "text": "オタクが集合しても気持ち悪いの？"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f972/72.png",
+        "alt": ":smiling_face_with_tear:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
@@ -2552,7 +3498,18 @@
     "t": 1795276447,
     "m": "行こー！温泉旅行がいいかな:exclamation_question_mark:",
     "k": "チャット",
-    "o": 1444
+    "o": 1444,
+    "p": [
+      {
+        "type": "text",
+        "text": "行こー！温泉旅行がいいかな"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2049/72.png",
+        "alt": ":exclamation_question_mark:"
+      }
+    ]
   },
   {
     "a": "@あっトン",
@@ -2685,7 +3642,18 @@
     "t": 1795276487,
     "m": "ガキやんは:_kusa:",
     "k": "チャット",
-    "o": 1484
+    "o": 1484,
+    "p": [
+      {
+        "type": "text",
+        "text": "ガキやんは"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@チペタリウス.救世のカルマ",
@@ -2881,14 +3849,28 @@
     "t": 1795276591,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 1588
+    "o": 1588,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@あすてるA",
     "t": 1795276591,
     "m": ":hand-orange-covering-eyes:",
     "k": "チャット",
-    "o": 1588
+    "o": 1588,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/y8ppa6GcJoRUdw7GwmjDmTAnSkeIkUptZMVQuFmFaTlF_CVIL7YP7hH7hd0TJbd8p9w67IM=w48-h48-c-k-nd",
+        "alt": ":hand-orange-covering-eyes:"
+      }
+    ]
   },
   {
     "a": "@あっトン",
@@ -2937,7 +3919,24 @@
     "t": 1795276602,
     "m": ":_taiki::_taiki::_taiki:",
     "k": "チャット",
-    "o": 1600
+    "o": 1600,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/IXLaXzfjvFRhanIXqkN-36G3nWpTDhYahKt0Vxoz6pgqulyzcbg35eKzPwSo7FJpLFjpQa38=w48-h48-c-k-nd",
+        "alt": ":_taiki:"
+      }
+    ]
   },
   {
     "a": "@Sorachica",
@@ -3210,7 +4209,14 @@
     "t": 1795276773,
     "m": ":_sorehasou:",
     "k": "チャット",
-    "o": 1771
+    "o": 1771,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1239ZF_LqxCT2okE-WkFj965QI0l050gFmMcdlYXnSkVil6LsUrycgM5zIp4LWt9Qpfs_NJAmQ4=w48-h48-c-k-nd",
+        "alt": ":_sorehasou:"
+      }
+    ]
   },
   {
     "a": "@聖なる聖地入場無料",
@@ -3245,7 +4251,26 @@
     "t": 1795276785,
     "m": "ワシはふわむちゃんが登録者4桁の時から見てたんじゃ:double_exclamation_mark:",
     "k": "チャット",
-    "o": 1783
+    "o": 1783,
+    "p": [
+      {
+        "type": "text",
+        "text": "ワシはふわむちゃんが登録者"
+      },
+      {
+        "type": "text",
+        "text": "4"
+      },
+      {
+        "type": "text",
+        "text": "桁の時から見てたんじゃ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/203c/72.png",
+        "alt": ":double_exclamation_mark:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -3336,7 +4361,14 @@
     "t": 1795276872,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 1869
+    "o": 1869,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
@@ -3357,7 +4389,14 @@
     "t": 1795276875,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 1872
+    "o": 1872,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@聖アルミホイル宣教師chamo",
@@ -3392,7 +4431,24 @@
     "t": 1795276886,
     "m": ":_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 1884
+    "o": 1884,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@あっトン",
@@ -3413,7 +4469,14 @@
     "t": 1795276890,
     "m": ":smiling_face_with_tear:",
     "k": "チャット",
-    "o": 1888
+    "o": 1888,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f972/72.png",
+        "alt": ":smiling_face_with_tear:"
+      }
+    ]
   },
   {
     "a": "@魔王-大怪盗なスライム",
@@ -3462,7 +4525,14 @@
     "t": 1795276931,
     "m": ":_gaaan:",
     "k": "チャット",
-    "o": 1928
+    "o": 1928,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      }
+    ]
   },
   {
     "a": "@そ茶_ネットリ悪魔崇拝",
@@ -3490,7 +4560,14 @@
     "t": 1795276936,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 1934
+    "o": 1934,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@プレア-Purea",
@@ -3616,7 +4693,23 @@
     "t": 1795277020,
     "m": "ふわむチャン、オジサンとっても眠くなってきちゃったナ:grinning_face_with_sweat::zzz:",
     "k": "チャット",
-    "o": 2018
+    "o": 2018,
+    "p": [
+      {
+        "type": "text",
+        "text": "ふわむチャン、オジサンとっても眠くなってきちゃったナ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f605/72.png",
+        "alt": ":grinning_face_with_sweat:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f4a4/72.png",
+        "alt": ":zzz:"
+      }
+    ]
   },
   {
     "a": "@かみん0222",
@@ -3833,7 +4926,19 @@
     "t": 1795277172,
     "m": ":_nakinaki::_nakinaki:",
     "k": "チャット",
-    "o": 2170
+    "o": 2170,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      }
+    ]
   },
   {
     "a": "@ももも_聖なる信者",
@@ -3959,7 +5064,24 @@
     "t": 1795277301,
     "m": ":red_question_mark::red_question_mark::red_question_mark:",
     "k": "チャット",
-    "o": 2298
+    "o": 2298,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2753/72.png",
+        "alt": ":red_question_mark:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2753/72.png",
+        "alt": ":red_question_mark:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2753/72.png",
+        "alt": ":red_question_mark:"
+      }
+    ]
   },
   {
     "a": "@Sorachica",
@@ -4036,7 +5158,18 @@
     "t": 1795277353,
     "m": "彼氏寝たのね:unicorn:",
     "k": "チャット",
-    "o": 2351
+    "o": 2351,
+    "p": [
+      {
+        "type": "text",
+        "text": "彼氏寝たのね"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f984/72.png",
+        "alt": ":unicorn:"
+      }
+    ]
   },
   {
     "a": "@プレア-Purea",
@@ -4064,7 +5197,18 @@
     "t": 1795277363,
     "m": "彼氏寝たかな:red_question_mark:",
     "k": "チャット",
-    "o": 2361
+    "o": 2361,
+    "p": [
+      {
+        "type": "text",
+        "text": "彼氏寝たかな"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2753/72.png",
+        "alt": ":red_question_mark:"
+      }
+    ]
   },
   {
     "a": "@もとひと-d5m",
@@ -4127,7 +5271,14 @@
     "t": 1795277404,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 2402
+    "o": 2402,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
@@ -4148,7 +5299,14 @@
     "t": 1795277411,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 2409
+    "o": 2409,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -4190,7 +5348,14 @@
     "t": 1795277453,
     "m": ":_kurui:",
     "k": "チャット",
-    "o": 2451
+    "o": 2451,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/EZMkH_gxXW2JDHT_ZyHmz9x8uPPOEgcxRVIXVXIuvjt6aYloLsWhXfJLE3YRM7XJDGC2bmMX188=w48-h48-c-k-nd",
+        "alt": ":_kurui:"
+      }
+    ]
   },
   {
     "a": "@ふっくー-tA",
@@ -4218,7 +5383,24 @@
     "t": 1795277470,
     "m": ":_noukinkun::_noukinkun::_noukinkun:",
     "k": "チャット",
-    "o": 2467
+    "o": 2467,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/O-1-7qyuPzHRlEzGz9naUCYyYp0kWfORp22D8La1BGBbv0woFlOihwpL2_c30GXb8bh-GxEhUA=w48-h48-c-k-nd",
+        "alt": ":_noukinkun:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/O-1-7qyuPzHRlEzGz9naUCYyYp0kWfORp22D8La1BGBbv0woFlOihwpL2_c30GXb8bh-GxEhUA=w48-h48-c-k-nd",
+        "alt": ":_noukinkun:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/O-1-7qyuPzHRlEzGz9naUCYyYp0kWfORp22D8La1BGBbv0woFlOihwpL2_c30GXb8bh-GxEhUA=w48-h48-c-k-nd",
+        "alt": ":_noukinkun:"
+      }
+    ]
   },
   {
     "a": "@聖なる聖地入場無料",
@@ -4253,7 +5435,14 @@
     "t": 1795277503,
     "m": ":_niko:",
     "k": "チャット",
-    "o": 2501
+    "o": 2501,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Dfnlg0_LxPxmSD61BcxnExQdw6nHA3hoBmWqIJYZf7naWQKQDzUETUI5CC4EXuGO54--HwA-qQ=w48-h48-c-k-nd",
+        "alt": ":_niko:"
+      }
+    ]
   },
   {
     "a": "@聖なる聖地入場無料",
@@ -4274,7 +5463,18 @@
     "t": 1795277511,
     "m": "解像度:_niko:",
     "k": "チャット",
-    "o": 2509
+    "o": 2509,
+    "p": [
+      {
+        "type": "text",
+        "text": "解像度"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Dfnlg0_LxPxmSD61BcxnExQdw6nHA3hoBmWqIJYZf7naWQKQDzUETUI5CC4EXuGO54--HwA-qQ=w48-h48-c-k-nd",
+        "alt": ":_niko:"
+      }
+    ]
   },
   {
     "a": "@サムライソウル_ネットリシナリオ",
@@ -4827,7 +6027,18 @@
     "t": 1795277885,
     "m": "！:grimacing_face:",
     "k": "チャット",
-    "o": 2883
+    "o": 2883,
+    "p": [
+      {
+        "type": "text",
+        "text": "！"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f62c/72.png",
+        "alt": ":grimacing_face:"
+      }
+    ]
   },
   {
     "a": "@サムライソウル_ネットリシナリオ",
@@ -4855,7 +6066,28 @@
     "t": 1795277903,
     "m": "いいでしょ:_niko::_niko::_niko:",
     "k": "チャット",
-    "o": 2901
+    "o": 2901,
+    "p": [
+      {
+        "type": "text",
+        "text": "いいでしょ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Dfnlg0_LxPxmSD61BcxnExQdw6nHA3hoBmWqIJYZf7naWQKQDzUETUI5CC4EXuGO54--HwA-qQ=w48-h48-c-k-nd",
+        "alt": ":_niko:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Dfnlg0_LxPxmSD61BcxnExQdw6nHA3hoBmWqIJYZf7naWQKQDzUETUI5CC4EXuGO54--HwA-qQ=w48-h48-c-k-nd",
+        "alt": ":_niko:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Dfnlg0_LxPxmSD61BcxnExQdw6nHA3hoBmWqIJYZf7naWQKQDzUETUI5CC4EXuGO54--HwA-qQ=w48-h48-c-k-nd",
+        "alt": ":_niko:"
+      }
+    ]
   },
   {
     "a": "@プレア-Purea",
@@ -5114,7 +6346,22 @@
     "t": 1795278058,
     "m": "背徳…ッ:double_exclamation_mark:こんふぁ〜む",
     "k": "チャット",
-    "o": 3055
+    "o": 3055,
+    "p": [
+      {
+        "type": "text",
+        "text": "背徳…ッ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/203c/72.png",
+        "alt": ":double_exclamation_mark:"
+      },
+      {
+        "type": "text",
+        "text": "こんふぁ〜む"
+      }
+    ]
   },
   {
     "a": "@みよしよし",
@@ -5191,7 +6438,18 @@
     "t": 1795278132,
     "m": "一人でラーメン屋さんはいれるの:_hatena:",
     "k": "チャット",
-    "o": 3129
+    "o": 3129,
+    "p": [
+      {
+        "type": "text",
+        "text": "一人でラーメン屋さんはいれるの"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      }
+    ]
   },
   {
     "a": "@ももも_聖なる信者",
@@ -5380,7 +6638,14 @@
     "t": 1795278277,
     "m": ":pouting_face:",
     "k": "チャット",
-    "o": 3275
+    "o": 3275,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f621/72.png",
+        "alt": ":pouting_face:"
+      }
+    ]
   },
   {
     "a": "@ろっくうぇる-ki-アッサリ世紀末",
@@ -5450,7 +6715,19 @@
     "t": 1795278308,
     "m": ":_tensai::_tensai:",
     "k": "チャット",
-    "o": 3305
+    "o": 3305,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Q-xqTiJu-a7c8UAW1lMZ-RW80MF4TlvQVqpYbEdlj7lnWffWNfuIaxDBdfDgH972HjzJRJCCGg=w48-h48-c-k-nd",
+        "alt": ":_tensai:"
+      }
+    ]
   },
   {
     "a": "@養殖うに",
@@ -5527,7 +6804,26 @@
     "t": 1795278375,
     "m": "マイサーカス団子あるんで大丈夫です:raised_hand:at しゃぶ葉",
     "k": "チャット",
-    "o": 3373
+    "o": 3373,
+    "p": [
+      {
+        "type": "text",
+        "text": "マイサーカス団子あるんで大丈夫です"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/270b/72.png",
+        "alt": ":raised_hand:"
+      },
+      {
+        "type": "text",
+        "text": "at "
+      },
+      {
+        "type": "text",
+        "text": "しゃぶ葉"
+      }
+    ]
   },
   {
     "a": "@みよしよし",
@@ -5625,7 +6921,14 @@
     "t": 1795278444,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 3441
+    "o": 3441,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@たるは_taruha",
@@ -5653,7 +6956,14 @@
     "t": 1795278450,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 3448
+    "o": 3448,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@chaos_2_",
@@ -5681,7 +6991,14 @@
     "t": 1795278466,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 3464
+    "o": 3464,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Neu-q4y",
@@ -5716,7 +7033,14 @@
     "t": 1795278509,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 3507
+    "o": 3507,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@聖なる聖地入場無料",
@@ -5744,7 +7068,24 @@
     "t": 1795278522,
     "m": ":_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 3520
+    "o": 3520,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ほむん-cls",
@@ -5758,14 +7099,33 @@
     "t": 1795278529,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 3526
+    "o": 3526,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Sorachica",
     "t": 1795278532,
     "m": ":_kusa::_kusa:",
     "k": "チャット",
-    "o": 3530
+    "o": 3530,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@hklw_隠蔽された波動",
@@ -5800,7 +7160,14 @@
     "t": 1795278553,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 3551
+    "o": 3551,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Lico__Rice",
@@ -5828,7 +7195,24 @@
     "t": 1795278567,
     "m": ":_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 3565
+    "o": 3565,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ももも_聖なる信者",
@@ -5863,7 +7247,24 @@
     "t": 1795278617,
     "m": ":_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 3615
+    "o": 3615,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@プレア-Purea",
@@ -6178,7 +7579,18 @@
     "t": 1795278844,
     "m": "女だから:_kusa:",
     "k": "チャット",
-    "o": 3842
+    "o": 3842,
+    "p": [
+      {
+        "type": "text",
+        "text": "女だから"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@プレア-Purea",
@@ -6346,28 +7758,70 @@
     "t": 1795278922,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 3920
+    "o": 3920,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Sorachica",
     "t": 1795278926,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 3924
+    "o": 3924,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@サムライソウル_ネットリシナリオ",
     "t": 1795278927,
     "m": "そこまで言ってくれてなきゃね安心安心:smiling_face_with_smiling_eyes:",
     "k": "チャット",
-    "o": 3925
+    "o": 3925,
+    "p": [
+      {
+        "type": "text",
+        "text": "そこまで言ってくれてなきゃね安心安心"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f60a/72.png",
+        "alt": ":smiling_face_with_smiling_eyes:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
     "t": 1795278928,
     "m": ":_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 3925
+    "o": 3925,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ほむん-cls",
@@ -6395,7 +7849,22 @@
     "t": 1795278948,
     "m": "友達にリアルで:_kusa:って使ってたんですよね",
     "k": "チャット",
-    "o": 3945
+    "o": 3945,
+    "p": [
+      {
+        "type": "text",
+        "text": "友達にリアルで"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "text",
+        "text": "って使ってたんですよね"
+      }
+    ]
   },
   {
     "a": "@みよしよし",
@@ -6507,7 +7976,18 @@
     "t": 1795279032,
     "m": "キモい女の子走りだったら:frog:",
     "k": "チャット",
-    "o": 4029
+    "o": 4029,
+    "p": [
+      {
+        "type": "text",
+        "text": "キモい女の子走りだったら"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f438/72.png",
+        "alt": ":frog:"
+      }
+    ]
   },
   {
     "a": "@チペタリウス.救世のカルマ",
@@ -6577,7 +8057,18 @@
     "t": 1795279101,
     "m": "ダチョウ倶楽部わかりやすすぎて:_kusa:",
     "k": "チャット",
-    "o": 4099
+    "o": 4099,
+    "p": [
+      {
+        "type": "text",
+        "text": "ダチョウ倶楽部わかりやすすぎて"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
@@ -6605,7 +8096,18 @@
     "t": 1795279110,
     "m": "片想いがいい的な:_hatena:",
     "k": "チャット",
-    "o": 4108
+    "o": 4108,
+    "p": [
+      {
+        "type": "text",
+        "text": "片想いがいい的な"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      }
+    ]
   },
   {
     "a": "@右ちゃん-migichan",
@@ -6654,7 +8156,14 @@
     "t": 1795279153,
     "m": ":_sorehasou:",
     "k": "チャット",
-    "o": 4151
+    "o": 4151,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1239ZF_LqxCT2okE-WkFj965QI0l050gFmMcdlYXnSkVil6LsUrycgM5zIp4LWt9Qpfs_NJAmQ4=w48-h48-c-k-nd",
+        "alt": ":_sorehasou:"
+      }
+    ]
   },
   {
     "a": "@プレア-Purea",
@@ -6913,21 +8422,52 @@
     "t": 1795279429,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 4427
+    "o": 4427,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@むーたソ-75",
     "t": 1795279433,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 4431
+    "o": 4431,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
     "t": 1795279434,
     "m": ":_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 4431
+    "o": 4431,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ぅぃI",
@@ -7130,7 +8670,18 @@
     "t": 1795279650,
     "m": "女子校の先生になってハーレム築くんや:double_exclamation_mark:",
     "k": "チャット",
-    "o": 4647
+    "o": 4647,
+    "p": [
+      {
+        "type": "text",
+        "text": "女子校の先生になってハーレム築くんや"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/203c/72.png",
+        "alt": ":double_exclamation_mark:"
+      }
+    ]
   },
   {
     "a": "@聖なる聖地入場無料",
@@ -7522,7 +9073,18 @@
     "t": 1795280100,
     "m": "ふわむちゃんはアイドルだから相手にしませんよ:woman_bowing:",
     "k": "チャット",
-    "o": 5098
+    "o": 5098,
+    "p": [
+      {
+        "type": "text",
+        "text": "ふわむちゃんはアイドルだから相手にしませんよ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f647_200d_2640/72.png",
+        "alt": ":woman_bowing:"
+      }
+    ]
   },
   {
     "a": "@KTTMmoto_くま",
@@ -7543,7 +9105,18 @@
     "t": 1795280124,
     "m": "塾講師してた時は中学生に遊ばれてました:_nakinaki:",
     "k": "チャット",
-    "o": 5122
+    "o": 5122,
+    "p": [
+      {
+        "type": "text",
+        "text": "塾講師してた時は中学生に遊ばれてました"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -7599,7 +9172,14 @@
     "t": 1795280178,
     "m": ":fire:",
     "k": "チャット",
-    "o": 5176
+    "o": 5176,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f525/72.png",
+        "alt": ":fire:"
+      }
+    ]
   },
   {
     "a": "@KTTMmoto_くま",
@@ -7648,7 +9228,24 @@
     "t": 1795280231,
     "m": ":_hatena::_hatena::_hatena:",
     "k": "チャット",
-    "o": 5229
+    "o": 5229,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      }
+    ]
   },
   {
     "a": "@Neu-q4y",
@@ -7795,7 +9392,27 @@
     "t": 1795280427,
     "m": ":watch: 午前 2:00 を お知らせします:megaphone: ",
     "k": "チャット",
-    "o": 5424
+    "o": 5424,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/231a/72.png",
+        "alt": ":watch:"
+      },
+      {
+        "type": "text",
+        "text": " 午前 2:00 を お知らせします"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f4e3/72.png",
+        "alt": ":megaphone:"
+      },
+      {
+        "type": "text",
+        "text": " "
+      }
+    ]
   },
   {
     "a": "@takuma7775",
@@ -7809,7 +9426,18 @@
     "t": 1795280433,
     "m": "なんか:_kusa:",
     "k": "チャット",
-    "o": 5430
+    "o": 5430,
+    "p": [
+      {
+        "type": "text",
+        "text": "なんか"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -7935,7 +9563,19 @@
     "t": 1795280520,
     "m": ":_gaaan::_gaaan:",
     "k": "チャット",
-    "o": 5518
+    "o": 5518,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      }
+    ]
   },
   {
     "a": "@KTTMmoto_くま",
@@ -8026,7 +9666,14 @@
     "t": 1795280606,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 5603
+    "o": 5603,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@KTTMmoto_くま",
@@ -8089,7 +9736,18 @@
     "t": 1795280641,
     "m": "ニワトリ使えるよ:chicken:",
     "k": "チャット",
-    "o": 5638
+    "o": 5638,
+    "p": [
+      {
+        "type": "text",
+        "text": "ニワトリ使えるよ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f414/72.png",
+        "alt": ":chicken:"
+      }
+    ]
   },
   {
     "a": "@ぷんチャピぱん",
@@ -8201,7 +9859,14 @@
     "t": 1795280727,
     "m": ":_zawa:",
     "k": "チャット",
-    "o": 5724
+    "o": 5724,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@rabbit4011",
@@ -8222,7 +9887,19 @@
     "t": 1795280737,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 5735
+    "o": 5735,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@延井",
@@ -8236,7 +9913,19 @@
     "t": 1795280738,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 5736
+    "o": 5736,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -8257,7 +9946,19 @@
     "t": 1795280740,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 5737
+    "o": 5737,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@ゆーれく",
@@ -8278,7 +9979,39 @@
     "t": 1795280751,
     "m": ":tumbler_glass::tumbler_glass::tumbler_glass::clinking_beer_mugs::clinking_beer_mugs::clinking_beer_mugs:",
     "k": "チャット",
-    "o": 5749
+    "o": 5749,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f943/72.png",
+        "alt": ":tumbler_glass:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f943/72.png",
+        "alt": ":tumbler_glass:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f943/72.png",
+        "alt": ":tumbler_glass:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37b/72.png",
+        "alt": ":clinking_beer_mugs:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37b/72.png",
+        "alt": ":clinking_beer_mugs:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37b/72.png",
+        "alt": ":clinking_beer_mugs:"
+      }
+    ]
   },
   {
     "a": "@養殖うに",
@@ -8292,7 +10025,14 @@
     "t": 1795280765,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 5762
+    "o": 5762,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@限界ちゃん-w4t",
@@ -8306,14 +10046,33 @@
     "t": 1795280769,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 5766
+    "o": 5766,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@takuma7775",
     "t": 1795280770,
     "m": ":_kusa::_kusa:",
     "k": "チャット",
-    "o": 5767
+    "o": 5767,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@右ちゃん-migichan",
@@ -8327,28 +10086,56 @@
     "t": 1795280775,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 5772
+    "o": 5772,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Sorachica",
     "t": 1795280777,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 5774
+    "o": 5774,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
     "t": 1795280784,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 5781
+    "o": 5781,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@むーたソ-75",
     "t": 1795280785,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 5783
+    "o": 5783,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@doudemoiinikki",
@@ -8439,7 +10226,23 @@
     "t": 1795280847,
     "m": "指輪…エンゲージリング…:_zawa::_zawa:",
     "k": "チャット",
-    "o": 5845
+    "o": 5845,
+    "p": [
+      {
+        "type": "text",
+        "text": "指輪…エンゲージリング…"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@takuma7775",
@@ -8502,7 +10305,18 @@
     "t": 1795280865,
     "m": ":goat:？",
     "k": "チャット",
-    "o": 5863
+    "o": 5863,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f410/72.png",
+        "alt": ":goat:"
+      },
+      {
+        "type": "text",
+        "text": "？"
+      }
+    ]
   },
   {
     "a": "@ググール太朗",
@@ -8733,7 +10547,18 @@
     "t": 1795280987,
     "m": "陰キャは学童で読書と宿題やぞ:thumbs_up:",
     "k": "チャット",
-    "o": 5985
+    "o": 5985,
+    "p": [
+      {
+        "type": "text",
+        "text": "陰キャは学童で読書と宿題やぞ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44d/72.png",
+        "alt": ":thumbs_up:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -8831,7 +10656,14 @@
     "t": 1795281074,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 6071
+    "o": 6071,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@りりちよ-LillyChiyo",
@@ -8859,7 +10691,18 @@
     "t": 1795281093,
     "m": "勝手にカップルにされたご感想は:microphone:",
     "k": "チャット",
-    "o": 6091
+    "o": 6091,
+    "p": [
+      {
+        "type": "text",
+        "text": "勝手にカップルにされたご感想は"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f3a4/72.png",
+        "alt": ":microphone:"
+      }
+    ]
   },
   {
     "a": "@KTTMmoto_くま",
@@ -8873,7 +10716,14 @@
     "t": 1795281101,
     "m": ":_niko:",
     "k": "チャット",
-    "o": 6098
+    "o": 6098,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Dfnlg0_LxPxmSD61BcxnExQdw6nHA3hoBmWqIJYZf7naWQKQDzUETUI5CC4EXuGO54--HwA-qQ=w48-h48-c-k-nd",
+        "alt": ":_niko:"
+      }
+    ]
   },
   {
     "a": "@みよしよし",
@@ -8936,7 +10786,14 @@
     "t": 1795281117,
     "m": ":_niko:",
     "k": "チャット",
-    "o": 6114
+    "o": 6114,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/Dfnlg0_LxPxmSD61BcxnExQdw6nHA3hoBmWqIJYZf7naWQKQDzUETUI5CC4EXuGO54--HwA-qQ=w48-h48-c-k-nd",
+        "alt": ":_niko:"
+      }
+    ]
   },
   {
     "a": "@右ちゃん-migichan",
@@ -8957,7 +10814,14 @@
     "t": 1795281123,
     "m": ":_sinoyokan:",
     "k": "チャット",
-    "o": 6120
+    "o": 6120,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/BSTnoG4wV5NI-sauip3H7JM6HaJkvZREEASVKVuxdDi0iWLYVWDOF5td-6CQgX16DCjic8gOkA=w48-h48-c-k-nd",
+        "alt": ":_sinoyokan:"
+      }
+    ]
   },
   {
     "a": "@みよしよし",
@@ -8978,7 +10842,14 @@
     "t": 1795281131,
     "m": ":_nakinaki:",
     "k": "チャット",
-    "o": 6128
+    "o": 6128,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      }
+    ]
   },
   {
     "a": "@ろっくうぇる-ki-アッサリ世紀末",
@@ -9013,7 +10884,14 @@
     "t": 1795281143,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 6140
+    "o": 6140,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@延井",
@@ -9377,7 +11255,14 @@
     "t": 1795281373,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 6371
+    "o": 6371,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@KTTMmoto_くま",
@@ -9391,7 +11276,19 @@
     "t": 1795281377,
     "m": ":_doku::white_question_mark:",
     "k": "チャット",
-    "o": 6374
+    "o": 6374,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/PV_tptOIke-SwAyF9EyuVmXFCSeVChMSdAox8V5PRE4GR1OiNR2lGas4UBcdxIy7dEEzv2D9IQ=w48-h48-c-k-nd",
+        "alt": ":_doku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2754/72.png",
+        "alt": ":white_question_mark:"
+      }
+    ]
   },
   {
     "a": "@Neu-q4y",
@@ -9419,7 +11316,24 @@
     "t": 1795281387,
     "m": ":_doku::_doku::_doku:",
     "k": "チャット",
-    "o": 6385
+    "o": 6385,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/PV_tptOIke-SwAyF9EyuVmXFCSeVChMSdAox8V5PRE4GR1OiNR2lGas4UBcdxIy7dEEzv2D9IQ=w48-h48-c-k-nd",
+        "alt": ":_doku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/PV_tptOIke-SwAyF9EyuVmXFCSeVChMSdAox8V5PRE4GR1OiNR2lGas4UBcdxIy7dEEzv2D9IQ=w48-h48-c-k-nd",
+        "alt": ":_doku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/PV_tptOIke-SwAyF9EyuVmXFCSeVChMSdAox8V5PRE4GR1OiNR2lGas4UBcdxIy7dEEzv2D9IQ=w48-h48-c-k-nd",
+        "alt": ":_doku:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
@@ -9447,7 +11361,18 @@
     "t": 1795281404,
     "m": "え...:_hatena:",
     "k": "チャット",
-    "o": 6402
+    "o": 6402,
+    "p": [
+      {
+        "type": "text",
+        "text": "え..."
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      }
+    ]
   },
   {
     "a": "@養殖うに",
@@ -9531,7 +11456,18 @@
     "t": 1795281479,
     "m": ":_doku:摂取したいから見てるところはあります",
     "k": "チャット",
-    "o": 6476
+    "o": 6476,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/PV_tptOIke-SwAyF9EyuVmXFCSeVChMSdAox8V5PRE4GR1OiNR2lGas4UBcdxIy7dEEzv2D9IQ=w48-h48-c-k-nd",
+        "alt": ":_doku:"
+      },
+      {
+        "type": "text",
+        "text": "摂取したいから見てるところはあります"
+      }
+    ]
   },
   {
     "a": "@限界ちゃん-w4t",
@@ -9594,7 +11530,14 @@
     "t": 1795281536,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 6534
+    "o": 6534,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ayutium",
@@ -9811,14 +11754,32 @@
     "t": 1795281727,
     "m": "ガチエステとして使うの:_kusa:",
     "k": "チャット",
-    "o": 6725
+    "o": 6725,
+    "p": [
+      {
+        "type": "text",
+        "text": "ガチエステとして使うの"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
     "t": 1795281733,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 6730
+    "o": 6730,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@norinoriHA-w6k",
@@ -9902,7 +11863,14 @@
     "t": 1795281771,
     "m": ":_kurui:",
     "k": "チャット",
-    "o": 6769
+    "o": 6769,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/EZMkH_gxXW2JDHT_ZyHmz9x8uPPOEgcxRVIXVXIuvjt6aYloLsWhXfJLE3YRM7XJDGC2bmMX188=w48-h48-c-k-nd",
+        "alt": ":_kurui:"
+      }
+    ]
   },
   {
     "a": "@延井",
@@ -9916,7 +11884,19 @@
     "t": 1795281772,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 6770
+    "o": 6770,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@サムライソウル_ネットリシナリオ",
@@ -9944,7 +11924,22 @@
     "t": 1795281787,
     "m": "fu cha:double_exclamation_mark: サランヘヨ",
     "k": "チャット",
-    "o": 6784
+    "o": 6784,
+    "p": [
+      {
+        "type": "text",
+        "text": "fu cha"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/203c/72.png",
+        "alt": ":double_exclamation_mark:"
+      },
+      {
+        "type": "text",
+        "text": " サランヘヨ"
+      }
+    ]
   },
   {
     "a": "@Neu-q4y",
@@ -10056,7 +12051,14 @@
     "t": 1795281890,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 6888
+    "o": 6888,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ヨカナa.k.a.内気侍",
@@ -10070,14 +12072,33 @@
     "t": 1795281893,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 6890
+    "o": 6890,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
     "t": 1795281893,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 6891
+    "o": 6891,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@ほむん-cls",
@@ -10091,7 +12112,14 @@
     "t": 1795281894,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 6892
+    "o": 6892,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -10105,7 +12133,14 @@
     "t": 1795281902,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 6900
+    "o": 6900,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ろっくうぇる-ki-アッサリ世紀末",
@@ -10154,7 +12189,18 @@
     "t": 1795281920,
     "m": "健全！飲酒配信:double_exclamation_mark:",
     "k": "チャット",
-    "o": 6917
+    "o": 6917,
+    "p": [
+      {
+        "type": "text",
+        "text": "健全！飲酒配信"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/203c/72.png",
+        "alt": ":double_exclamation_mark:"
+      }
+    ]
   },
   {
     "a": "@右ちゃん-migichan",
@@ -10238,7 +12284,22 @@
     "t": 1795281966,
     "m": "言えば言うほど怪:_kusa:しい",
     "k": "チャット",
-    "o": 6963
+    "o": 6963,
+    "p": [
+      {
+        "type": "text",
+        "text": "言えば言うほど怪"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "text",
+        "text": "しい"
+      }
+    ]
   },
   {
     "a": "@養殖うに",
@@ -10399,7 +12460,19 @@
     "t": 1795282094,
     "m": ":_crazy::_crazy:",
     "k": "チャット",
-    "o": 7092
+    "o": 7092,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/WoAPXTS_49409MYY5rwIY_vG6y_DUv1v0I-BbbPzRcmFFRKRCopt5R-mQrdNEcclzIkI3GF3YTs=w48-h48-c-k-nd",
+        "alt": ":_crazy:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/WoAPXTS_49409MYY5rwIY_vG6y_DUv1v0I-BbbPzRcmFFRKRCopt5R-mQrdNEcclzIkI3GF3YTs=w48-h48-c-k-nd",
+        "alt": ":_crazy:"
+      }
+    ]
   },
   {
     "a": "@プレア-Purea",
@@ -10686,7 +12759,18 @@
     "t": 1795282351,
     "m": "oha mamá :smiling_face_with_hearts:",
     "k": "チャット",
-    "o": 7348
+    "o": 7348,
+    "p": [
+      {
+        "type": "text",
+        "text": "oha mamá "
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f970/72.png",
+        "alt": ":smiling_face_with_hearts:"
+      }
+    ]
   },
   {
     "a": "@みよしよし",
@@ -10728,14 +12812,41 @@
     "t": 1795282379,
     "m": "ふわむままぁ:loudly_crying_face:",
     "k": "チャット",
-    "o": 7377
+    "o": 7377,
+    "p": [
+      {
+        "type": "text",
+        "text": "ふわむままぁ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f62d/72.png",
+        "alt": ":loudly_crying_face:"
+      }
+    ]
   },
   {
     "a": "@azeroth162",
     "t": 1795282382,
     "m": "milk :baby_bottle::thinking_face:",
     "k": "チャット",
-    "o": 7379
+    "o": 7379,
+    "p": [
+      {
+        "type": "text",
+        "text": "milk "
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37c/72.png",
+        "alt": ":baby_bottle:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f914/72.png",
+        "alt": ":thinking_face:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -10749,14 +12860,37 @@
     "t": 1795282407,
     "m": "ふわむおねえちゃん:loudly_crying_face::loudly_crying_face:",
     "k": "チャット",
-    "o": 7405
+    "o": 7405,
+    "p": [
+      {
+        "type": "text",
+        "text": "ふわむおねえちゃん"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f62d/72.png",
+        "alt": ":loudly_crying_face:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f62d/72.png",
+        "alt": ":loudly_crying_face:"
+      }
+    ]
   },
   {
     "a": "@azeroth162",
     "t": 1795282409,
     "m": ":virtualhug:",
     "k": "チャット",
-    "o": 7407
+    "o": 7407,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      }
+    ]
   },
   {
     "a": "@KTTMmoto_くま",
@@ -10812,7 +12946,14 @@
     "t": 1795282437,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 7435
+    "o": 7435,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@KTTMmoto_くま",
@@ -10840,7 +12981,23 @@
     "t": 1795282442,
     "m": "onee chan :baby_bottle::yougotthis:",
     "k": "チャット",
-    "o": 7439
+    "o": 7439,
+    "p": [
+      {
+        "type": "text",
+        "text": "onee chan "
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37c/72.png",
+        "alt": ":baby_bottle:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/s3uOe4lUx3iPIt1h901SlMp_sKCTp3oOVj1JV8izBw_vDVLxFqk5dq-3NX-nK_gnUwVEXld3=w48-h48-c-k-nd",
+        "alt": ":yougotthis:"
+      }
+    ]
   },
   {
     "a": "@レバニラ-b8o",
@@ -10868,7 +13025,18 @@
     "t": 1795282452,
     "m": "バブりたいおじさんも可愛いかもよ…:_gaaan:",
     "k": "チャット",
-    "o": 7449
+    "o": 7449,
+    "p": [
+      {
+        "type": "text",
+        "text": "バブりたいおじさんも可愛いかもよ…"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      }
+    ]
   },
   {
     "a": "@プレア-Purea",
@@ -10910,7 +13078,23 @@
     "t": 1795282476,
     "m": "帰宅の舞 俺が可愛いロリかもしれないだろ:anger_symbol::double_exclamation_mark:",
     "k": "チャット",
-    "o": 7474
+    "o": 7474,
+    "p": [
+      {
+        "type": "text",
+        "text": "帰宅の舞 俺が可愛いロリかもしれないだろ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f4a2/72.png",
+        "alt": ":anger_symbol:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/203c/72.png",
+        "alt": ":double_exclamation_mark:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
@@ -10945,7 +13129,24 @@
     "t": 1795282494,
     "m": ":virtualhug::virtualhug::virtualhug:",
     "k": "チャット",
-    "o": 7492
+    "o": 7492,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -10980,7 +13181,18 @@
     "t": 1795282505,
     "m": "xでばぶってきたばかり...:pleading_face:",
     "k": "チャット",
-    "o": 7503
+    "o": 7503,
+    "p": [
+      {
+        "type": "text",
+        "text": "xでばぶってきたばかり..."
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f97a/72.png",
+        "alt": ":pleading_face:"
+      }
+    ]
   },
   {
     "a": "@ほむん-cls",
@@ -11029,7 +13241,33 @@
     "t": 1795282518,
     "m": "おぎゃあ:baby::baby::baby_bottle::baby_bottle:",
     "k": "チャット",
-    "o": 7516
+    "o": 7516,
+    "p": [
+      {
+        "type": "text",
+        "text": "おぎゃあ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f476/72.png",
+        "alt": ":baby:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f476/72.png",
+        "alt": ":baby:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37c/72.png",
+        "alt": ":baby_bottle:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37c/72.png",
+        "alt": ":baby_bottle:"
+      }
+    ]
   },
   {
     "a": "@ももも_聖なる信者",
@@ -11043,7 +13281,18 @@
     "t": 1795282523,
     "m": "だこちて:pouting_face:",
     "k": "チャット",
-    "o": 7520
+    "o": 7520,
+    "p": [
+      {
+        "type": "text",
+        "text": "だこちて"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f621/72.png",
+        "alt": ":pouting_face:"
+      }
+    ]
   },
   {
     "a": "@レバニラ-b8o",
@@ -11064,7 +13313,23 @@
     "t": 1795282537,
     "m": "ままぁ:loudly_crying_face::loudly_crying_face:",
     "k": "チャット",
-    "o": 7535
+    "o": 7535,
+    "p": [
+      {
+        "type": "text",
+        "text": "ままぁ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f62d/72.png",
+        "alt": ":loudly_crying_face:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f62d/72.png",
+        "alt": ":loudly_crying_face:"
+      }
+    ]
   },
   {
     "a": "@チペタリウス.救世のカルマ",
@@ -11099,21 +13364,55 @@
     "t": 1795282571,
     "m": "にゃむにゃむ:baby::sleepy_face:",
     "k": "チャット",
-    "o": 7569
+    "o": 7569,
+    "p": [
+      {
+        "type": "text",
+        "text": "にゃむにゃむ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f476/72.png",
+        "alt": ":baby:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f62a/72.png",
+        "alt": ":sleepy_face:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
     "t": 1795282580,
     "m": ":baby:誰がハゲや",
     "k": "チャット",
-    "o": 7578
+    "o": 7578,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f476/72.png",
+        "alt": ":baby:"
+      },
+      {
+        "type": "text",
+        "text": "誰がハゲや"
+      }
+    ]
   },
   {
     "a": "@azeroth162",
     "t": 1795282583,
     "m": ":shelterin:",
     "k": "チャット",
-    "o": 7581
+    "o": 7581,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/gjC5x98J4BoVSEPfFJaoLtc4tSBGSEdIlfL2FV4iJG9uGNykDP9oJC_QxAuBTJy6dakPxVeC=w48-h48-c-k-nd",
+        "alt": ":shelterin:"
+      }
+    ]
   },
   {
     "a": "@ねこみみ-にゃ",
@@ -11134,28 +13433,98 @@
     "t": 1795282588,
     "m": "neru :sleeping_face:",
     "k": "チャット",
-    "o": 7586
+    "o": 7586,
+    "p": [
+      {
+        "type": "text",
+        "text": "neru "
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f634/72.png",
+        "alt": ":sleeping_face:"
+      }
+    ]
   },
   {
     "a": "@Sorachica",
     "t": 1795282597,
     "m": ":_yoiyume:",
     "k": "チャット",
-    "o": 7595
+    "o": 7595,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/P23wGgCGikLVjSjHyQCMilqWaARZs8RmTdivDsE4tvZmVRQpRYt-MOR7YkkgAQxGXZuv_4nW0Q=w48-h48-c-k-nd",
+        "alt": ":_yoiyume:"
+      }
+    ]
   },
   {
     "a": "@サムライソウル_ネットリシナリオ",
     "t": 1795282604,
     "m": "ばぶーー:baby_bottle::baby_bottle::baby::baby::baby_bottle::baby_bottle:",
     "k": "チャット",
-    "o": 7602
+    "o": 7602,
+    "p": [
+      {
+        "type": "text",
+        "text": "ばぶーー"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37c/72.png",
+        "alt": ":baby_bottle:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37c/72.png",
+        "alt": ":baby_bottle:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f476/72.png",
+        "alt": ":baby:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f476/72.png",
+        "alt": ":baby:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37c/72.png",
+        "alt": ":baby_bottle:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37c/72.png",
+        "alt": ":baby_bottle:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
     "t": 1795282605,
     "m": ":baby_bottle::baby_bottle:ｷｬｯｷｬ",
     "k": "チャット",
-    "o": 7603
+    "o": 7603,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37c/72.png",
+        "alt": ":baby_bottle:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37c/72.png",
+        "alt": ":baby_bottle:"
+      },
+      {
+        "type": "text",
+        "text": "ｷｬｯｷｬ"
+      }
+    ]
   },
   {
     "a": "@とりにんげん_Tori-Ningen",
@@ -11183,35 +13552,70 @@
     "t": 1795282617,
     "m": ":_hitsuji:",
     "k": "チャット",
-    "o": 7614
+    "o": 7614,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/DmKLfuMeKQG7Vw3HtlTR9BN6vgfshQDw26Yc76wdqxE0SQM6SFhpaLdcMLYGPrkvElSm9zVzXg=w48-h48-c-k-nd",
+        "alt": ":_hitsuji:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
     "t": 1795282626,
     "m": ":_yoiyume:",
     "k": "チャット",
-    "o": 7623
+    "o": 7623,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/P23wGgCGikLVjSjHyQCMilqWaARZs8RmTdivDsE4tvZmVRQpRYt-MOR7YkkgAQxGXZuv_4nW0Q=w48-h48-c-k-nd",
+        "alt": ":_yoiyume:"
+      }
+    ]
   },
   {
     "a": "@サムライソウル_ネットリシナリオ",
     "t": 1795282626,
     "m": ":face-pink-tears:",
     "k": "チャット",
-    "o": 7624
+    "o": 7624,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/RL5QHCNcO_Mc98SxFEblXZt9FNoh3bIgsjm0Kj8kmeQJWMeTu7JX_NpICJ6KKwKT0oVHhAA=w48-h48-c-k-nd",
+        "alt": ":face-pink-tears:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
     "t": 1795282634,
     "m": ":_pato:",
     "k": "チャット",
-    "o": 7632
+    "o": 7632,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/ghjV8_VefYc-0wv8vbi0fs1dnwWE4G_5AUulLQoEr0VgI7HDULHL6xFPLQ0T5wsD4nw5hy4Lcg=w48-h48-c-k-nd",
+        "alt": ":_pato:"
+      }
+    ]
   },
   {
     "a": "@azeroth162",
     "t": 1795282638,
     "m": ":chillwcat:",
     "k": "チャット",
-    "o": 7635
+    "o": 7635,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/y03dFcPc1B7CO20zgQYzhcRPka5Bhs6iSg57MaxJdhaLidFvvXBLf_i4_SHG7zJ_2VpBMNs=w48-h48-c-k-nd",
+        "alt": ":chillwcat:"
+      }
+    ]
   },
   {
     "a": "@ももも_聖なる信者",
@@ -11274,7 +13678,24 @@
     "t": 1795282654,
     "m": ":_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 7652
+    "o": 7652,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -11288,7 +13709,24 @@
     "t": 1795282655,
     "m": ":virtualhug::virtualhug::virtualhug:",
     "k": "チャット",
-    "o": 7653
+    "o": 7653,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
@@ -11372,7 +13810,38 @@
     "t": 1795282668,
     "m": "onee chan :baby_bottle::baby_bottle::baby_bottle::baby_bottle::heart_suit:",
     "k": "チャット",
-    "o": 7665
+    "o": 7665,
+    "p": [
+      {
+        "type": "text",
+        "text": "onee chan "
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37c/72.png",
+        "alt": ":baby_bottle:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37c/72.png",
+        "alt": ":baby_bottle:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37c/72.png",
+        "alt": ":baby_bottle:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f37c/72.png",
+        "alt": ":baby_bottle:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2665/72.png",
+        "alt": ":heart_suit:"
+      }
+    ]
   },
   {
     "a": "@サムライソウル_ネットリシナリオ",
@@ -11463,7 +13932,24 @@
     "t": 1795282718,
     "m": ":virtualhug::virtualhug::virtualhug:",
     "k": "チャット",
-    "o": 7715
+    "o": 7715,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      }
+    ]
   },
   {
     "a": "@とりにんげん_Tori-Ningen",
@@ -11491,14 +13977,38 @@
     "t": 1795282730,
     "m": ":_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 7728
+    "o": 7728,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@Sorachica",
     "t": 1795282731,
     "m": ":_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 7728
+    "o": 7728,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@takuma7775",
@@ -11526,28 +14036,71 @@
     "t": 1795282735,
     "m": ":_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 7732
+    "o": 7732,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@養殖うに",
     "t": 1795282735,
     "m": ":_kanpai::_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 7733
+    "o": 7733,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@バグったパグ_アッサリ5G",
     "t": 1795282736,
     "m": ":_kanpai:",
     "k": "チャット",
-    "o": 7733
+    "o": 7733,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@プレア-Purea",
     "t": 1795282736,
     "m": ":_kanpai:",
     "k": "チャット",
-    "o": 7734
+    "o": 7734,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@チペタリウス.救世のカルマ",
@@ -11561,14 +14114,38 @@
     "t": 1795282740,
     "m": ":_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 7738
+    "o": 7738,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@ググール太朗",
     "t": 1795282740,
     "m": ":_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 7738
+    "o": 7738,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@Neu-q4y",
@@ -11582,7 +14159,19 @@
     "t": 1795282743,
     "m": ":_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 7740
+    "o": 7740,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@みよしよし",
@@ -11596,14 +14185,38 @@
     "t": 1795282750,
     "m": ":_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 7747
+    "o": 7747,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@ねこみみ-にゃ",
     "t": 1795282753,
     "m": ":_kanpai::_kanpai:",
     "k": "チャット",
-    "o": 7751
+    "o": 7751,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/M7YID9zaorG07ydWWLlkCieOjRU4w6uygabACiVxNPUnpa1JfpKHSM-yF5Rpu9hn4cVbec1s=w48-h48-c-k-nd",
+        "alt": ":_kanpai:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -11645,7 +14258,14 @@
     "t": 1795282768,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 7766
+    "o": 7766,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ぅぃI",
@@ -11659,7 +14279,14 @@
     "t": 1795282775,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 7773
+    "o": 7773,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@みよしよし",
@@ -11673,14 +14300,38 @@
     "t": 1795282782,
     "m": ":virtualhug::virtualhug::virtualhug:",
     "k": "チャット",
-    "o": 7779
+    "o": 7779,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
     "t": 1795282785,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 7783
+    "o": 7783,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@とりにんげん_Tori-Ningen",
@@ -11701,7 +14352,18 @@
     "t": 1795282798,
     "m": "後ろの席とても安心する:relieved_face:",
     "k": "チャット",
-    "o": 7796
+    "o": 7796,
+    "p": [
+      {
+        "type": "text",
+        "text": "後ろの席とても安心する"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f60c/72.png",
+        "alt": ":relieved_face:"
+      }
+    ]
   },
   {
     "a": "@ヨカナa.k.a.内気侍",
@@ -11736,7 +14398,19 @@
     "t": 1795282821,
     "m": ":virtualhug::yougotthis:",
     "k": "チャット",
-    "o": 7819
+    "o": 7819,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/s3uOe4lUx3iPIt1h901SlMp_sKCTp3oOVj1JV8izBw_vDVLxFqk5dq-3NX-nK_gnUwVEXld3=w48-h48-c-k-nd",
+        "alt": ":yougotthis:"
+      }
+    ]
   },
   {
     "a": "@takuma7775",
@@ -11792,14 +14466,33 @@
     "t": 1795282848,
     "m": ":virtualhug::virtualhug:",
     "k": "チャット",
-    "o": 7846
+    "o": 7846,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
     "t": 1795282851,
     "m": ":_kurui:",
     "k": "チャット",
-    "o": 7849
+    "o": 7849,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/EZMkH_gxXW2JDHT_ZyHmz9x8uPPOEgcxRVIXVXIuvjt6aYloLsWhXfJLE3YRM7XJDGC2bmMX188=w48-h48-c-k-nd",
+        "alt": ":_kurui:"
+      }
+    ]
   },
   {
     "a": "@養殖うに",
@@ -11883,7 +14576,19 @@
     "t": 1795282870,
     "m": ":_Nice::_Nice:",
     "k": "チャット",
-    "o": 7867
+    "o": 7867,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      }
+    ]
   },
   {
     "a": "@dai_01_tm",
@@ -11897,14 +14602,38 @@
     "t": 1795282873,
     "m": ":_Nice::_Nice:",
     "k": "チャット",
-    "o": 7871
+    "o": 7871,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      }
+    ]
   },
   {
     "a": "@azeroth162",
     "t": 1795282877,
     "m": ":virtualhug::virtualhug:",
     "k": "チャット",
-    "o": 7875
+    "o": 7875,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/U1TjOZlqtS58NGqQhE8VWDptPSrmJNkrbVRp_8jI4f84QqIGflq2Ibu7YmuOg5MmVYnpevc=w48-h48-c-k-nd",
+        "alt": ":virtualhug:"
+      }
+    ]
   },
   {
     "a": "@右ちゃん-migichan",
@@ -11918,7 +14647,14 @@
     "t": 1795282882,
     "m": ":_Nice:",
     "k": "チャット",
-    "o": 7880
+    "o": 7880,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      }
+    ]
   },
   {
     "a": "@チペタリウス.救世のカルマ",
@@ -11960,7 +14696,14 @@
     "t": 1795282925,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 7923
+    "o": 7923,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@サムライソウル_ネットリシナリオ",
@@ -11974,14 +14717,47 @@
     "t": 1795282935,
     "m": "真理で:_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 7932
+    "o": 7932,
+    "p": [
+      {
+        "type": "text",
+        "text": "真理で"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ねこみみ-にゃ",
     "t": 1795282935,
     "m": ":_kusa::_kusa:",
     "k": "チャット",
-    "o": 7932
+    "o": 7932,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -12086,7 +14862,28 @@
     "t": 1795283024,
     "m": ":_mojifu::_mojiwa::_mojimu:ちゃんが抱っこする側なんだ",
     "k": "チャット",
-    "o": 8022
+    "o": 8022,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/j14DQcuHKWjKEREkZlj-fJScE_CiW_ZnFKZ3aultSwRXirmuAy1klUIC0KxeIth6fNC1Ke3M=w48-h48-c-k-nd",
+        "alt": ":_mojifu:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/YZbZ2On1MFh0yrV6ACkDL7JwbhGwTU0l-U2Q9TKRYP5dQdH7cfh82uismwqANtVFWUtkJr94Tfg=w48-h48-c-k-nd",
+        "alt": ":_mojiwa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/ALCU4WLYQMHb4sU9Ebx1gpn5E-Es5TYbiOpm0vgod1RI0qcYQeu4_DGsxmGIq8IZHbNfRvfnFA=w48-h48-c-k-nd",
+        "alt": ":_mojimu:"
+      },
+      {
+        "type": "text",
+        "text": "ちゃんが抱っこする側なんだ"
+      }
+    ]
   },
   {
     "a": "@ヨカナa.k.a.内気侍",
@@ -12170,7 +14967,18 @@
     "t": 1795283087,
     "m": "角ギンギンっすよ:unicorn:",
     "k": "チャット",
-    "o": 8084
+    "o": 8084,
+    "p": [
+      {
+        "type": "text",
+        "text": "角ギンギンっすよ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f984/72.png",
+        "alt": ":unicorn:"
+      }
+    ]
   },
   {
     "a": "@ほむん-cls",
@@ -12226,7 +15034,14 @@
     "t": 1795283133,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 8131
+    "o": 8131,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ももも_聖なる信者",
@@ -12359,7 +15174,14 @@
     "t": 1795283286,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 8284
+    "o": 8284,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Neu-q4y",
@@ -12380,14 +15202,40 @@
     "t": 1795283293,
     "m": "同時期に名前長くなってるせいで改名でも流行ってる?って言われて:_kusa:だった",
     "k": "チャット",
-    "o": 8291
+    "o": 8291,
+    "p": [
+      {
+        "type": "text",
+        "text": "同時期に名前長くなってるせいで改名でも流行ってる?って言われて"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "text",
+        "text": "だった"
+      }
+    ]
   },
   {
     "a": "@サムライソウル_ネットリシナリオ",
     "t": 1795283307,
     "m": "今熱い界隈だね、、、！:fire:",
     "k": "チャット",
-    "o": 8304
+    "o": 8304,
+    "p": [
+      {
+        "type": "text",
+        "text": "今熱い界隈だね、、、！"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f525/72.png",
+        "alt": ":fire:"
+      }
+    ]
   },
   {
     "a": "@takuma7775",
@@ -12541,7 +15389,14 @@
     "t": 1795283436,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 8434
+    "o": 8434,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@nerfea",
@@ -12576,7 +15431,24 @@
     "t": 1795283444,
     "m": ":_kusa::_kusa::_kusa:",
     "k": "チャット",
-    "o": 8441
+    "o": 8441,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@サムライソウル_ネットリシナリオ",
@@ -12604,14 +15476,38 @@
     "t": 1795283450,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 8447
+    "o": 8447,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ヒゲメガネ_救世の言論統制",
     "t": 1795283451,
     "m": ":_fxface::_fxface::_fxface:",
     "k": "チャット",
-    "o": 8448
+    "o": 8448,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1CCM4D99eI6_IbmoQuAUAswaK92dU9xx7sTLcZelsN7scjG5e7d2d6ZvDY7et08rrITsM7ELtw=w48-h48-c-k-nd",
+        "alt": ":_fxface:"
+      }
+    ]
   },
   {
     "a": "@ヨカナa.k.a.内気侍",
@@ -12625,7 +15521,44 @@
     "t": 1795283453,
     "m": ":rose::revolving_hearts::heart_on_fire::heart_hands::smiling_face_with_hearts::thumbs_up::face_blowing_a_kiss:",
     "k": "チャット",
-    "o": 8450
+    "o": 8450,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f339/72.png",
+        "alt": ":rose:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f49e/72.png",
+        "alt": ":revolving_hearts:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2764_200d_1f525/72.png",
+        "alt": ":heart_on_fire:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1faf6/72.png",
+        "alt": ":heart_hands:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f970/72.png",
+        "alt": ":smiling_face_with_hearts:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44d/72.png",
+        "alt": ":thumbs_up:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f618/72.png",
+        "alt": ":face_blowing_a_kiss:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
@@ -12667,7 +15600,24 @@
     "t": 1795283469,
     "m": ":grinning_face_with_sweat::face_with_tears_of_joy::thumbs_up:",
     "k": "チャット",
-    "o": 8467
+    "o": 8467,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f605/72.png",
+        "alt": ":grinning_face_with_sweat:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f602/72.png",
+        "alt": ":face_with_tears_of_joy:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f44d/72.png",
+        "alt": ":thumbs_up:"
+      }
+    ]
   },
   {
     "a": "@Ekt_AI",
@@ -12688,7 +15638,14 @@
     "t": 1795283494,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 8492
+    "o": 8492,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@KTTMmoto_くま",
@@ -12765,7 +15722,18 @@
     "t": 1795283590,
     "m": "あせあせ:sweat_droplets:",
     "k": "チャット",
-    "o": 8588
+    "o": 8588,
+    "p": [
+      {
+        "type": "text",
+        "text": "あせあせ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f4a6/72.png",
+        "alt": ":sweat_droplets:"
+      }
+    ]
   },
   {
     "a": "@Ekt_AI",
@@ -12933,7 +15901,39 @@
     "t": 1795283700,
     "m": ":ram::crescent_moon::musical_notes::ram::crescent_moon::musical_notes:",
     "k": "チャット",
-    "o": 8698
+    "o": 8698,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f40f/72.png",
+        "alt": ":ram:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f319/72.png",
+        "alt": ":crescent_moon:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f3b6/72.png",
+        "alt": ":musical_notes:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f40f/72.png",
+        "alt": ":ram:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f319/72.png",
+        "alt": ":crescent_moon:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f3b6/72.png",
+        "alt": ":musical_notes:"
+      }
+    ]
   },
   {
     "a": "@takuma7775",
@@ -13066,7 +16066,14 @@
     "t": 1795283790,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 8787
+    "o": 8787,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@サムライソウル_ネットリシナリオ",
@@ -13122,7 +16129,24 @@
     "t": 1795283825,
     "m": ":face-blue-smiling::face-blue-smiling::face-blue-smiling:",
     "k": "チャット",
-    "o": 8823
+    "o": 8823,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/cktIaPxFwnrPwn-alHvnvedHLUJwbHi8HCK3AgbHpphrMAW99qw0bDfxuZagSY5ieE9BBrA=w48-h48-c-k-nd",
+        "alt": ":face-blue-smiling:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/cktIaPxFwnrPwn-alHvnvedHLUJwbHi8HCK3AgbHpphrMAW99qw0bDfxuZagSY5ieE9BBrA=w48-h48-c-k-nd",
+        "alt": ":face-blue-smiling:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/cktIaPxFwnrPwn-alHvnvedHLUJwbHi8HCK3AgbHpphrMAW99qw0bDfxuZagSY5ieE9BBrA=w48-h48-c-k-nd",
+        "alt": ":face-blue-smiling:"
+      }
+    ]
   },
   {
     "a": "@takuma7775",
@@ -13136,7 +16160,14 @@
     "t": 1795283836,
     "m": ":face-orange-biting-nails:",
     "k": "チャット",
-    "o": 8834
+    "o": 8834,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/HmsXEgqUogkQOnL5LP_FdPit9Z909RJxby-uYcPxBLNhaPyqPTcGwvGaGPk2hzB_cC0hs_pV=w48-h48-c-k-nd",
+        "alt": ":face-orange-biting-nails:"
+      }
+    ]
   },
   {
     "a": "@限界ちゃん-w4t",
@@ -13150,14 +16181,28 @@
     "t": 1795283837,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 8835
+    "o": 8835,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ねこみみ-にゃ",
     "t": 1795283841,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 8839
+    "o": 8839,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@猫ニ紅茶",
@@ -13192,7 +16237,14 @@
     "t": 1795283853,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 8850
+    "o": 8850,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@プレア-Purea",
@@ -13311,21 +16363,42 @@
     "t": 1795283955,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 8953
+    "o": 8953,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@養殖うに",
     "t": 1795283955,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 8953
+    "o": 8953,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Sorachica",
     "t": 1795283958,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 8955
+    "o": 8955,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ヨカナa.k.a.内気侍",
@@ -13360,7 +16433,19 @@
     "t": 1795283968,
     "m": ":_kusa::_kusa:",
     "k": "チャット",
-    "o": 8965
+    "o": 8965,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -13409,7 +16494,18 @@
     "t": 1795284017,
     "m": "僕はふわむちゃんしか見てないよ:double_exclamation_mark:",
     "k": "チャット",
-    "o": 9014
+    "o": 9014,
+    "p": [
+      {
+        "type": "text",
+        "text": "僕はふわむちゃんしか見てないよ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/203c/72.png",
+        "alt": ":double_exclamation_mark:"
+      }
+    ]
   },
   {
     "a": "@Lico__Rice",
@@ -13444,14 +16540,32 @@
     "t": 1795284057,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 9055
+    "o": 9055,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Sorachica",
     "t": 1795284058,
     "m": "不思議な距離感:_hitsuji:",
     "k": "チャット",
-    "o": 9056
+    "o": 9056,
+    "p": [
+      {
+        "type": "text",
+        "text": "不思議な距離感"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/DmKLfuMeKQG7Vw3HtlTR9BN6vgfshQDw26Yc76wdqxE0SQM6SFhpaLdcMLYGPrkvElSm9zVzXg=w48-h48-c-k-nd",
+        "alt": ":_hitsuji:"
+      }
+    ]
   },
   {
     "a": "@ヨカナa.k.a.内気侍",
@@ -13514,7 +16628,19 @@
     "t": 1795284089,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 9087
+    "o": 9087,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@プレア-Purea",
@@ -13626,7 +16752,19 @@
     "t": 1795284149,
     "m": ":_Nice::_Nice:",
     "k": "チャット",
-    "o": 9147
+    "o": 9147,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      }
+    ]
   },
   {
     "a": "@ぅぃI",
@@ -13640,7 +16778,14 @@
     "t": 1795284155,
     "m": ":_Nice:",
     "k": "チャット",
-    "o": 9153
+    "o": 9153,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      }
+    ]
   },
   {
     "a": "@Lico__Rice",
@@ -13661,7 +16806,14 @@
     "t": 1795284159,
     "m": ":exclamation_question_mark:",
     "k": "チャット",
-    "o": 9156
+    "o": 9156,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2049/72.png",
+        "alt": ":exclamation_question_mark:"
+      }
+    ]
   },
   {
     "a": "@限界ちゃん-w4t",
@@ -13675,7 +16827,14 @@
     "t": 1795284160,
     "m": ":_Nice:",
     "k": "チャット",
-    "o": 9157
+    "o": 9157,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hcfhos9B079Gzj4FBnWCDol4MWlaYpMqs4MKcN53WP8S1ZUiK-5CIXdCHS97sQKMpxjc3N-Wm1Q=w48-h48-c-k-nd",
+        "alt": ":_Nice:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -13710,7 +16869,14 @@
     "t": 1795284176,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 9173
+    "o": 9173,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@チペタリウス.救世のカルマ",
@@ -13752,7 +16918,23 @@
     "t": 1795284196,
     "m": "fu cha:double_exclamation_mark::double_exclamation_mark:",
     "k": "チャット",
-    "o": 9193
+    "o": 9193,
+    "p": [
+      {
+        "type": "text",
+        "text": "fu cha"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/203c/72.png",
+        "alt": ":double_exclamation_mark:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/203c/72.png",
+        "alt": ":double_exclamation_mark:"
+      }
+    ]
   },
   {
     "a": "@ヨカナa.k.a.内気侍",
@@ -13780,7 +16962,18 @@
     "t": 1795284209,
     "m": "違うくないは:_kusa:",
     "k": "チャット",
-    "o": 9207
+    "o": 9207,
+    "p": [
+      {
+        "type": "text",
+        "text": "違うくないは"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Ekt_AI",
@@ -13829,14 +17022,32 @@
     "t": 1795284261,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 9259
+    "o": 9259,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
     "t": 1795284261,
     "m": "別の男!?:unicorn:",
     "k": "チャット",
-    "o": 9259
+    "o": 9259,
+    "p": [
+      {
+        "type": "text",
+        "text": "別の男!?"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f984/72.png",
+        "alt": ":unicorn:"
+      }
+    ]
   },
   {
     "a": "@ヨカナa.k.a.内気侍",
@@ -13864,14 +17075,28 @@
     "t": 1795284263,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 9261
+    "o": 9261,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Sorachica",
     "t": 1795284264,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 9261
+    "o": 9261,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@いちなり_不都合な波動",
@@ -13885,14 +17110,32 @@
     "t": 1795284268,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 9266
+    "o": 9266,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ぅぃI",
     "t": 1795284269,
     "m": ":unicorn:ﾆｮｷ",
     "k": "チャット",
-    "o": 9267
+    "o": 9267,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f984/72.png",
+        "alt": ":unicorn:"
+      },
+      {
+        "type": "text",
+        "text": "ﾆｮｷ"
+      }
+    ]
   },
   {
     "a": "@養殖うに",
@@ -13913,7 +17156,14 @@
     "t": 1795284272,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 9270
+    "o": 9270,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@レバニラ-b8o",
@@ -13934,7 +17184,14 @@
     "t": 1795284283,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 9280
+    "o": 9280,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ぅぃI",
@@ -13962,7 +17219,14 @@
     "t": 1795284298,
     "m": ":_gaaan:",
     "k": "チャット",
-    "o": 9296
+    "o": 9296,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/lCWfIXV3kLNRiZ3QJ7Mu_DpH4NY5N_HWFh74dw6ZJ_Z2Eld11ZhujMfYPfMSyRZGPU0DuLw3=w48-h48-c-k-nd",
+        "alt": ":_gaaan:"
+      }
+    ]
   },
   {
     "a": "@限界ちゃん-w4t",
@@ -14046,7 +17310,19 @@
     "t": 1795284334,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 9332
+    "o": 9332,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@養殖うに",
@@ -14060,7 +17336,18 @@
     "t": 1795284335,
     "m": "何歳に見える〜:_hatena:",
     "k": "チャット",
-    "o": 9333
+    "o": 9333,
+    "p": [
+      {
+        "type": "text",
+        "text": "何歳に見える〜"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      }
+    ]
   },
   {
     "a": "@ぅぃI",
@@ -14109,7 +17396,19 @@
     "t": 1795284349,
     "m": ":_hatena::_hatena:",
     "k": "チャット",
-    "o": 9346
+    "o": 9346,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/bgMxhdPA2MTPMgZXLhmaz5r_4gh4zyZfVwT-qdH_-puEfKMg6OkfzAajw5QgKm0og7336f0E4T4=w48-h48-c-k-nd",
+        "alt": ":_hatena:"
+      }
+    ]
   },
   {
     "a": "@ヨカナa.k.a.内気侍",
@@ -14130,7 +17429,18 @@
     "t": 1795284354,
     "m": "株主くんのこと大好きだよ:heart_suit:",
     "k": "チャット",
-    "o": 9352
+    "o": 9352,
+    "p": [
+      {
+        "type": "text",
+        "text": "株主くんのこと大好きだよ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2665/72.png",
+        "alt": ":heart_suit:"
+      }
+    ]
   },
   {
     "a": "@とりにんげん_Tori-Ningen",
@@ -14151,7 +17461,22 @@
     "t": 1795284369,
     "m": "もしかして誘ってる？（いくつに見える:right_arrow_curving_up:︎",
     "k": "チャット",
-    "o": 9367
+    "o": 9367,
+    "p": [
+      {
+        "type": "text",
+        "text": "もしかして誘ってる？（いくつに見える"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2934/72.png",
+        "alt": ":right_arrow_curving_up:"
+      },
+      {
+        "type": "text",
+        "text": "︎"
+      }
+    ]
   },
   {
     "a": "@Ekt_AI",
@@ -14298,7 +17623,18 @@
     "t": 1795284429,
     "m": "画面事故りませんように:_hitsuji:",
     "k": "チャット",
-    "o": 9427
+    "o": 9427,
+    "p": [
+      {
+        "type": "text",
+        "text": "画面事故りませんように"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/DmKLfuMeKQG7Vw3HtlTR9BN6vgfshQDw26Yc76wdqxE0SQM6SFhpaLdcMLYGPrkvElSm9zVzXg=w48-h48-c-k-nd",
+        "alt": ":_hitsuji:"
+      }
+    ]
   },
   {
     "a": "@プレア-Purea",
@@ -14382,7 +17718,19 @@
     "t": 1795284471,
     "m": ":_zawa::_zawa:",
     "k": "チャット",
-    "o": 9469
+    "o": 9469,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/0xFszkhHz3JCWSUZTAXfbxU170-zVam52CLRGObN5uHVwV_EmeuueQCHrpK6NISlWDteiAW4rw=w48-h48-c-k-nd",
+        "alt": ":_zawa:"
+      }
+    ]
   },
   {
     "a": "@限界ちゃん-w4t",
@@ -14557,7 +17905,19 @@
     "t": 1795284542,
     "m": ":hand-pink-waving::hand-pink-waving:",
     "k": "チャット",
-    "o": 9540
+    "o": 9540,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KOxdr_z3A5h1Gb7kqnxqOCnbZrBmxI2B_tRQ453BhTWUhYAlpg5ZP8IKEBkcvRoY8grY91Q=w48-h48-c-k-nd",
+        "alt": ":hand-pink-waving:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KOxdr_z3A5h1Gb7kqnxqOCnbZrBmxI2B_tRQ453BhTWUhYAlpg5ZP8IKEBkcvRoY8grY91Q=w48-h48-c-k-nd",
+        "alt": ":hand-pink-waving:"
+      }
+    ]
   },
   {
     "a": "@とりにんげん_Tori-Ningen",
@@ -14578,7 +17938,14 @@
     "t": 1795284554,
     "m": ":_sorehasou:",
     "k": "チャット",
-    "o": 9552
+    "o": 9552,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1239ZF_LqxCT2okE-WkFj965QI0l050gFmMcdlYXnSkVil6LsUrycgM5zIp4LWt9Qpfs_NJAmQ4=w48-h48-c-k-nd",
+        "alt": ":_sorehasou:"
+      }
+    ]
   },
   {
     "a": "@シチュニキ",
@@ -15124,7 +18491,24 @@
     "t": 1795284980,
     "m": ":_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 9978
+    "o": 9978,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@限界ちゃん-w4t",
@@ -15145,7 +18529,24 @@
     "t": 1795284986,
     "m": ":_pachpach::_pachpach::_pachpach:",
     "k": "チャット",
-    "o": 9984
+    "o": 9984,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/KSH-fMBuBKI5M8JXKhen_C6OYGqf3T0-7YGcBu5Vs78ZdaUHnFxADWp-BTVZG44Yu2z-6Au_=w48-h48-c-k-nd",
+        "alt": ":_pachpach:"
+      }
+    ]
   },
   {
     "a": "@ヨカナa.k.a.内気侍",
@@ -15257,7 +18658,14 @@
     "t": 1795285071,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 10069
+    "o": 10069,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@シチュニキ",
@@ -15285,7 +18693,14 @@
     "t": 1795285077,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 10075
+    "o": 10075,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@レバニラ-b8o",
@@ -15348,7 +18763,14 @@
     "t": 1795285164,
     "m": ":_sinoyokan:",
     "k": "チャット",
-    "o": 10162
+    "o": 10162,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/BSTnoG4wV5NI-sauip3H7JM6HaJkvZREEASVKVuxdDi0iWLYVWDOF5td-6CQgX16DCjic8gOkA=w48-h48-c-k-nd",
+        "alt": ":_sinoyokan:"
+      }
+    ]
   },
   {
     "a": "@プレア-Purea",
@@ -15369,7 +18791,18 @@
     "t": 1795285172,
     "m": "身バレリスク怖いよねぇ:_nakinaki:",
     "k": "チャット",
-    "o": 10170
+    "o": 10170,
+    "p": [
+      {
+        "type": "text",
+        "text": "身バレリスク怖いよねぇ"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      }
+    ]
   },
   {
     "a": "@レバニラ-b8o",
@@ -15432,7 +18865,14 @@
     "t": 1795285211,
     "m": ":_sorehasou:",
     "k": "チャット",
-    "o": 10208
+    "o": 10208,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1239ZF_LqxCT2okE-WkFj965QI0l050gFmMcdlYXnSkVil6LsUrycgM5zIp4LWt9Qpfs_NJAmQ4=w48-h48-c-k-nd",
+        "alt": ":_sorehasou:"
+      }
+    ]
   },
   {
     "a": "@KTTMmoto_くま",
@@ -15446,7 +18886,14 @@
     "t": 1795285225,
     "m": ":_sorehasou:",
     "k": "チャット",
-    "o": 10223
+    "o": 10223,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1239ZF_LqxCT2okE-WkFj965QI0l050gFmMcdlYXnSkVil6LsUrycgM5zIp4LWt9Qpfs_NJAmQ4=w48-h48-c-k-nd",
+        "alt": ":_sorehasou:"
+      }
+    ]
   },
   {
     "a": "@レヴァ_ネットリお寿司崇拝",
@@ -15663,7 +19110,14 @@
     "t": 1795285391,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 10388
+    "o": 10388,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@Lico__Rice",
@@ -15768,7 +19222,14 @@
     "t": 1795285483,
     "m": ":_sorehasou:",
     "k": "チャット",
-    "o": 10480
+    "o": 10480,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1239ZF_LqxCT2okE-WkFj965QI0l050gFmMcdlYXnSkVil6LsUrycgM5zIp4LWt9Qpfs_NJAmQ4=w48-h48-c-k-nd",
+        "alt": ":_sorehasou:"
+      }
+    ]
   },
   {
     "a": "@猫ニ紅茶",
@@ -15803,7 +19264,18 @@
     "t": 1795285515,
     "m": ":unicorn: ホッ",
     "k": "チャット",
-    "o": 10512
+    "o": 10512,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f984/72.png",
+        "alt": ":unicorn:"
+      },
+      {
+        "type": "text",
+        "text": " ホッ"
+      }
+    ]
   },
   {
     "a": "@ろっくうぇる-ki-アッサリ世紀末",
@@ -15866,7 +19338,14 @@
     "t": 1795285590,
     "m": ":_sorehasou:",
     "k": "チャット",
-    "o": 10588
+    "o": 10588,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/1239ZF_LqxCT2okE-WkFj965QI0l050gFmMcdlYXnSkVil6LsUrycgM5zIp4LWt9Qpfs_NJAmQ4=w48-h48-c-k-nd",
+        "alt": ":_sorehasou:"
+      }
+    ]
   },
   {
     "a": "@養殖うに",
@@ -15887,7 +19366,18 @@
     "t": 1795285617,
     "m": "ふわむブランケットもセットログ載せたけど:exclamation_question_mark:",
     "k": "チャット",
-    "o": 10615
+    "o": 10615,
+    "p": [
+      {
+        "type": "text",
+        "text": "ふわむブランケットもセットログ載せたけど"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/2049/72.png",
+        "alt": ":exclamation_question_mark:"
+      }
+    ]
   },
   {
     "a": "@猫ニ紅茶",
@@ -15964,14 +19454,32 @@
     "t": 1795285725,
     "m": "戻すな:_kusa:",
     "k": "チャット",
-    "o": 10723
+    "o": 10723,
+    "p": [
+      {
+        "type": "text",
+        "text": "戻すな"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@川崎モーツァルト",
     "t": 1795285731,
     "m": ":_kusa:",
     "k": "チャット",
-    "o": 10729
+    "o": 10729,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/vW147-i0KHQOhFz2r7PViUO9M1real11oFMdsVSsMnH6ub8015bBGuXAuPuFwTjl9ea1Rzlo=w48-h48-c-k-nd",
+        "alt": ":_kusa:"
+      }
+    ]
   },
   {
     "a": "@ヨカナa.k.a.内気侍",
@@ -16146,7 +19654,19 @@
     "t": 1795285868,
     "m": ":_pennra::_pennra:",
     "k": "チャット",
-    "o": 10865
+    "o": 10865,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/ZWpmznnxRcPjGLk-RVE2zMrtfGcdm7ATaI07NBuOR29h7COkbQBQRvx2gsZczTSMAb55A3tH=w48-h48-c-k-nd",
+        "alt": ":_pennra:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/ZWpmznnxRcPjGLk-RVE2zMrtfGcdm7ATaI07NBuOR29h7COkbQBQRvx2gsZczTSMAb55A3tH=w48-h48-c-k-nd",
+        "alt": ":_pennra:"
+      }
+    ]
   },
   {
     "a": "@限界ちゃん-w4t",
@@ -16174,7 +19694,23 @@
     "t": 1795285899,
     "m": "また尖った配信を…:_eku::_fuwa:",
     "k": "チャット",
-    "o": 10897
+    "o": 10897,
+    "p": [
+      {
+        "type": "text",
+        "text": "また尖った配信を…"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/hVynLRi3mztNH-tXEPck0QMp2hE3iC0WZ6f1TTjtVGQ7cQp0x_dYWZb-P5eEN233RpR-zfSjhQ=w48-h48-c-k-nd",
+        "alt": ":_eku:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/xqNjAW9FbdvGDBc52RzJjaFjAIGkeZAR7rXe2dG0pUgg-fc25ireLZj0jCs9E9bQREUMqrsOfsE=w48-h48-c-k-nd",
+        "alt": ":_fuwa:"
+      }
+    ]
   },
   {
     "a": "@ぅぃI",
@@ -17049,7 +20585,18 @@
     "t": 1795286915,
     "m": "お話いっぱい聞けて嬉しかったー:_hitsuji:",
     "k": "チャット",
-    "o": 11913
+    "o": 11913,
+    "p": [
+      {
+        "type": "text",
+        "text": "お話いっぱい聞けて嬉しかったー"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/DmKLfuMeKQG7Vw3HtlTR9BN6vgfshQDw26Yc76wdqxE0SQM6SFhpaLdcMLYGPrkvElSm9zVzXg=w48-h48-c-k-nd",
+        "alt": ":_hitsuji:"
+      }
+    ]
   },
   {
     "a": "@猫ニ紅茶",
@@ -17112,7 +20659,23 @@
     "t": 1795286960,
     "m": "三連休になりてえよ〜:loudly_crying_face::loudly_crying_face:",
     "k": "チャット",
-    "o": 11958
+    "o": 11958,
+    "p": [
+      {
+        "type": "text",
+        "text": "三連休になりてえよ〜"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f62d/72.png",
+        "alt": ":loudly_crying_face:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://fonts.gstatic.com/s/e/notoemoji/15.1/1f62d/72.png",
+        "alt": ":loudly_crying_face:"
+      }
+    ]
   },
   {
     "a": "@いけゆう-u7q",
@@ -17126,7 +20689,18 @@
     "t": 1795286969,
     "m": "またチャンネル登録ボタン無い:_nakinaki:",
     "k": "チャット",
-    "o": 11966
+    "o": 11966,
+    "p": [
+      {
+        "type": "text",
+        "text": "またチャンネル登録ボタン無い"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      }
+    ]
   },
   {
     "a": "@ググール太朗",
@@ -17245,7 +20819,18 @@
     "t": 1795286999,
     "m": "よいゆめをー:_yoiyume:",
     "k": "チャット",
-    "o": 11996
+    "o": 11996,
+    "p": [
+      {
+        "type": "text",
+        "text": "よいゆめをー"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/P23wGgCGikLVjSjHyQCMilqWaARZs8RmTdivDsE4tvZmVRQpRYt-MOR7YkkgAQxGXZuv_4nW0Q=w48-h48-c-k-nd",
+        "alt": ":_yoiyume:"
+      }
+    ]
   },
   {
     "a": "@郭-b8q",
@@ -17266,7 +20851,18 @@
     "t": 1795287000,
     "m": "よいゆめを～:_nakinaki:",
     "k": "チャット",
-    "o": 11998
+    "o": 11998,
+    "p": [
+      {
+        "type": "text",
+        "text": "よいゆめを～"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/p7N3VkZda1zi7YYB-WMdrY4RgagdaqjAsIgnuJWE9_XcCE-tA_hPeLKvMJaX_cP1pZuk0nbh=w48-h48-c-k-nd",
+        "alt": ":_nakinaki:"
+      }
+    ]
   },
   {
     "a": "@ググール太朗",
@@ -17322,7 +20918,19 @@
     "t": 1795287025,
     "m": ":_yoiyume::_yoiyume:",
     "k": "チャット",
-    "o": 12023
+    "o": 12023,
+    "p": [
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/P23wGgCGikLVjSjHyQCMilqWaARZs8RmTdivDsE4tvZmVRQpRYt-MOR7YkkgAQxGXZuv_4nW0Q=w48-h48-c-k-nd",
+        "alt": ":_yoiyume:"
+      },
+      {
+        "type": "emoji",
+        "url": "https://yt3.ggpht.com/P23wGgCGikLVjSjHyQCMilqWaARZs8RmTdivDsE4tvZmVRQpRYt-MOR7YkkgAQxGXZuv_4nW0Q=w48-h48-c-k-nd",
+        "alt": ":_yoiyume:"
+      }
+    ]
   },
   {
     "a": "@ぅぃI",
