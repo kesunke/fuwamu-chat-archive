@@ -1,5 +1,4 @@
-"""Rebuild data/site_data.json (flat per-user + per-stream grouping) and docs/index.html
-from data/aggregate.json + data/emoji_parts.json.
+"""Rebuild docs/index.html from the Turso DB's "first comment per author" data.
 
 Unlike the Claude-artifact build, GitHub Pages has no CSP restriction on image sources,
 so emoji/sticker images are linked directly to their original YouTube CDN URL instead of
@@ -12,19 +11,28 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import load_json, KIND_LABEL
+import db
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(BASE, "data")
-AGG_PATH = os.path.join(DATA, "aggregate.json")
-PARTS_PATH = os.path.join(DATA, "emoji_parts.json")
-KNOWN_PATH = os.path.join(DATA, "known_videos.json")
-VIDEOS_PATH = os.path.join(DATA, "videos.json")
-MEMBER_PATH = os.path.join(DATA, "member_videos.json")
-AUTHOR_NAMES_PATH = os.path.join(DATA, "author_names.json")
 TEMPLATE_PATH = os.path.join(BASE, "template.html")
 OUT_PATH = os.path.join(BASE, "docs", "index.html")
 JST = datetime.timezone(datetime.timedelta(hours=9))
+
+FIRST_MESSAGE_QUERY = """
+SELECT m.author_id, m.author_name, m.ts, m.offset_sec, m.kind, m.text, m.parts_json,
+       a.current_name, a.current_photo,
+       v.video_id, v.title AS video_title, v.is_member
+FROM messages m
+JOIN (
+  SELECT author_id, MIN(id) AS first_id
+  FROM messages
+  WHERE author_id IS NOT NULL
+  GROUP BY author_id
+) f ON m.id = f.first_id
+JOIN authors a ON a.author_id = m.author_id
+JOIN videos v ON v.video_id = m.video_id
+ORDER BY m.ts, m.id
+"""
 
 
 def resolve_url(url):
@@ -32,37 +40,29 @@ def resolve_url(url):
 
 
 def main():
-    aggregate = load_json(AGG_PATH, {})
-    parts_result = load_json(PARTS_PATH, {})
-    known = load_json(KNOWN_PATH, [])
-    videos_meta = load_json(VIDEOS_PATH, [])
-    member_videos = set(load_json(MEMBER_PATH, []))
-    author_names = load_json(AUTHOR_NAMES_PATH, {})
+    rows = db.execute(FIRST_MESSAGE_QUERY)
 
-    rows = sorted(aggregate.values(), key=lambda r: r["ts_usec"])
     users = []
     for i, r in enumerate(rows, 1):
         offset = r.get("offset_sec")
         link = f"https://youtu.be/{r['video_id']}?t={offset if offset else 0}s"
-        dt = datetime.datetime.fromtimestamp(int(r["ts_usec"]) / 1_000_000, tz=JST)
-        name_info = author_names.get(r["author_id"], {})
+        dt = datetime.datetime.fromtimestamp(int(r["ts"]), tz=JST)
         entry = {
             "r": i,
-            "n": name_info.get("n") or r.get("author_name") or "(不明)",
+            "n": r.get("current_name") or r.get("author_name") or "(不明)",
             "d": dt.strftime("%Y-%m-%d %H:%M:%S"),
             "m": r.get("text") or "",
             "t": r.get("video_title") or "",
             "l": link,
-            "k": KIND_LABEL.get(r.get("kind"), "チャット"),
+            "k": r.get("kind") or "チャット",
         }
-        if name_info.get("p"):
-            entry["ic"] = resolve_url(name_info["p"])
-        if r["video_id"] in member_videos:
+        if r.get("current_photo"):
+            entry["ic"] = resolve_url(r["current_photo"])
+        if r.get("is_member"):
             entry["mem"] = True
-        key = f"{r['author_id']}|{r['ts_usec']}"
-        if key in parts_result:
+        if r.get("parts_json"):
             parts = []
-            for p in parts_result[key]:
+            for p in json.loads(r["parts_json"]):
                 if p["type"] == "text":
                     parts.append(p)
                 else:
@@ -83,7 +83,9 @@ def main():
         s["idx"].sort(key=lambda r: users[r - 1]["d"])
         s["n"] = len(s["idx"])
 
-    meta = {"analyzed": len(known), "total": len(videos_meta)}
+    analyzed = db.execute("SELECT COUNT(*) AS c FROM videos WHERE status='known'")[0]["c"]
+    total = db.execute("SELECT COUNT(*) AS c FROM videos")[0]["c"]
+    meta = {"analyzed": analyzed, "total": total}
     site_data = {"users": users, "streams": streams, "meta": meta}
 
     with open(TEMPLATE_PATH, encoding="utf-8") as f:

@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     env:
       YT_COOKIES: ${{ secrets.YT_COOKIES }}
+      TURSO_DATABASE_URL: ${{ secrets.TURSO_DATABASE_URL }}
+      TURSO_AUTH_TOKEN: ${{ secrets.TURSO_AUTH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
 
@@ -24,8 +26,8 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Install yt-dlp
-        run: pip install -U yt-dlp
+      - name: Install dependencies
+        run: pip install -U yt-dlp requests
 
       - name: Write member cookies (if configured)
         if: ${{ env.YT_COOKIES != '' }}

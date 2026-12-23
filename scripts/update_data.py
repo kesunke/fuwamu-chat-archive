@@ -1,8 +1,8 @@
 """Incremental update: find archives not yet processed, download their live chat
-replay, and fold new "first ever comment per user" records into data/aggregate.json.
+replay, and insert new messages (and new/renamed authors) into the Turso DB.
 
-Only touches videos that are not already in data/known_videos.json (and retries any
-video previously parked in data/pending_member.json because member-only auth failed).
+Only touches videos whose DB status is not already 'known' (and retries any
+video parked as 'pending' because member-only auth failed).
 Never re-scans the whole channel history.
 """
 import json
@@ -13,27 +13,21 @@ import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import log, load_json, save_json, extract_messages, build_parts, SHORTCODE_RE, KIND_LABEL
+from common import log, extract_messages, build_parts, SHORTCODE_RE, KIND_LABEL
+import db
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(BASE, "data")
-VIDEOS_PATH = os.path.join(DATA, "videos.json")
-KNOWN_PATH = os.path.join(DATA, "known_videos.json")
-PENDING_PATH = os.path.join(DATA, "pending_member.json")
-MEMBER_PATH = os.path.join(DATA, "member_videos.json")
-AGG_PATH = os.path.join(DATA, "aggregate.json")
-AUTHOR_NAMES_PATH = os.path.join(DATA, "author_names.json")
-PARTS_PATH = os.path.join(DATA, "emoji_parts.json")
 LOG_PATH = os.path.join(DATA, "update_log.txt")
 LOG_MAX_LINES = 500
 CHAT_TMP_DIR = os.path.join(BASE, "t")
-COMMENTS_DIR = os.path.join(DATA, "comments")
 COOKIES_SECRET = os.path.join(BASE, "cookies_secret.txt")
 COOKIES_WORKING = os.path.join(BASE, "cookies_working.txt")
 CHANNEL_URL = "https://www.youtube.com/@yoiyume_fuwamu/streams"
 MAX_NEW_PER_RUN = 15  # safety cap so a single run can't balloon
 
 os.makedirs(CHAT_TMP_DIR, exist_ok=True)
+os.makedirs(DATA, exist_ok=True)
 
 
 def fetch_channel_videos():
@@ -82,7 +76,10 @@ def try_download(vid, use_cookies):
     return None, reason[-500:] if reason else "no chat file produced (no error output)"
 
 
-def process_video(vid, title, chat_file, aggregate, parts_result, author_names):
+def process_video(chat_file, author_names, touched_authors):
+    """Parse one archive's live chat replay. Mutates `author_names` (dict keyed
+    by author_id -> {"n","ts","h","p"}) in place and records every author_id
+    touched into `touched_authors`. Returns (msg_count, new_authors, messages)."""
     msg_count = 0
     new_authors = 0
     all_messages = []
@@ -118,18 +115,19 @@ def process_video(vid, title, chat_file, aggregate, parts_result, author_names):
                         ts_int = int(ts_usec)
                     except (TypeError, ValueError):
                         continue
-                    msg_rec = {
+
+                    has_rich = SHORTCODE_RE.search(text) or kind == "liveChatPaidStickerRenderer"
+                    parts = build_parts(renderer) if has_rich else None
+                    all_messages.append({
+                        "author_id": author_id,
                         "a": author_name or "(不明)",
                         "t": ts_int // 1_000_000,
                         "m": text,
                         "k": KIND_LABEL.get(kind, "チャット"),
                         "o": offset_sec,
-                    }
-                    has_rich = SHORTCODE_RE.search(text) or kind == "liveChatPaidStickerRenderer"
-                    parts = build_parts(renderer) if has_rich else None
-                    if parts:
-                        msg_rec["p"] = parts
-                    all_messages.append(msg_rec)
+                        "p": parts,
+                    })
+
                     photo = None
                     ap = renderer.get("authorPhoto")
                     if isinstance(ap, dict):
@@ -137,13 +135,15 @@ def process_video(vid, title, chat_file, aggregate, parts_result, author_names):
                         if thumbs:
                             photo = thumbs[-1].get("url")
 
+                    touched_authors.add(author_id)
                     name_entry = author_names.get(author_id)
                     if name_entry is None:
                         author_names[author_id] = {"n": author_name, "ts": ts_int, "h": [], "p": photo}
+                        new_authors += 1
                     elif ts_int >= name_entry["ts"]:
                         if author_name != name_entry["n"]:
                             old_name = name_entry["n"]
-                            if old_name not in name_entry["h"]:
+                            if old_name and old_name not in name_entry["h"]:
                                 name_entry["h"].append(old_name)
                             name_entry["n"] = author_name
                         if photo:
@@ -151,23 +151,6 @@ def process_video(vid, title, chat_file, aggregate, parts_result, author_names):
                         name_entry["ts"] = ts_int
                     elif author_name != name_entry["n"] and author_name not in name_entry["h"]:
                         name_entry["h"].append(author_name)
-
-                    existing = aggregate.get(author_id)
-                    if existing is None or ts_int < existing["ts_usec"]:
-                        if existing is None:
-                            new_authors += 1
-                        aggregate[author_id] = {
-                            "author_id": author_id,
-                            "author_name": author_name,
-                            "ts_usec": ts_int,
-                            "text": text,
-                            "kind": kind,
-                            "video_id": vid,
-                            "video_title": title,
-                            "offset_sec": offset_sec,
-                        }
-                        if parts:
-                            parts_result[f"{author_id}|{ts_int}"] = parts
     return msg_count, new_authors, all_messages
 
 
@@ -182,14 +165,6 @@ def trim_log():
 
 
 def main():
-    videos_meta = load_json(VIDEOS_PATH, [])
-    known = set(load_json(KNOWN_PATH, []))
-    pending = load_json(PENDING_PATH, {})
-    member_videos = set(load_json(MEMBER_PATH, []))
-    aggregate = load_json(AGG_PATH, {})
-    parts_result = load_json(PARTS_PATH, {})
-    author_names = load_json(AUTHOR_NAMES_PATH, {})
-
     log("=== checking channel for new archives ===", LOG_PATH)
     try:
         current = fetch_channel_videos()
@@ -198,39 +173,56 @@ def main():
         trim_log()
         return
 
+    existing_videos = {
+        r["video_id"]: r
+        for r in db.execute("SELECT video_id, title, duration, status, attempts FROM videos")
+    }
     title_by_id = {v["id"]: v["title"] for v in current}
-    meta_by_id = {v["id"]: v for v in videos_meta}
+
+    video_upserts = []
+    new_ids = []
     for v in current:
-        existing_meta = meta_by_id.get(v["id"])
-        if existing_meta is None:
-            videos_meta.append(v)
-            meta_by_id[v["id"]] = v
-        else:
+        vid = v["id"]
+        existing = existing_videos.get(vid)
+        if existing is None:
+            video_upserts.append((
+                "INSERT INTO videos(video_id,title,duration,status) VALUES (?,?,?,'pending')",
+                (vid, v["title"], v.get("duration")),
+            ))
+            new_ids.append(vid)
+        elif existing["title"] != v["title"] or existing["duration"] != v.get("duration"):
             # title/duration can change after a video is already known (e.g. the
             # streamer renames it later) - keep resyncing them on every run.
-            existing_meta["title"] = v["title"]
-            existing_meta["duration"] = v.get("duration")
-    save_json(VIDEOS_PATH, videos_meta)
+            video_upserts.append((
+                "UPDATE videos SET title=?, duration=? WHERE video_id=?",
+                (v["title"], v.get("duration"), vid),
+            ))
+    if video_upserts:
+        db.batch(video_upserts)
 
-    for author_id, rec in aggregate.items():
-        new_title = title_by_id.get(rec.get("video_id"))
-        if new_title and rec.get("video_title") != new_title:
-            rec["video_title"] = new_title
-
-    new_ids = [v["id"] for v in current if v["id"] not in known and v["id"] not in pending]
-    retry_ids = list(pending.keys())
-    to_process = (new_ids + retry_ids)[:MAX_NEW_PER_RUN]
+    pending_ids = [vid for vid, r in existing_videos.items() if r["status"] == "pending"]
+    to_process = (new_ids + pending_ids)[:MAX_NEW_PER_RUN]
 
     if not to_process:
-        save_json(AGG_PATH, aggregate)
         log("no new or pending videos", LOG_PATH)
         trim_log()
         return
 
     have_cookies = os.path.exists(COOKIES_SECRET)
 
+    author_rows = db.execute("SELECT author_id, current_name, current_photo, updated_ts FROM authors")
+    author_names = {
+        r["author_id"]: {"n": r["current_name"], "ts": r["updated_ts"], "p": r["current_photo"], "h": []}
+        for r in author_rows
+    }
+    for r in db.execute("SELECT author_id, old_name FROM author_name_history"):
+        entry = author_names.setdefault(r["author_id"], {"n": None, "ts": 0, "p": None, "h": []})
+        entry["h"].append(r["old_name"])
+
     for vid in to_process:
-        title = title_by_id.get(vid) or pending.get(vid, {}).get("title", "")
+        title = title_by_id.get(vid) or (existing_videos.get(vid) or {}).get("title") or ""
+        attempts_before = (existing_videos.get(vid) or {}).get("attempts") or 0
+
         chat_file, reason = try_download(vid, use_cookies=False)
         used_cookies = False
         if chat_file is None and have_cookies:
@@ -240,40 +232,55 @@ def main():
 
         if chat_file is None:
             log(f"{vid} FAILED (cookies_tried={used_cookies}) -> pending: {reason}", LOG_PATH)
-            prev = pending.get(vid, {})
-            pending[vid] = {
-                "title": title,
-                "attempts": prev.get("attempts", 0) + 1,
-                "cookies_tried": used_cookies,
-                "last_error": reason,
-            }
-            save_json(PENDING_PATH, pending)
+            db.execute(
+                "UPDATE videos SET status='pending', attempts=?, last_error=? WHERE video_id=?",
+                (attempts_before + 1, reason, vid),
+            )
             continue
 
-        msg_count, new_authors, all_messages = process_video(
-            vid, title, chat_file, aggregate, parts_result, author_names
-        )
+        touched_authors = set()
+        msg_count, new_authors, all_messages = process_video(chat_file, author_names, touched_authors)
         try:
             os.remove(chat_file)
         except OSError:
             pass
 
-        os.makedirs(COMMENTS_DIR, exist_ok=True)
-        save_json(os.path.join(COMMENTS_DIR, f"{vid}.json"), all_messages)
-
-        known.add(vid)
-        pending.pop(vid, None)
+        stmts = []
+        for m in all_messages:
+            parts_json = json.dumps(m["p"], ensure_ascii=False) if m.get("p") else None
+            stmts.append((
+                "INSERT INTO messages"
+                "(video_id,author_id,author_name,ts,offset_sec,kind,text,parts_json)"
+                " VALUES (?,?,?,?,?,?,?,?)",
+                (vid, m["author_id"], m["a"], m["t"], m["o"], m["k"], m["m"], parts_json),
+            ))
+        for author_id in touched_authors:
+            info = author_names[author_id]
+            # current_name is kept as-is (can be None): the site's display-name
+            # fallback (current name -> name on the first message -> "(不明)")
+            # only works if an unknown current name stays NULL, not "(不明)"
+            # (a truthy string would short-circuit that fallback chain).
+            stmts.append((
+                "INSERT OR REPLACE INTO authors(author_id,current_name,current_photo,updated_ts)"
+                " VALUES (?,?,?,?)",
+                (author_id, info["n"], info["p"], info["ts"]),
+            ))
+            for old_name in info["h"]:
+                stmts.append((
+                    "INSERT OR REPLACE INTO author_name_history(author_id,old_name) VALUES (?,?)",
+                    (author_id, old_name),
+                ))
+        video_set_clause = "status='known', attempts=0, last_error=NULL"
         if used_cookies:
-            member_videos.add(vid)
-            save_json(MEMBER_PATH, sorted(member_videos))
-        save_json(KNOWN_PATH, sorted(known))
-        save_json(PENDING_PATH, pending)
-        save_json(AGG_PATH, aggregate)
-        save_json(PARTS_PATH, parts_result)
-        save_json(AUTHOR_NAMES_PATH, author_names)
-        log(f"{vid} ok msgs={msg_count} new_authors={new_authors} total_users={len(aggregate)} title={title[:40]}", LOG_PATH)
+            video_set_clause += ", is_member=1"
+        stmts.append((f"UPDATE videos SET {video_set_clause} WHERE video_id=?", (vid,)))
 
-    log(f"=== done: {len(to_process)} candidates, {len(known)} known, {len(pending)} pending ===", LOG_PATH)
+        for i in range(0, len(stmts), 500):
+            db.batch(stmts[i:i + 500])
+
+        log(f"{vid} ok msgs={msg_count} new_authors={new_authors} title={title[:40]}", LOG_PATH)
+
+    log(f"=== done: {len(to_process)} candidates ===", LOG_PATH)
     trim_log()
 
 

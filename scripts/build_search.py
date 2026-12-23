@@ -1,58 +1,65 @@
 """Build docs/search/index.html + docs/search/data.json: a full-comment search page,
 separate from the first-comment ledger (docs/index.html).
 
-data/comments/<video_id>.json holds every message of that archive (written by
-update_data.py as new archives are found, and backfilled once for existing ones by
-backfill_comments.py). This script just concatenates all of them into one compact
-JSON file that the search page's JS loads client-side.
+Reads every message from the Turso DB's `messages` table (paginated by id, since
+there are 300k+ rows) and concatenates them into one compact JSON file that the
+search page's JS loads client-side.
 """
-import glob
 import json
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import load_json
+import db
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(BASE, "data")
-COMMENTS_DIR = os.path.join(DATA, "comments")
-VIDEOS_PATH = os.path.join(DATA, "videos.json")
-MEMBER_PATH = os.path.join(DATA, "member_videos.json")
 TEMPLATE_PATH = os.path.join(BASE, "search_template.html")
 OUT_DIR = os.path.join(BASE, "docs", "search")
 OUT_HTML = os.path.join(OUT_DIR, "index.html")
 OUT_DATA = os.path.join(OUT_DIR, "data.json")
+PAGE_SIZE = 5000
 
 
 def main():
-    videos_meta = load_json(VIDEOS_PATH, [])
-    title_by_id = {v["id"]: v.get("title", "") for v in videos_meta}
-    member_videos = set(load_json(MEMBER_PATH, []))
+    video_rows = db.execute(
+        "SELECT video_id, title, is_member FROM videos"
+        " WHERE status='known' AND EXISTS (SELECT 1 FROM messages m WHERE m.video_id = videos.video_id)"
+        " ORDER BY video_id"
+    )
 
     video_list = []
     video_index = {}
-    messages = []
-
-    comment_files = sorted(glob.glob(os.path.join(COMMENTS_DIR, "*.json")))
-    for path in comment_files:
-        vid = os.path.splitext(os.path.basename(path))[0]
-        msgs = load_json(path, [])
-        if not msgs:
-            continue
+    for r in video_rows:
+        vid = r["video_id"]
         idx = len(video_list)
         video_index[vid] = idx
-        entry = {"id": vid, "t": title_by_id.get(vid, vid)}
-        if vid in member_videos:
+        entry = {"id": vid, "t": r.get("title") or vid}
+        if r.get("is_member"):
             entry["mem"] = True
         video_list.append(entry)
-        for m in msgs:
-            rec = {"v": idx, "a": m["a"], "d": m["t"], "m": m["m"], "o": m["o"]}
-            if m.get("k") and m["k"] != "チャット":
-                rec["k"] = m["k"]
-            if m.get("p"):
-                rec["p"] = m["p"]
+
+    messages = []
+    last_id = 0
+    while True:
+        rows = db.execute(
+            "SELECT id, video_id, author_name, ts, offset_sec, kind, text, parts_json"
+            " FROM messages WHERE id > ? ORDER BY id LIMIT ?",
+            (last_id, PAGE_SIZE),
+        )
+        if not rows:
+            break
+        for m in rows:
+            idx = video_index.get(m["video_id"])
+            if idx is None:
+                continue
+            rec = {"v": idx, "a": m["author_name"], "d": m["ts"], "m": m["text"], "o": m["offset_sec"]}
+            if m.get("kind") and m["kind"] != "チャット":
+                rec["k"] = m["kind"]
+            if m.get("parts_json"):
+                rec["p"] = json.loads(m["parts_json"])
             messages.append(rec)
+        last_id = rows[-1]["id"]
+        print(f"  fetched {len(messages)} messages so far...", flush=True)
 
     messages.sort(key=lambda r: r["d"])
     search_data = {"videos": video_list, "messages": messages}
