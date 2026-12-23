@@ -143,3 +143,13 @@
 [youtube] k-QjH_wkSGU: Downloading webpage
 [youtube] k-QjH_wkSGU: Downloading visionos player API JSON
 [2026-12-24 01:48:39] === done: 1 candidates ===
+[2026-12-23 17:02:46] === checking channel for new archives ===
+[2026-12-23 17:02:57] k-QjH_wkSGU FAILED (cookies_tried=True) -> pending: 喚ホールディングス (or any higher level). Join this YouTube channel from your computer or mobile app.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=k-QjH_wkSGU
+[youtube] k-QjH_wkSGU: Downloading webpage
+[youtube] k-QjH_wkSGU: Downloading initial data API JSON
+[youtube] k-QjH_wkSGU: Downloading tv downgraded client config
+[youtube] k-QjH_wkSGU: Downloading player e03ac44d-tcl
+[youtube] k-QjH_wkSGU: Downloading tv downgraded player API JSON
+[youtube] k-QjH_wkSGU: Downloading web player API JSON
+[2026-12-23 17:02:57] === done: 1 candidates ===
