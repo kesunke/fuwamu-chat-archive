@@ -39,9 +39,6 @@ jobs:
       - name: Rebuild site
         run: python scripts/build_site.py
 
-      - name: Rebuild full-comment search page
-        run: python scripts/build_search.py
-
       - name: Clean up secrets/temp
         if: always()
         run: rm -f cookies_secret.txt cookies_working.txt

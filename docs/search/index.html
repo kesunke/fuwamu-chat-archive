@@ -197,7 +197,7 @@
     <div>
       <div class="eyebrow">宵夢ふわむ Ch. ・ 配信チャット分析</div>
       <h1>全コメント検索</h1>
-      <p class="sub">全アーカイブ配信のチャットログから、キーワードに一致する発言をすべて検索できます（初めての一言だけに絞った <a href="../">初コメ記録帳</a> とは別の、全文検索です）。初回アクセス時のみ全データを読み込むため、数秒かかる場合があります。</p>
+      <p class="sub">全アーカイブ配信のチャットログから、キーワードに一致する発言をすべて検索できます（初めての一言だけに絞った <a href="../">初コメ記録帳</a> とは別の、全文検索です）。</p>
     </div>
   </div>
 
@@ -208,7 +208,7 @@
     <div class="chips" id="chips"></div>
   </div>
 
-  <p class="count-line" id="countLine">データを読み込み中…</p>
+  <p class="count-line" id="countLine">検索語を入力してください（コメント本文・ユーザー名が対象）</p>
   <div class="pager" id="pagerTop"></div>
 
   <div class="tablewrap" id="resultsView">
@@ -222,7 +222,7 @@
         </tr>
       </thead>
       <tbody id="tbody">
-        <tr><td colspan="4" class="empty">読み込み中…</td></tr>
+        <tr><td colspan="4" class="empty">検索語を入力してください</td></tr>
       </tbody>
     </table>
   </div>
@@ -236,15 +236,13 @@
 
 <script>
 (function(){
-  var allMessages = [];
-  var videos = [];
-  var visibleMessages = [];
-  var filtered = [];
+  var API_BASE = "https://fuwamu-search-api.kesunke.workers.dev";
   var page = 1;
   var pageSize = 50;
   var activeKind = "all";
   var searchTerm = "";
   var showMember = /[?&]member=true(&|$)/.test(location.search);
+  var currentRequest = 0;
 
   var KIND_CLASS = {
     "チャット": "k-chat",
@@ -280,12 +278,9 @@
 
   function buildChips(){
     var order = ["all","チャット","スパチャ","スパチャ(スタンプ)","新規メンバー","ギフト受領","ギフト購入"];
-    var present = {};
-    allMessages.forEach(function(r){ present[r.k || "チャット"] = true; });
     var labels = { all: "すべて" };
     chipsEl.innerHTML = "";
     order.forEach(function(key){
-      if(key !== "all" && !present[key]) return;
       var btn = document.createElement('button');
       btn.className = 'chip' + (key === activeKind ? ' active' : '');
       btn.textContent = labels[key] || kindLabel(key);
@@ -295,33 +290,10 @@
         page = 1;
         document.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
         btn.classList.add('active');
-        applyFilter();
+        doSearch();
       });
       chipsEl.appendChild(btn);
     });
-  }
-
-  function rowMatches(r, term){
-    if(r.a.toLowerCase().indexOf(term) !== -1) return true;
-    if(r.m && r.m.toLowerCase().indexOf(term) !== -1) return true;
-    return false;
-  }
-
-  function applyFilter(){
-    var term = searchTerm.trim().toLowerCase();
-    if(!term){
-      filtered = [];
-      page = 1;
-      renderPage();
-      return;
-    }
-    filtered = visibleMessages.filter(function(r){
-      if(activeKind !== "all" && (r.k || "チャット") !== activeKind) return false;
-      if(!rowMatches(r, term)) return false;
-      return true;
-    });
-    page = 1;
-    renderPage();
   }
 
   function renderMessage(r){
@@ -356,14 +328,46 @@
       el.querySelectorAll('button[data-p]').forEach(function(btn){
         btn.addEventListener('click', function(){
           page = parseInt(btn.dataset.p, 10);
-          renderPage();
+          doSearch();
           window.scrollTo({top:0, behavior:'smooth'});
         });
       });
     });
   }
 
-  function renderPage(){
+  function renderResults(data){
+    var total = data.total;
+    var results = data.results;
+    var pages = Math.max(1, Math.ceil(total / pageSize));
+    if(page > pages){
+      page = pages;
+      doSearch();
+      return;
+    }
+    var start = (page-1) * pageSize;
+
+    countLine.textContent = total.toLocaleString('ja-JP') + " 件中 " +
+      (total === 0 ? 0 : start+1) + "–" + Math.min(start+pageSize, total) + " 件を表示";
+
+    if(results.length === 0){
+      tbody.innerHTML = '<tr><td colspan="4" class="empty">該当するコメントが見つかりませんでした</td></tr>';
+    } else {
+      tbody.innerHTML = results.map(function(r){
+        var kc = KIND_CLASS[r.k || "チャット"] || 'k-chat';
+        var link = 'https://youtu.be/' + r.video_id + '?t=' + (r.o || 0) + 's';
+        return '<tr>' +
+          '<td class="when">'+ esc(fmtDate(r.d)) +'<br><span class="badge '+kc+'">'+ esc(kindLabel(r.k || "チャット")) +'</span></td>' +
+          '<td class="uname">'+ esc(r.a) +'</td>' +
+          '<td class="msg">'+ renderMessage(r) +'</td>' +
+          '<td class="video"><span class="title">'+ esc(r.video_title || "") + (r.is_member ? ' <span class="badge mem-only">メンバー限定</span>' : '') +'</span>' +
+            '<a href="'+ esc(link) +'" target="_blank" rel="noopener">▶ この瞬間を見る</a></td>' +
+          '</tr>';
+      }).join('');
+    }
+    renderPager(pages);
+  }
+
+  function doSearch(){
     var term = searchTerm.trim();
     if(!term){
       countLine.textContent = "検索語を入力してください（コメント本文・ユーザー名が対象）";
@@ -372,53 +376,33 @@
       pagerTop.innerHTML = "";
       return;
     }
-    var total = filtered.length;
-    var pages = Math.max(1, Math.ceil(total / pageSize));
-    if(page > pages) page = pages;
-    var start = (page-1) * pageSize;
-    var slice = filtered.slice(start, start + pageSize);
-
-    countLine.textContent = total.toLocaleString('ja-JP') + " 件中 " +
-      (total === 0 ? 0 : start+1) + "–" + Math.min(start+pageSize, total) + " 件を表示";
-
-    if(slice.length === 0){
-      tbody.innerHTML = '<tr><td colspan="4" class="empty">該当するコメントが見つかりませんでした</td></tr>';
-    } else {
-      tbody.innerHTML = slice.map(function(r){
-        var kc = KIND_CLASS[r.k || "チャット"] || 'k-chat';
-        var v = videos[r.v] || {};
-        var link = 'https://youtu.be/' + v.id + '?t=' + (r.o || 0) + 's';
-        return '<tr>' +
-          '<td class="when">'+ esc(fmtDate(r.d)) +'<br><span class="badge '+kc+'">'+ esc(kindLabel(r.k || "チャット")) +'</span></td>' +
-          '<td class="uname">'+ esc(r.a) +'</td>' +
-          '<td class="msg">'+ renderMessage(r) +'</td>' +
-          '<td class="video"><span class="title">'+ esc(v.t || "") + (v.mem ? ' <span class="badge mem-only">メンバー限定</span>' : '') +'</span>' +
-            '<a href="'+ esc(link) +'" target="_blank" rel="noopener">▶ この瞬間を見る</a></td>' +
-          '</tr>';
-      }).join('');
-    }
-    renderPager(pages);
+    var reqId = ++currentRequest;
+    countLine.textContent = "検索中…";
+    var url = API_BASE + '/search?q=' + encodeURIComponent(term) +
+      '&kind=' + encodeURIComponent(activeKind) +
+      '&member=' + (showMember ? '1' : '0') +
+      '&page=' + page;
+    fetch(url).then(function(r){
+      if(!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function(data){
+      if(reqId !== currentRequest) return;
+      renderResults(data);
+    }).catch(function(err){
+      if(reqId !== currentRequest) return;
+      countLine.textContent = "";
+      tbody.innerHTML = '<tr><td colspan="4" class="empty">検索に失敗しました: '+esc(err.message)+'</td></tr>';
+    });
   }
 
   var searchTimer;
   searchInput.addEventListener('input', function(e){
     clearTimeout(searchTimer);
     var val = e.target.value;
-    searchTimer = setTimeout(function(){ searchTerm = val; applyFilter(); }, 150);
+    searchTimer = setTimeout(function(){ searchTerm = val; page = 1; doSearch(); }, 250);
   });
 
-  fetch('data.json').then(function(r){ return r.json(); }).then(function(data){
-    videos = data.videos || [];
-    allMessages = data.messages || [];
-    visibleMessages = showMember ? allMessages : allMessages.filter(function(r){
-      var v = videos[r.v];
-      return !(v && v.mem);
-    });
-    buildChips();
-    renderPage();
-  }).catch(function(err){
-    countLine.textContent = "";
-    tbody.innerHTML = '<tr><td colspan="4" class="empty">データの読み込みに失敗しました: '+esc(err.message)+'</td></tr>';
-  });
+  buildChips();
+  doSearch();
 })();
 </script>

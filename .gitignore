@@ -3,3 +3,6 @@ cookies_secret.txt
 cookies_working.txt
 *.part
 *.part-Frag*
+worker/.dev.vars
+worker/node_modules/
+worker/.wrangler/

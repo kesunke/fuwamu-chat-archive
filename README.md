@@ -5,16 +5,21 @@ Aggregates each viewer's earliest-ever chat comment across the archived live str
 ## How it works
 
 All chat data lives in a [Turso](https://turso.tech/) (libSQL) database, queried over its
-HTTP API via `scripts/db.py` (plain `requests`, no native client needed). `docs/index.html`
-and `docs/search/` are still static files generated from that database and published as-is
-via GitHub Pages — nothing in the browser talks to the database directly.
+HTTP API (plain `requests`/`fetch`, no native client needed).
+
+- `docs/index.html` (first-comment ledger) is a static file generated from the DB and
+  published as-is via GitHub Pages.
+- `docs/search/` (full-comment search) is a static shell that queries a small Cloudflare
+  Worker (`worker/`) on every search, which in turn queries the DB directly and returns
+  just that page of results. This avoids shipping the entire (ever-growing) messages table
+  to the browser just to search it.
 
 - `scripts/db.py` — thin wrapper around Turso's HTTP API (reads `TURSO_DATABASE_URL` / `TURSO_AUTH_TOKEN`)
 - `scripts/update_data.py` — checks the channel's stream list and fetches chat **only for archives not yet processed**, inserting new messages/authors into the DB
 - `scripts/build_site.py` — regenerates `docs/index.html` (the first-comment ledger) from the DB and `template.html`
-- `scripts/build_search.py` — regenerates `docs/search/` (the full-comment search page) from the DB and `search_template.html`
 - `scripts/migrate_to_db.py` — one-time script that populated the DB from this project's original JSON-file storage (kept for reference; refuses to re-run once `messages` is non-empty)
-- `.github/workflows/update.yml` — runs `update_data.py` + both build scripts daily at 00:00 JST via GitHub Actions, committing and pushing any changes to `docs/`
+- `worker/` — Cloudflare Worker backing `docs/search/`'s search box (`GET /search?q=...&kind=...&member=...&page=...`); deployed manually with `npx wrangler deploy` from that directory, not by CI
+- `.github/workflows/update.yml` — runs `update_data.py` + `build_site.py` daily at 00:00 JST via GitHub Actions, committing and pushing any changes to `docs/`
 
 ## Enabling GitHub Pages (one-time, manual)
 
@@ -28,6 +33,23 @@ The site will be live at `https://kesunke.github.io/fuwamu-chat-archive/` within
 1. Create a Turso database and an auth token with write access.
 2. Add two repository secrets (Settings → Secrets and variables → Actions): `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN`.
 3. For local runs, set the same two values as environment variables.
+
+## Search API setup (one-time, manual)
+
+The search page's Worker (`worker/`) needs its own copy of the Turso credentials, set as
+Cloudflare Worker secrets (not GitHub secrets):
+
+```
+cd worker
+npm install
+npx wrangler login
+npx wrangler secret put TURSO_DATABASE_URL
+npx wrangler secret put TURSO_AUTH_TOKEN
+npx wrangler deploy
+```
+
+If redeploying after editing `worker/src/index.js`, just re-run `npx wrangler deploy` — the
+secrets persist across deploys.
 
 ## Member-only streams (optional)
 
