@@ -165,3 +165,13 @@
 [youtube] k-QjH_wkSGU: Downloading webpage
 [youtube] k-QjH_wkSGU: Downloading visionos player API JSON
 [2026-12-24 20:32:23] === done: 1 candidates ===
+[2026-12-25 20:29:15] === checking channel for new archives ===
+[2026-12-25 20:29:26] tVMSrmr-ZGM FAILED (cookies_tried=True) -> pending: ERROR: [youtube] tVMSrmr-ZGM: This video is available to this channel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=tVMSrmr-ZGM
+[youtube] tVMSrmr-ZGM: Downloading webpage
+[youtube] tVMSrmr-ZGM: Downloading visionos player API JSON
+[2026-12-25 20:29:28] k-QjH_wkSGU FAILED (cookies_tried=True) -> pending: ERROR: [youtube] k-QjH_wkSGU: This video is available to this channel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=k-QjH_wkSGU
+[youtube] k-QjH_wkSGU: Downloading webpage
+[youtube] k-QjH_wkSGU: Downloading visionos player API JSON
+[2026-12-25 20:29:29] === done: 2 candidates ===
