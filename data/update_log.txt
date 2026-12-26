@@ -212,3 +212,13 @@
 [2026-12-26 04:28:15] === done: 2 candidates ===
 [2026-12-26 04:45:31] === checking channel for new archives ===
 [2026-12-26 04:45:36] no new or pending videos
+[2026-12-26 08:10:05] === checking channel for new archives ===
+[2026-12-26 08:10:15] P4pP5SrF9ko FAILED (cookies_tried=True) -> pending:  pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://www.youtube.com/watch?v=P4pP5SrF9ko
+[youtube] P4pP5SrF9ko: Downloading webpage
+[youtube] P4pP5SrF9ko: Downloading tv samsung client config
+[youtube] P4pP5SrF9ko: Downloading player e03ac44d-tcl
+[youtube] P4pP5SrF9ko: Downloading tv samsung player API JSON
+[youtube] P4pP5SrF9ko: Downloading visionos player API JSON
+[2026-12-26 08:10:15] yt_cookies: rotated cookie saved to DB
+[2026-12-26 08:10:15] === done: 1 candidates ===
