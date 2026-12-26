@@ -192,3 +192,21 @@
 [youtube] tVMSrmr-ZGM: Downloading visionos player API JSON
 [2026-12-26 04:22:23] yt_cookies: rotated cookie saved to DB
 [2026-12-26 04:22:23] === done: 2 candidates ===
+[2026-12-26 04:28:01] === checking channel for new archives ===
+[2026-12-26 04:28:06] yt_cookies: new YT_COOKIES secret detected, using it
+[2026-12-26 04:28:11] k-QjH_wkSGU FAILED (cookies_tried=True) -> pending: ERROR: [youtube] k-QjH_wkSGU: Requested format is not available. Use --list-formats for a list of available formats
+[youtube] Extracting URL: https://www.youtube.com/watch?v=k-QjH_wkSGU
+[youtube] k-QjH_wkSGU: Downloading webpage
+[youtube] k-QjH_wkSGU: Downloading tv downgraded client config
+[youtube] k-QjH_wkSGU: Downloading player e03ac44d-tcl
+[youtube] k-QjH_wkSGU: Downloading tv downgraded player API JSON
+[info] k-QjH_wkSGU: Downloading subtitles: live_chat
+[2026-12-26 04:28:14] tVMSrmr-ZGM FAILED (cookies_tried=True) -> pending: ERROR: [youtube] tVMSrmr-ZGM: Requested format is not available. Use --list-formats for a list of available formats
+[youtube] Extracting URL: https://www.youtube.com/watch?v=tVMSrmr-ZGM
+[youtube] tVMSrmr-ZGM: Downloading webpage
+[youtube] tVMSrmr-ZGM: Downloading tv downgraded client config
+[youtube] tVMSrmr-ZGM: Downloading player e03ac44d-tcl
+[youtube] tVMSrmr-ZGM: Downloading tv downgraded player API JSON
+[info] tVMSrmr-ZGM: Downloading subtitles: live_chat
+[2026-12-26 04:28:15] yt_cookies: rotated cookie saved to DB
+[2026-12-26 04:28:15] === done: 2 candidates ===
