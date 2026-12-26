@@ -55,7 +55,7 @@ secrets persist across deploys.
 
 If a new archive is members-only, the plain (unauthenticated) chat fetch fails and the video is parked with `status = 'pending'` in the `videos` table. To fetch those too, add a repository secret named `YT_COOKIES` (Settings → Secrets and variables → Actions) containing the full contents of a `cookies.txt` file exported with a browser extension (e.g. "Get cookies.txt LOCALLY").
 
-These cookies expire over time. If new members-only streams keep failing, re-export `cookies.txt` and update the secret. A failure never blocks other archives or the site rebuild — the video just stays pending and is retried automatically next time a valid cookie is available.
+Once seeded, the cookie keeps itself alive: `update_data.py` stores the working cookie in the DB (`settings` table) and overwrites it there with whatever yt-dlp rotates it to after each run, so a session renews itself as long as members-only videos keep showing up. The `YT_COOKIES` secret only matters again if the session ever gets fully invalidated (sign-out, password change, etc.) — re-export `cookies.txt` and update the secret, and the next run detects the changed secret and adopts it over the stale DB copy. A failure never blocks other archives or the site rebuild — the video just stays pending and is retried automatically next time a valid cookie is available.
 
 ## Running manually
 

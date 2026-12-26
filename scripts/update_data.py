@@ -5,10 +5,10 @@ Only touches videos whose DB status is not already 'known' (and retries any
 video parked as 'pending' because member-only auth failed).
 Never re-scans the whole channel history.
 """
+import hashlib
 import json
 import locale
 import os
-import shutil
 import subprocess
 import sys
 
@@ -208,7 +208,40 @@ def main():
         trim_log()
         return
 
-    have_cookies = os.path.exists(COOKIES_SECRET)
+    # Cookies are kept fresh in the DB (`settings.yt_cookies`) instead of being
+    # re-supplied by hand every time they go stale: yt-dlp rewrites the cookie
+    # jar in place as YouTube rotates session cookies, and we persist that back
+    # to the DB after each run so a session keeps renewing itself as long as it's
+    # used regularly. The YT_COOKIES repo secret (-> cookies_secret.txt) still
+    # exists as the initial seed and as a manual recovery path if the DB-held
+    # session ever gets fully invalidated (sign-out, password change, etc.): we
+    # detect "the user just updated the secret" by hashing it, so a fresh secret
+    # always overrides a stale DB-held cookie, but an unchanged secret doesn't
+    # keep clobbering rotation progress that's moved on since it was seeded.
+    db.execute("CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT)")
+    settings = {
+        r["key"]: r["value"]
+        for r in db.execute(
+            "SELECT key, value FROM settings WHERE key IN ('yt_cookies', 'yt_cookies_seed_hash')"
+        )
+    }
+    db_cookies = settings.get("yt_cookies")
+    seed_hash = settings.get("yt_cookies_seed_hash")
+
+    secret_cookies = None
+    if os.path.exists(COOKIES_SECRET):
+        with open(COOKIES_SECRET, encoding="utf-8") as f:
+            secret_cookies = f.read()
+    secret_hash = hashlib.sha256(secret_cookies.encode("utf-8")).hexdigest() if secret_cookies else None
+    reseeded = secret_cookies is not None and secret_hash != seed_hash
+
+    cookies_text = secret_cookies if reseeded else (db_cookies or secret_cookies)
+    have_cookies = cookies_text is not None
+    if have_cookies:
+        with open(COOKIES_WORKING, "w", encoding="utf-8") as f:
+            f.write(cookies_text)
+        if reseeded:
+            log("yt_cookies: new YT_COOKIES secret detected, using it", LOG_PATH)
 
     author_rows = db.execute("SELECT author_id, current_name, current_photo, updated_ts FROM authors")
     author_names = {
@@ -226,7 +259,6 @@ def main():
         chat_file, reason = try_download(vid, use_cookies=False)
         used_cookies = False
         if chat_file is None and have_cookies:
-            shutil.copyfile(COOKIES_SECRET, COOKIES_WORKING)
             chat_file, reason = try_download(vid, use_cookies=True)
             used_cookies = True
 
@@ -279,6 +311,23 @@ def main():
             db.batch(stmts[i:i + 500])
 
         log(f"{vid} ok msgs={msg_count} new_authors={new_authors} title={title[:40]}", LOG_PATH)
+
+    if have_cookies and os.path.exists(COOKIES_WORKING):
+        with open(COOKIES_WORKING, encoding="utf-8") as f:
+            updated_cookies = f.read()
+        setting_updates = []
+        if updated_cookies != cookies_text:
+            setting_updates.append(("yt_cookies", updated_cookies))
+        if reseeded:
+            setting_updates.append(("yt_cookies_seed_hash", secret_hash))
+        for key, value in setting_updates:
+            db.execute(
+                "INSERT INTO settings(key, value) VALUES (?, ?)"
+                " ON CONFLICT(key) DO UPDATE SET value=excluded.value",
+                (key, value),
+            )
+        if any(key == "yt_cookies" for key, _ in setting_updates):
+            log("yt_cookies: rotated cookie saved to DB", LOG_PATH)
 
     log(f"=== done: {len(to_process)} candidates ===", LOG_PATH)
     trim_log()
