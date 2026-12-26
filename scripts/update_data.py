@@ -277,15 +277,12 @@ def main():
         except OSError:
             pass
 
+        # Authors must be upserted before any message referencing them: stmts
+        # are flushed to the DB in chunks of 500 (each its own transaction),
+        # and messages.author_id has an immediately-enforced FK against
+        # authors.author_id, so a first-time commenter's message landing in
+        # an earlier chunk than their own author row would violate it.
         stmts = []
-        for m in all_messages:
-            parts_json = json.dumps(m["p"], ensure_ascii=False) if m.get("p") else None
-            stmts.append((
-                "INSERT INTO messages"
-                "(video_id,author_id,author_name,ts,offset_sec,kind,text,parts_json)"
-                " VALUES (?,?,?,?,?,?,?,?)",
-                (vid, m["author_id"], m["a"], m["t"], m["o"], m["k"], m["m"], parts_json),
-            ))
         for author_id in touched_authors:
             info = author_names[author_id]
             # current_name is kept as-is (can be None): the site's display-name
@@ -302,6 +299,14 @@ def main():
                     "INSERT OR REPLACE INTO author_name_history(author_id,old_name) VALUES (?,?)",
                     (author_id, old_name),
                 ))
+        for m in all_messages:
+            parts_json = json.dumps(m["p"], ensure_ascii=False) if m.get("p") else None
+            stmts.append((
+                "INSERT INTO messages"
+                "(video_id,author_id,author_name,ts,offset_sec,kind,text,parts_json)"
+                " VALUES (?,?,?,?,?,?,?,?)",
+                (vid, m["author_id"], m["a"], m["t"], m["o"], m["k"], m["m"], parts_json),
+            ))
         video_set_clause = "status='known', attempts=0, last_error=NULL"
         if used_cookies:
             video_set_clause += ", is_member=1"
