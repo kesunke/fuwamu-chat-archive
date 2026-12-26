@@ -24,7 +24,9 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          # yt-dlp's EJS JS-challenge solver (needed to fetch member-only
+          # formats when cookies are used) requires Node >= 22.0.0.
+          node-version: "22"
 
       - name: Install dependencies
         run: pip install -U yt-dlp requests
