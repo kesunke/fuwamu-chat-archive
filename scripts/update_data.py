@@ -258,6 +258,14 @@ def main():
 
         chat_file, reason = try_download(vid, use_cookies=False)
         used_cookies = False
+        # Whether cookies were *needed* to get past YouTube's bot-check isn't
+        # the same as the video actually being members-only: YouTube has
+        # started demanding cookies for ordinary public videos too. The
+        # reliable signal is the specific "members-only" error the no-cookies
+        # attempt gets back for a genuinely gated video.
+        is_member_video = reason is not None and (
+            "members-only" in reason or "channel's members" in reason
+        )
         if chat_file is None and have_cookies:
             chat_file, reason = try_download(vid, use_cookies=True)
             used_cookies = True
@@ -308,7 +316,7 @@ def main():
                 (vid, m["author_id"], m["a"], m["t"], m["o"], m["k"], m["m"], parts_json),
             ))
         video_set_clause = "status='known', attempts=0, last_error=NULL"
-        if used_cookies:
+        if is_member_video:
             video_set_clause += ", is_member=1"
         stmts.append((f"UPDATE videos SET {video_set_clause} WHERE video_id=?", (vid,)))
 
