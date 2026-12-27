@@ -210,3 +210,55 @@
 [info] tVMSrmr-ZGM: Downloading subtitles: live_chat
 [2026-12-26 04:28:15] yt_cookies: rotated cookie saved to DB
 [2026-12-26 04:28:15] === done: 2 candidates ===
+[2026-12-26 04:45:31] === checking channel for new archives ===
+[2026-12-26 04:45:36] no new or pending videos
+[2026-12-26 08:10:05] === checking channel for new archives ===
+[2026-12-26 08:10:15] P4pP5SrF9ko FAILED (cookies_tried=True) -> pending:  pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://www.youtube.com/watch?v=P4pP5SrF9ko
+[youtube] P4pP5SrF9ko: Downloading webpage
+[youtube] P4pP5SrF9ko: Downloading tv samsung client config
+[youtube] P4pP5SrF9ko: Downloading player e03ac44d-tcl
+[youtube] P4pP5SrF9ko: Downloading tv samsung player API JSON
+[youtube] P4pP5SrF9ko: Downloading visionos player API JSON
+[2026-12-26 08:10:15] yt_cookies: rotated cookie saved to DB
+[2026-12-26 08:10:15] === done: 1 candidates ===
+[2026-12-26 19:21:27] === checking channel for new archives ===
+[2026-12-26 19:21:37] RdnstfVDvRY FAILED (cookies_tried=True) -> pending:  pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://www.youtube.com/watch?v=RdnstfVDvRY
+[youtube] RdnstfVDvRY: Downloading webpage
+[youtube] RdnstfVDvRY: Downloading tv samsung client config
+[youtube] RdnstfVDvRY: Downloading player e03ac44d-tcl
+[youtube] RdnstfVDvRY: Downloading tv samsung player API JSON
+[youtube] RdnstfVDvRY: Downloading visionos player API JSON
+[2026-12-26 19:21:40] P4pP5SrF9ko FAILED (cookies_tried=True) -> pending:  pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://www.youtube.com/watch?v=P4pP5SrF9ko
+[youtube] P4pP5SrF9ko: Downloading webpage
+[youtube] P4pP5SrF9ko: Downloading tv samsung client config
+[youtube] P4pP5SrF9ko: Downloading player e03ac44d-tcl
+[youtube] P4pP5SrF9ko: Downloading tv samsung player API JSON
+[youtube] P4pP5SrF9ko: Downloading visionos player API JSON
+[2026-12-26 19:21:40] yt_cookies: rotated cookie saved to DB
+[2026-12-26 19:21:40] === done: 2 candidates ===
+[2026-12-27 07:46:08] === checking channel for new archives ===
+[2026-12-27 07:46:19] P4pP5SrF9ko FAILED (cookies_tried=True) -> pending:  pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://www.youtube.com/watch?v=P4pP5SrF9ko
+[youtube] P4pP5SrF9ko: Downloading webpage
+[youtube] P4pP5SrF9ko: Downloading tv samsung client config
+[youtube] P4pP5SrF9ko: Downloading player e03ac44d-tcl
+[youtube] P4pP5SrF9ko: Downloading tv samsung player API JSON
+[youtube] P4pP5SrF9ko: Downloading visionos player API JSON
+[2026-12-27 07:46:22] RdnstfVDvRY FAILED (cookies_tried=True) -> pending:  pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://www.youtube.com/watch?v=RdnstfVDvRY
+[youtube] RdnstfVDvRY: Downloading webpage
+[youtube] RdnstfVDvRY: Downloading tv samsung client config
+[youtube] RdnstfVDvRY: Downloading player e03ac44d-tcl
+[youtube] RdnstfVDvRY: Downloading tv samsung player API JSON
+[youtube] RdnstfVDvRY: Downloading visionos player API JSON
+[2026-12-27 07:46:23] yt_cookies: rotated cookie saved to DB
+[2026-12-27 07:46:23] === done: 2 candidates ===
+[2026-12-27 09:02:51] === checking channel for new archives ===
+[2026-12-27 09:02:57] yt_cookies: new YT_COOKIES secret detected, using it
+[2026-12-27 09:03:26] P4pP5SrF9ko ok msgs=956 new_authors=11 title=꒰ #ライドリクリスマス歌枠リレー ꒱ 16時～ 冬の懐メロに浸りたい夜更かし羊
+[2026-12-27 09:04:06] RdnstfVDvRY ok msgs=4073 new_authors=23 title=懐メロ多め❄ 冬の歌枠 Karaoke ❄凍える夜もあたたかい歌声と雰囲気でまっ
+[2026-12-27 09:04:07] yt_cookies: rotated cookie saved to DB
+[2026-12-27 09:04:07] === done: 2 candidates ===
