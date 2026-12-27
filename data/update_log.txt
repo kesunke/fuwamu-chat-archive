@@ -262,3 +262,20 @@
 [2026-12-27 09:04:06] RdnstfVDvRY ok msgs=4073 new_authors=23 title=懐メロ多め❄ 冬の歌枠 Karaoke ❄凍える夜もあたたかい歌声と雰囲気でまっ
 [2026-12-27 09:04:07] yt_cookies: rotated cookie saved to DB
 [2026-12-27 09:04:07] === done: 2 candidates ===
+[2026-12-27 19:34:51] === checking channel for new archives ===
+[2026-12-27 19:35:02] tzHpCVKK6IA FAILED (cookies_tried=True) -> pending:  pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://www.youtube.com/watch?v=tzHpCVKK6IA
+[youtube] tzHpCVKK6IA: Downloading webpage
+[youtube] tzHpCVKK6IA: Downloading tv samsung client config
+[youtube] tzHpCVKK6IA: Downloading player e03ac44d-tcl
+[youtube] tzHpCVKK6IA: Downloading tv samsung player API JSON
+[youtube] tzHpCVKK6IA: Downloading visionos player API JSON
+[2026-12-27 19:35:05] X9lvhs89Usw FAILED (cookies_tried=True) -> pending:  pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://www.youtube.com/watch?v=X9lvhs89Usw
+[youtube] X9lvhs89Usw: Downloading webpage
+[youtube] X9lvhs89Usw: Downloading tv samsung client config
+[youtube] X9lvhs89Usw: Downloading player e03ac44d-tcl
+[youtube] X9lvhs89Usw: Downloading tv samsung player API JSON
+[youtube] X9lvhs89Usw: Downloading visionos player API JSON
+[2026-12-27 19:35:05] yt_cookies: rotated cookie saved to DB
+[2026-12-27 19:35:05] === done: 2 candidates ===
