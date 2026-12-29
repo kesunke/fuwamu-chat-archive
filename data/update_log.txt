@@ -373,3 +373,97 @@
 [youtube] X9lvhs89Usw: Downloading visionos player API JSON
 [2026-12-29 00:09:36] yt_cookies: rotated cookie saved to DB
 [2026-12-29 00:09:36] === done: 13 candidates ===
+[2026-12-29 21:47:00] === checking channel for new archives ===
+[2026-12-29 21:47:10] tzHpCVKK6IA FAILED (cookies_tried=True) -> pending:  pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://www.youtube.com/watch?v=tzHpCVKK6IA
+[youtube] tzHpCVKK6IA: Downloading webpage
+[youtube] tzHpCVKK6IA: Downloading tv samsung client config
+[youtube] tzHpCVKK6IA: Downloading player e03ac44d-tcl
+[youtube] tzHpCVKK6IA: Downloading tv samsung player API JSON
+[youtube] tzHpCVKK6IA: Downloading visionos player API JSON
+[2026-12-29 21:47:12] X9lvhs89Usw FAILED (cookies_tried=True) -> pending:  pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[youtube] Extracting URL: https://www.youtube.com/watch?v=X9lvhs89Usw
+[youtube] X9lvhs89Usw: Downloading webpage
+[youtube] X9lvhs89Usw: Downloading tv samsung client config
+[youtube] X9lvhs89Usw: Downloading player e03ac44d-tcl
+[youtube] X9lvhs89Usw: Downloading tv samsung player API JSON
+[youtube] X9lvhs89Usw: Downloading visionos player API JSON
+[2026-12-29 21:47:15] pBvWaylL-KQ FAILED (cookies_tried=True) -> pending: annel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=pBvWaylL-KQ
+[youtube] pBvWaylL-KQ: Downloading webpage
+[youtube] pBvWaylL-KQ: Downloading tv samsung client config
+[youtube] pBvWaylL-KQ: Downloading player e03ac44d-tcl
+[youtube] pBvWaylL-KQ: Downloading tv samsung player API JSON
+[youtube] pBvWaylL-KQ: Downloading visionos player API JSON
+[2026-12-29 21:47:17] l2vTqu-g_as FAILED (cookies_tried=True) -> pending: annel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=l2vTqu-g_as
+[youtube] l2vTqu-g_as: Downloading webpage
+[youtube] l2vTqu-g_as: Downloading tv samsung client config
+[youtube] l2vTqu-g_as: Downloading player e03ac44d-tcl
+[youtube] l2vTqu-g_as: Downloading tv samsung player API JSON
+[youtube] l2vTqu-g_as: Downloading visionos player API JSON
+[2026-12-29 21:47:19] cQ-FCglpVIc FAILED (cookies_tried=True) -> pending: annel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=cQ-FCglpVIc
+[youtube] cQ-FCglpVIc: Downloading webpage
+[youtube] cQ-FCglpVIc: Downloading tv samsung client config
+[youtube] cQ-FCglpVIc: Downloading player e03ac44d-tcl
+[youtube] cQ-FCglpVIc: Downloading tv samsung player API JSON
+[youtube] cQ-FCglpVIc: Downloading visionos player API JSON
+[2026-12-29 21:47:22] BJo3diKYCq0 FAILED (cookies_tried=True) -> pending: annel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=BJo3diKYCq0
+[youtube] BJo3diKYCq0: Downloading webpage
+[youtube] BJo3diKYCq0: Downloading tv samsung client config
+[youtube] BJo3diKYCq0: Downloading player e03ac44d-tcl
+[youtube] BJo3diKYCq0: Downloading tv samsung player API JSON
+[youtube] BJo3diKYCq0: Downloading visionos player API JSON
+[2026-12-29 21:47:24] mNC05lXaivY FAILED (cookies_tried=True) -> pending: annel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=mNC05lXaivY
+[youtube] mNC05lXaivY: Downloading webpage
+[youtube] mNC05lXaivY: Downloading tv samsung client config
+[youtube] mNC05lXaivY: Downloading player e03ac44d-tcl
+[youtube] mNC05lXaivY: Downloading tv samsung player API JSON
+[youtube] mNC05lXaivY: Downloading visionos player API JSON
+[2026-12-29 21:47:27] PASici5maG4 FAILED (cookies_tried=True) -> pending: annel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=PASici5maG4
+[youtube] PASici5maG4: Downloading webpage
+[youtube] PASici5maG4: Downloading tv samsung client config
+[youtube] PASici5maG4: Downloading player e03ac44d-tcl
+[youtube] PASici5maG4: Downloading tv samsung player API JSON
+[youtube] PASici5maG4: Downloading visionos player API JSON
+[2026-12-29 21:47:29] Kxw4A5mE3KQ FAILED (cookies_tried=True) -> pending: annel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=Kxw4A5mE3KQ
+[youtube] Kxw4A5mE3KQ: Downloading webpage
+[youtube] Kxw4A5mE3KQ: Downloading tv samsung client config
+[youtube] Kxw4A5mE3KQ: Downloading player e03ac44d-tcl
+[youtube] Kxw4A5mE3KQ: Downloading tv samsung player API JSON
+[youtube] Kxw4A5mE3KQ: Downloading visionos player API JSON
+[2026-12-29 21:47:32] yqBDIt6SUFE FAILED (cookies_tried=True) -> pending: annel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=yqBDIt6SUFE
+[youtube] yqBDIt6SUFE: Downloading webpage
+[youtube] yqBDIt6SUFE: Downloading tv samsung client config
+[youtube] yqBDIt6SUFE: Downloading player e03ac44d-tcl
+[youtube] yqBDIt6SUFE: Downloading tv samsung player API JSON
+[youtube] yqBDIt6SUFE: Downloading visionos player API JSON
+[2026-12-29 21:47:34] oWqRnNs2Bh4 FAILED (cookies_tried=True) -> pending: annel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=oWqRnNs2Bh4
+[youtube] oWqRnNs2Bh4: Downloading webpage
+[youtube] oWqRnNs2Bh4: Downloading tv samsung client config
+[youtube] oWqRnNs2Bh4: Downloading player e03ac44d-tcl
+[youtube] oWqRnNs2Bh4: Downloading tv samsung player API JSON
+[youtube] oWqRnNs2Bh4: Downloading visionos player API JSON
+[2026-12-29 21:47:36] p8LNp_pswS0 FAILED (cookies_tried=True) -> pending: annel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=p8LNp_pswS0
+[youtube] p8LNp_pswS0: Downloading webpage
+[youtube] p8LNp_pswS0: Downloading tv samsung client config
+[youtube] p8LNp_pswS0: Downloading player e03ac44d-tcl
+[youtube] p8LNp_pswS0: Downloading tv samsung player API JSON
+[youtube] p8LNp_pswS0: Downloading visionos player API JSON
+[2026-12-29 21:47:39] Ff8WSD0OWik FAILED (cookies_tried=True) -> pending: annel's members on level: よいゆめ株主阿鼻叫喚ホールディングス (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
+[youtube] Extracting URL: https://www.youtube.com/watch?v=Ff8WSD0OWik
+[youtube] Ff8WSD0OWik: Downloading webpage
+[youtube] Ff8WSD0OWik: Downloading tv samsung client config
+[youtube] Ff8WSD0OWik: Downloading player e03ac44d-tcl
+[youtube] Ff8WSD0OWik: Downloading tv samsung player API JSON
+[youtube] Ff8WSD0OWik: Downloading visionos player API JSON
+[2026-12-29 21:47:40] yt_cookies: rotated cookie saved to DB
+[2026-12-29 21:47:40] === done: 13 candidates ===
